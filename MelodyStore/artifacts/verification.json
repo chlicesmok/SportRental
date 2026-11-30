@@ -1,0 +1,134 @@
+[
+  {
+    "check": "150 real catalog models",
+    "passed": true
+  },
+  {
+    "check": "150 local images",
+    "passed": true
+  },
+  {
+    "check": "150 distinct valid photo files",
+    "passed": true
+  },
+  {
+    "check": "all 150 image routes respond",
+    "passed": true
+  },
+  {
+    "check": "brand sidebar removed",
+    "passed": true
+  },
+  {
+    "check": "category filter gives 15 items",
+    "passed": true
+  },
+  {
+    "check": "registration has no name field",
+    "passed": true
+  },
+  {
+    "check": "short password rejected",
+    "passed": true
+  },
+  {
+    "check": "password confirmation checked",
+    "passed": true
+  },
+  {
+    "check": "email-only registration succeeds",
+    "passed": true
+  },
+  {
+    "check": "neutral customer display name",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid phone",
+    "passed": true
+  },
+  {
+    "check": "server requires house",
+    "passed": true
+  },
+  {
+    "check": "valid delivery order reaches payment",
+    "passed": true
+  },
+  {
+    "check": "payment confirmed",
+    "passed": true
+  },
+  {
+    "check": "full recipient/address/comment persisted",
+    "passed": true
+  },
+  {
+    "check": "receipt shows email and items",
+    "passed": true
+  },
+  {
+    "check": "admin login admin@melody.local",
+    "passed": true
+  },
+  {
+    "check": "personal admin names hidden admin@melody.local",
+    "passed": true
+  },
+  {
+    "check": "30 daily chart bars",
+    "passed": true
+  },
+  {
+    "check": "admin sees every delivery field admin@melody.local",
+    "passed": true
+  },
+  {
+    "check": "admin login anya@melody.local",
+    "passed": true
+  },
+  {
+    "check": "personal admin names hidden anya@melody.local",
+    "passed": true
+  },
+  {
+    "check": "30 daily chart bars",
+    "passed": true
+  },
+  {
+    "check": "admin sees every delivery field anya@melody.local",
+    "passed": true
+  },
+  {
+    "check": "password recovery sends code",
+    "passed": true
+  },
+  {
+    "check": "wrong reset code rejected",
+    "passed": true
+  },
+  {
+    "check": "correct reset code accepted",
+    "passed": true
+  },
+  {
+    "check": "recovered password works",
+    "passed": true
+  },
+  {
+    "check": "admin photo upload preserves asset",
+    "passed": true
+  },
+  {
+    "check": "newly uploaded photo serves without rebuild",
+    "passed": true
+  },
+  {
+    "check": "admin deletes product",
+    "passed": true
+  },
+  {
+    "check": "all checks passed",
+    "passed": true
+  }
+]

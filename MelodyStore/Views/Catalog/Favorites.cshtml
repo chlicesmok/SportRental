@@ -1,0 +1,10 @@
+@model IReadOnlyList<MelodyStore.Models.Product>
+@{ ViewData["Title"] = "Избранное"; }
+<section class="favorites-page page-shell" data-favorites-page>
+    <div class="section-heading"><div><h1>Избранное</h1><p>Сохранённые инструменты · <span data-favorites-total>0</span></p></div><a class="button button-secondary" asp-action="Index">В каталог</a></div>
+    <div class="empty-state" data-favorites-empty hidden><span class="empty-heart">♡</span><h2>Здесь будет ваш следующий звук</h2><p>Нажмите сердечко на карточке, чтобы сохранить инструмент. Избранное сохранится в вашем аккаунте.</p><a class="button button-primary" asp-action="Index">Выбрать инструмент</a></div>
+    <div class="product-grid catalog-grid" data-favorites-grid>
+        @foreach (var product in Model) { <partial name="_ProductCard" model="product" /> }
+    </div>
+    <noscript>Для просмотра избранного включите JavaScript в браузере.</noscript>
+</section>

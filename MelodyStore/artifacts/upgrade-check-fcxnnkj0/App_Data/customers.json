@@ -1,0 +1,49 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "upgrade-1792180173@example.test",
+    "Salt": "DCCaQT906mfuMGfqtU1Uzw==",
+    "PasswordHash": "6FsmvjR8j9wMgUCVMyY43hCWCdvQJw/4i8xnDMu34mc=",
+    "RegisteredAt": "2026-10-16T22:49:33.2577983+03:00",
+    "LoyaltyPoints": 3759,
+    "LoyaltyHistory": [
+      {
+        "Key": "spend:101",
+        "Points": -400,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1101",
+        "CreatedAt": "2026-10-16T22:49:33.9922093+03:00"
+      },
+      {
+        "Key": "earn:101",
+        "Points": 3344,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1101",
+        "CreatedAt": "2026-10-16T22:49:34.1067007+03:00"
+      },
+      {
+        "Key": "refund:101",
+        "Points": 400,
+        "Description": "\u0412\u043E\u0437\u0432\u0440\u0430\u0442 \u0431\u0430\u043B\u043B\u043E\u0432 \u0437\u0430 ML-1101",
+        "CreatedAt": "2026-10-16T22:49:35.5195025+03:00"
+      },
+      {
+        "Key": "reverse:101",
+        "Points": -3344,
+        "Description": "\u041E\u0442\u043C\u0435\u043D\u0430 \u043D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u044F \u0437\u0430 ML-1101",
+        "CreatedAt": "2026-10-16T22:49:35.5200119+03:00"
+      },
+      {
+        "Key": "spend:102",
+        "Points": -100,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1102",
+        "CreatedAt": "2026-10-16T22:49:35.8341554+03:00"
+      },
+      {
+        "Key": "earn:102",
+        "Points": 3359,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1102",
+        "CreatedAt": "2026-10-16T22:49:36.3595092+03:00"
+      }
+    ]
+  }
+]

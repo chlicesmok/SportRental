@@ -1,0 +1,1724 @@
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[58]
+      Creating key {5c9e4c39-a5a5-496a-b0fa-0007ff0a5cec} with creation date 2026-10-16 19:49:31Z, activation date 2026-10-16 19:49:31Z, and expiration date 2027-01-14 19:49:31Z.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {5c9e4c39-a5a5-496a-b0fa-0007ff0a5cec} may be persisted to storage in unencrypted form.
+info: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[39]
+      Writing data to file 'D:\саша_аня\MelodyStore\artifacts\store-check-85afcerx\App_Data\Keys\key-5c9e4c39-a5a5-496a-b0fa-0007ff0a5cec.xml'.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5257
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\саша_аня\MelodyStore\artifacts\store-check-85afcerx
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Catalog - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CatalogController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Catalog"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(System.String, System.String, System.String, System.String, Boolean) on controller MelodyStore.Controllers.CatalogController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 344.5209ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CatalogController.Index (MelodyStore) in 465.598ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CatalogController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Catalog - 200 - text/html;+charset=utf-8 550.9174ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Catalog - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CatalogController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Catalog"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(System.String, System.String, System.String, System.String, Boolean) on controller MelodyStore.Controllers.CatalogController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 90.1308ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CatalogController.Index (MelodyStore) in 98.9175ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CatalogController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Catalog - 200 - text/html;+charset=utf-8 107.3487ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-002.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-001.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-004.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-003.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-005.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-006.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-008.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-007.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-009.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-011.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-010.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-012.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-015.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-006.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-006.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-004.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-004.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-005.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-005.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-001.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-001.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-011.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-011.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-003.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-003.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-002.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-002.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-009.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-009.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-007.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-007.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-008.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-008.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-010.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-010.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-012.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-012.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-015.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-015.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-003.jpg - 200 36566 image/jpeg 23.2010ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-011.jpg - 200 67002 image/jpeg 7.2622ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-001.jpg - 200 45048 image/jpeg 23.6694ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-008.jpg - 200 30273 image/jpeg 8.7912ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-002.jpg - 200 44635 image/jpeg 23.7255ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-006.jpg - 200 41230 image/jpeg 22.7540ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-009.jpg - 200 43701 image/jpeg 7.4679ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-010.jpg - 200 46716 image/jpeg 6.9885ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-012.jpg - 200 42231 image/jpeg 6.6852ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-005.jpg - 200 53367 image/jpeg 22.8115ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-007.jpg - 200 37037 image/jpeg 7.6934ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-015.jpg - 200 49134 image/jpeg 2.5466ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-004.jpg - 200 51209 image/jpeg 23.7126ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-017.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-013.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-016.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-014.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-018.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-017.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-017.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-013.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-013.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-016.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-016.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-017.jpg - 200 48099 image/jpeg 1.1680ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-013.jpg - 200 47559 image/jpeg 1.0981ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-016.jpg - 200 58177 image/jpeg 1.1650ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-018.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-018.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-014.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-014.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-018.jpg - 200 54565 image/jpeg 1.0186ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-014.jpg - 200 43969 image/jpeg 1.2297ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-019.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-020.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-021.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-024.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-022.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-020.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-020.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-019.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-019.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-023.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-019.jpg - 200 42003 image/jpeg 1.1624ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-020.jpg - 200 48393 image/jpeg 0.9344ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-021.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-021.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-024.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-024.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-021.jpg - 200 67225 image/jpeg 1.3917ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-024.jpg - 200 56639 image/jpeg 1.2445ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-022.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-022.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-022.jpg - 200 70059 image/jpeg 1.1489ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-023.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-023.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-023.jpg - 200 45211 image/jpeg 1.0104ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-027.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-026.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-028.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-029.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-025.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-026.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-026.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-028.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-028.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-027.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-027.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-026.jpg - 200 34722 image/jpeg 1.1944ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-027.jpg - 200 63261 image/jpeg 1.4018ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-028.jpg - 200 49603 image/jpeg 1.0127ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-029.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-029.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-030.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-029.jpg - 200 50658 image/jpeg 0.9560ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-025.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-025.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-025.jpg - 200 57818 image/jpeg 0.9138ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-030.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-030.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-030.jpg - 200 60881 image/jpeg 1.2253ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-031.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-034.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-033.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-035.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-032.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-036.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-031.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-031.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-035.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-035.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-033.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-033.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-031.jpg - 200 42225 image/jpeg 1.3613ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-034.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-034.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-035.jpg - 200 44827 image/jpeg 0.8910ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-033.jpg - 200 30179 image/jpeg 1.1677ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-034.jpg - 200 49650 image/jpeg 1.4766ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-032.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-032.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-036.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-036.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-032.jpg - 200 37156 image/jpeg 1.1408ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-036.jpg - 200 42875 image/jpeg 0.9907ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-038.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-037.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-040.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-039.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-041.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-042.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-038.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-038.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-040.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-040.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-037.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-037.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-038.jpg - 200 48408 image/jpeg 1.0848ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-040.jpg - 200 41246 image/jpeg 0.8648ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-037.jpg - 200 48595 image/jpeg 1.1476ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-041.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-041.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-041.jpg - 200 35966 image/jpeg 0.7472ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-042.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-042.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-039.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-039.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-042.jpg - 200 50580 image/jpeg 0.9513ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-039.jpg - 200 41895 image/jpeg 1.3480ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-043.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-045.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-044.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-046.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-047.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-048.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-043.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-043.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-043.jpg - 200 36119 image/jpeg 1.2266ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-044.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-044.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-046.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-046.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-044.jpg - 200 51335 image/jpeg 1.2667ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-046.jpg - 200 38472 image/jpeg 0.9355ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-047.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-047.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-047.jpg - 200 59601 image/jpeg 1.0424ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-045.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-045.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-045.jpg - 200 42764 image/jpeg 1.9045ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-048.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-048.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-048.jpg - 200 83118 image/jpeg 1.2917ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-049.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-050.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-051.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-053.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-054.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-052.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-049.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-049.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-050.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-050.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-049.jpg - 200 42546 image/jpeg 1.2558ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-050.jpg - 200 58236 image/jpeg 1.1428ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-051.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-051.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-051.jpg - 200 82557 image/jpeg 1.1055ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-053.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-053.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-054.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-054.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-053.jpg - 200 57320 image/jpeg 1.0792ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-054.jpg - 200 33446 image/jpeg 0.9322ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-052.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-052.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-052.jpg - 200 64798 image/jpeg 1.1129ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-058.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-055.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-056.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-057.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-059.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-060.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-056.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-056.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-056.jpg - 200 37180 image/jpeg 0.7844ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-055.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-055.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-058.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-058.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-055.jpg - 200 44358 image/jpeg 1.0390ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-058.jpg - 200 63946 image/jpeg 1.2703ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-059.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-059.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-059.jpg - 200 30208 image/jpeg 0.8129ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-057.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-057.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-057.jpg - 200 88271 image/jpeg 1.4188ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-060.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-060.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-060.jpg - 200 72119 image/jpeg 1.1759ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-061.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-062.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-063.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-064.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-065.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-066.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-062.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-062.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-062.jpg - 200 59433 image/jpeg 0.9654ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-061.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-061.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-063.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-063.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-061.jpg - 200 82559 image/jpeg 1.2795ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-063.jpg - 200 74885 image/jpeg 1.0479ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-064.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-064.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-064.jpg - 200 94597 image/jpeg 1.0521ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-065.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-065.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-065.jpg - 200 106781 image/jpeg 1.1183ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-066.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-066.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-066.jpg - 200 109876 image/jpeg 1.0840ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-069.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-068.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-067.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-070.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-071.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-072.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-067.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-067.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-067.jpg - 200 47034 image/jpeg 1.0538ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-069.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-069.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-068.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-068.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-069.jpg - 200 121952 image/jpeg 1.8109ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-068.jpg - 200 129083 image/jpeg 1.6666ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-072.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-072.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-071.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-071.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-070.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-070.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-072.jpg - 200 71078 image/jpeg 0.9557ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-071.jpg - 200 88514 image/jpeg 1.2429ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-070.jpg - 200 168248 image/jpeg 1.5190ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-075.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-074.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-076.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-073.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-077.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-078.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-075.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-075.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-074.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-074.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-074.jpg - 200 87861 image/jpeg 1.1925ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-075.jpg - 200 79821 image/jpeg 1.3827ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-076.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-076.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-073.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-073.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-076.jpg - 200 132115 image/jpeg 1.3793ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-073.jpg - 200 109961 image/jpeg 1.2299ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-077.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-077.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-077.jpg - 200 108454 image/jpeg 1.1336ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-078.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-078.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-078.jpg - 200 108439 image/jpeg 1.4161ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-079.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-080.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-081.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-083.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-082.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-084.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-081.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-081.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-080.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-080.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-081.jpg - 200 57791 image/jpeg 0.8974ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-080.jpg - 200 74254 image/jpeg 1.1167ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-079.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-079.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-079.jpg - 200 82714 image/jpeg 1.4891ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-084.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-084.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-083.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-083.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-082.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-082.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-084.jpg - 200 48131 image/jpeg 0.7628ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-083.jpg - 200 113460 image/jpeg 1.1094ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-082.jpg - 200 89975 image/jpeg 1.0046ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-087.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-085.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-088.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-086.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-089.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-090.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-085.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-085.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-087.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-087.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-085.jpg - 200 65949 image/jpeg 1.0145ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-087.jpg - 200 82663 image/jpeg 1.2888ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-088.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-088.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-086.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-086.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-086.jpg - 200 81062 image/jpeg 1.0267ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-088.jpg - 200 108165 image/jpeg 1.2338ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-089.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-089.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-090.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-090.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-089.jpg - 200 82156 image/jpeg 1.1148ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-090.jpg - 200 95625 image/jpeg 0.9424ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-091.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-093.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-094.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-092.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-095.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-096.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-092.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-092.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-091.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-091.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-093.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-093.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-094.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-094.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-092.jpg - 200 35928 image/jpeg 0.7976ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-091.jpg - 200 47385 image/jpeg 1.0876ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-093.jpg - 200 61195 image/jpeg 1.1310ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-094.jpg - 200 67453 image/jpeg 1.0361ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-095.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-095.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-096.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-096.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-095.jpg - 200 34967 image/jpeg 0.8834ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-096.jpg - 200 39646 image/jpeg 0.7926ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-097.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-098.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-099.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-101.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-100.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-097.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-097.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-097.jpg - 200 70836 image/jpeg 1.0128ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-099.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-099.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-098.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-098.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-098.jpg - 200 86495 image/jpeg 1.0790ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-099.jpg - 200 58392 image/jpeg 0.9120ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-100.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-100.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-100.jpg - 200 58454 image/jpeg 0.8840ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-101.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-101.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-101.jpg - 200 117150 image/jpeg 1.1447ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-103.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-104.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-105.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-106.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-107.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-104.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-104.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-104.jpg - 200 42055 image/jpeg 1.0427ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-103.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-103.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-105.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-105.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-105.jpg - 200 59083 image/jpeg 0.9348ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-103.jpg - 200 57565 image/jpeg 1.3790ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-106.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-106.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-106.jpg - 200 32886 image/jpeg 0.8412ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-102.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-109.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-108.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-110.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-102.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-102.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-102.jpg - 200 43288 image/jpeg 1.0539ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-111.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-112.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-109.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-109.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-109.jpg - 200 112145 image/jpeg 1.3094ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-108.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-108.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-108.jpg - 200 87290 image/jpeg 1.2945ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-110.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-110.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-110.jpg - 200 101266 image/jpeg 1.3213ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-111.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-111.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-111.jpg - 200 245976 image/jpeg 2.0480ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-112.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-112.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-112.jpg - 200 157158 image/jpeg 1.9897ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-107.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-107.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-107.jpg - 200 414731 image/jpeg 6.4712ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-116.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-113.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-114.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-115.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-117.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-118.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-116.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-116.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-116.jpg - 200 103711 image/jpeg 1.3263ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-115.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-115.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-115.jpg - 200 87002 image/jpeg 1.1494ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-113.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-113.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-117.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-117.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-113.jpg - 200 189624 image/jpeg 1.6651ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-117.jpg - 200 100964 image/jpeg 1.1902ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-118.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-118.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-118.jpg - 200 213400 image/jpeg 1.6685ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-114.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-114.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-114.jpg - 200 224834 image/jpeg 3.4662ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-119.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-120.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-122.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-124.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-122.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-122.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-123.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-119.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-119.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-122.jpg - 200 40343 image/jpeg 0.8241ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-119.jpg - 200 77236 image/jpeg 1.3206ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-120.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-120.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-120.jpg - 200 103514 image/jpeg 1.3024ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-124.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-124.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-124.jpg - 200 64119 image/jpeg 0.9787ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-123.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-123.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-123.jpg - 200 64346 image/jpeg 0.9333ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-125.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-126.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-127.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-128.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-125.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-125.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-121.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-125.jpg - 200 36450 image/jpeg 0.8558ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-126.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-126.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-126.jpg - 200 117469 image/jpeg 1.1758ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-127.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-127.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-128.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-128.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-121.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-121.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-128.jpg - 200 99174 image/jpeg 1.0499ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-127.jpg - 200 77781 image/jpeg 1.2031ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-121.jpg - 200 42943 image/jpeg 0.8724ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-129.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-130.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-132.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-131.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-129.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-129.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-129.jpg - 200 73708 image/jpeg 1.0961ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-133.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-134.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-130.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-130.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-130.jpg - 200 65253 image/jpeg 0.9178ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-132.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-132.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-132.jpg - 200 41992 image/jpeg 0.8972ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-131.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-131.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-133.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-133.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-131.jpg - 200 70074 image/jpeg 1.0482ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-133.jpg - 200 34638 image/jpeg 0.8289ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-134.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-134.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-134.jpg - 200 33318 image/jpeg 0.8095ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-137.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-138.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-135.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-136.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-139.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-137.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-137.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-140.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-137.jpg - 200 61071 image/jpeg 0.9772ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-138.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-138.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-135.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-135.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-138.jpg - 200 97071 image/jpeg 1.0025ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-135.jpg - 200 37740 image/jpeg 0.8916ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-139.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-139.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-139.jpg - 200 50655 image/jpeg 1.0042ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-136.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-136.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-136.jpg - 200 116903 image/jpeg 1.3102ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-140.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-140.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-140.jpg - 200 103953 image/jpeg 1.1975ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-141.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-144.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-142.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-145.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-146.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-143.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-141.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-141.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-142.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-142.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-141.jpg - 200 104216 image/jpeg 1.3410ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-142.jpg - 200 67925 image/jpeg 0.8487ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-144.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-144.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-144.jpg - 200 181344 image/jpeg 1.4048ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-146.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-146.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-145.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-145.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-145.jpg - 200 145641 image/jpeg 1.2419ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-146.jpg - 200 56448 image/jpeg 1.0258ms
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-143.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-143.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-143.jpg - 200 105896 image/jpeg 1.0830ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-147.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-149.jpg - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-148.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-148.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-148.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-149.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-149.jpg'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-147.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-147.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-148.jpg - 200 49992 image/jpeg 0.8005ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-147.jpg - 200 99729 image/jpeg 1.2845ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-149.jpg - 200 104055 image/jpeg 1.0928ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/model-150.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/model-150.jpg'. Physical path: 'D:\саша_аня\MelodyStore\wwwroot\images\products\model-150.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/model-150.jpg - 200 132975 image/jpeg 1.5076ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Catalog?category=%D0%9D%D0%B0%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CatalogController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Catalog"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(System.String, System.String, System.String, System.String, Boolean) on controller MelodyStore.Controllers.CatalogController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 10.4248ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CatalogController.Index (MelodyStore) in 20.5291ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CatalogController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Catalog?category=%D0%9D%D0%B0%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8 - 200 - text/html;+charset=utf-8 21.1539ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Register - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Register.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Register executed in 14.3917ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Register (MelodyStore) in 21.6905ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Register - 200 - text/html;+charset=utf-8 26.1856ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Register - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Register.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Register executed in 3.5879ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Register (MelodyStore) in 3.7578ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Register - 200 - text/html;+charset=utf-8 7.1477ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/Register - application/x-www-form-urlencoded 246
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(System.String, System.String, System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Register.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Register executed in 2.788ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Register (MelodyStore) in 30.508ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/Register - 200 - text/html;+charset=utf-8 38.3096ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Register - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Register.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Register executed in 2.04ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Register (MelodyStore) in 2.1823ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Register - 200 - text/html;+charset=utf-8 2.7480ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/Register - application/x-www-form-urlencoded 262
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(System.String, System.String, System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Register.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Register executed in 2.7413ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Register (MelodyStore) in 4.2658ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/Register - 200 - text/html;+charset=utf-8 5.0204ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Register - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Register.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Register executed in 4.0888ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Register (MelodyStore) in 4.3838ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Register - 200 - text/html;+charset=utf-8 5.5268ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/Register - application/x-www-form-urlencoded 270
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(System.String, System.String, System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Authentication.Cookies.CookieAuthenticationHandler[10]
+      AuthenticationScheme: Cookies signed in.
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Account/Profile.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Register (MelodyStore) in 219.7887ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Register (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/Register - 302 0 - 221.1205ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Profile - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Profile (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Profile", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Profile() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Profile.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Profile executed in 17.3647ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Profile (MelodyStore) in 31.7942ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Profile (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Profile - 200 - text/html;+charset=utf-8 36.4435ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Checkout - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 70.161ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Index (MelodyStore) in 71.1246ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Checkout - 200 - text/html;+charset=utf-8 73.6908ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Checkout - application/x-www-form-urlencoded 872
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(MelodyStore.Models.CheckoutViewModel) on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 5.6445ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Index (MelodyStore) in 16.6612ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Checkout - 200 - text/html;+charset=utf-8 22.6078ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Checkout - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 5.8081ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Index (MelodyStore) in 5.9915ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Checkout - 200 - text/html;+charset=utf-8 6.7497ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Checkout - application/x-www-form-urlencoded 849
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(MelodyStore.Models.CheckoutViewModel) on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 3.4822ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Index (MelodyStore) in 4.5997ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Checkout - 200 - text/html;+charset=utf-8 5.3653ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Checkout - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 3.1817ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Index (MelodyStore) in 3.3277ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Checkout - 200 - text/html;+charset=utf-8 3.9287ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Checkout - application/x-www-form-urlencoded 893
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(MelodyStore.Models.CheckoutViewModel) on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Checkout/Payment/101.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Index (MelodyStore) in 41.8135ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Checkout - 302 0 - 42.4444ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Checkout/Payment/101 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Payment (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Payment", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Payment(Int32) on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Payment.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Payment executed in 7.8674ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Payment (MelodyStore) in 12.7555ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Payment (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Checkout/Payment/101 - 200 - text/html;+charset=utf-8 15.4104ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Checkout/ConfirmPayment - application/x-www-form-urlencoded 232
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.ConfirmPayment (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "ConfirmPayment", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ConfirmPayment(Int32) on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Checkout/Success/101.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.ConfirmPayment (MelodyStore) in 7.4522ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.ConfirmPayment (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Checkout/ConfirmPayment - 302 0 - 12.0055ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Checkout/Success/101 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Success (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Success", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Success(Int32) on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Success.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Success executed in 11.0702ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Success (MelodyStore) in 20.9105ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Success (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Checkout/Success/101 - 200 - text/html;+charset=utf-8 23.9956ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Checkout/Receipt/101 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.CheckoutController.Receipt (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Receipt", controller = "Checkout"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Receipt(Int32) on controller MelodyStore.Controllers.CheckoutController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Receipt.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Receipt executed in 7.8398ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.CheckoutController.Receipt (MelodyStore) in 8.532ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.CheckoutController.Receipt (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Checkout/Receipt/101 - 200 - text/html;+charset=utf-8 11.5213ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Login - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Login.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Login executed in 13.82ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Login (MelodyStore) in 16.0221ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Login - 200 - text/html;+charset=utf-8 18.6798ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/Login - application/x-www-form-urlencoded 232
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(System.String, System.String, Boolean, System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Authentication.Cookies.CookieAuthenticationHandler[10]
+      AuthenticationScheme: Cookies signed in.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.LocalRedirectResultExecutor[1]
+      Executing LocalRedirectResult, redirecting to /Admin.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Login (MelodyStore) in 95.7591ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/Login - 302 0 - 103.1894ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(System.String, System.String) on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 40.4933ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Index (MelodyStore) in 79.6101ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin - 200 - text/html;+charset=utf-8 85.7868ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin?period=month - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(System.String, System.String) on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 2.4428ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Index (MelodyStore) in 3.9944ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin?period=month - 200 - text/html;+charset=utf-8 6.1467ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin/Orders - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Orders (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Orders", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Orders() on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Orders.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Orders executed in 23.9995ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Orders (MelodyStore) in 24.7095ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Orders (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin/Orders - 200 - text/html;+charset=utf-8 28.3296ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Login - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Login.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Login executed in 1.4616ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Login (MelodyStore) in 1.6554ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Login - 200 - text/html;+charset=utf-8 2.0637ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/Login - application/x-www-form-urlencoded 229
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(System.String, System.String, Boolean, System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Authentication.Cookies.CookieAuthenticationHandler[10]
+      AuthenticationScheme: Cookies signed in.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.LocalRedirectResultExecutor[1]
+      Executing LocalRedirectResult, redirecting to /Admin.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Login (MelodyStore) in 89.0881ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/Login - 302 0 - 89.7582ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(System.String, System.String) on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 2.2849ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Index (MelodyStore) in 3.2847ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin - 200 - text/html;+charset=utf-8 4.1487ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin?period=month - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Index", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(System.String, System.String) on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Index.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Index executed in 1.6408ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Index (MelodyStore) in 2.2765ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Index (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin?period=month - 200 - text/html;+charset=utf-8 2.9276ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin/Orders - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Orders (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Orders", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Orders() on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Orders.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Orders executed in 16.487ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Orders (MelodyStore) in 16.7135ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Orders (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin/Orders - 200 - text/html;+charset=utf-8 20.0265ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/ForgotPassword - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.ForgotPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "ForgotPassword", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ForgotPassword() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view ForgotPassword.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view ForgotPassword executed in 6.6975ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.ForgotPassword (MelodyStore) in 6.9682ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.ForgotPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/ForgotPassword - 200 - text/html;+charset=utf-8 9.3875ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/ForgotPassword - application/x-www-form-urlencoded 219
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.ForgotPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "ForgotPassword", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgotPassword(System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Account/VerifyCode.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.ForgotPassword (MelodyStore) in 22.1726ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.ForgotPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/ForgotPassword - 302 0 - 27.3615ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/VerifyCode - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "VerifyCode", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyCode() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view VerifyCode.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view VerifyCode executed in 10.8329ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore) in 19.4143ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/VerifyCode - 200 - text/html;+charset=utf-8 21.7770ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/VerifyCode - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "VerifyCode", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyCode() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view VerifyCode.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view VerifyCode executed in 1.6188ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore) in 1.9454ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/VerifyCode - 200 - text/html;+charset=utf-8 2.5068ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/VerifyCode - application/x-www-form-urlencoded 194
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "VerifyCode", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyCode(System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view VerifyCode.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view VerifyCode executed in 1.7653ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore) in 4.1744ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/VerifyCode - 200 - text/html;+charset=utf-8 7.2866ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/VerifyCode - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "VerifyCode", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyCode() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view VerifyCode.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view VerifyCode executed in 1.4315ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore) in 1.7302ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/VerifyCode - 200 - text/html;+charset=utf-8 2.2874ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/VerifyCode - application/x-www-form-urlencoded 194
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "VerifyCode", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult VerifyCode(System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Account/ResetPassword.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore) in 1.0861ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.VerifyCode (MelodyStore)'
+info: Microsoft.AspNetCore.Session.DistributedSession[3]
+      Session started; Key:e1d3d8a3-7eb1-d664-1602-3290d0d1681e, Id:daa6f09c-f407-1ced-8dfe-8820af2bacd5
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/VerifyCode - 302 0 - 2.8819ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/ResetPassword - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "ResetPassword", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ResetPassword() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view ResetPassword.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view ResetPassword executed in 6.6641ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore) in 7.178ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/ResetPassword - 200 - text/html;+charset=utf-8 9.8321ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/ResetPassword - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "ResetPassword", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ResetPassword() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view ResetPassword.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view ResetPassword executed in 1.58ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore) in 1.7838ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/ResetPassword - 200 - text/html;+charset=utf-8 2.3447ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/ResetPassword - application/x-www-form-urlencoded 244
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "ResetPassword", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ResetPassword(System.String, System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Account/Login.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore) in 86.7666ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.ResetPassword (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/ResetPassword - 302 0 - 89.7091ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Login - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Login.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Login executed in 1.5056ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Login (MelodyStore) in 1.6924ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Login - 200 - text/html;+charset=utf-8 2.1715ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Login - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Login.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Login executed in 1.5343ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Login (MelodyStore) in 1.761ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Login - 200 - text/html;+charset=utf-8 2.2388ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Account/Login - application/x-www-form-urlencoded 241
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(System.String, System.String, Boolean, System.String) on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Authentication.Cookies.CookieAuthenticationHandler[10]
+      AuthenticationScheme: Cookies signed in.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.LocalRedirectResultExecutor[1]
+      Executing LocalRedirectResult, redirecting to /Account/Profile.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Login (MelodyStore) in 84.7926ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Login (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Account/Login - 302 0 - 85.3387ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Account/Profile - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AccountController.Profile (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Profile", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Profile() on controller MelodyStore.Controllers.AccountController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Profile.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Profile executed in 4.0584ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AccountController.Profile (MelodyStore) in 10.4437ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AccountController.Profile (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Account/Profile - 200 - text/html;+charset=utf-8 11.0573ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin/Products - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Products", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Products() on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Products.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Products executed in 35.5272ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Products (MelodyStore) in 35.9395ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin/Products - 200 - text/html;+charset=utf-8 38.2925ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Admin/AddProduct - multipart/form-data;+boundary=----MelodyCheckBoundary 45965
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.AddProduct (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "AddProduct", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AddProduct(MelodyStore.Models.Product, Microsoft.AspNetCore.Http.IFormFile) on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Admin/Products.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.AddProduct (MelodyStore) in 38.6662ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.AddProduct (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Admin/AddProduct - 302 0 - 51.1879ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin/Products - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Products", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Products() on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Products.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Products executed in 22.5373ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Products (MelodyStore) in 22.9569ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin/Products - 200 - text/html;+charset=utf-8 23.9086ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/images/products/upload-810ffecaa1fc44aebe5a1c621c027f90.jpg - - -
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/images/products/upload-810ffecaa1fc44aebe5a1c621c027f90.jpg'. Physical path: 'D:\саша_аня\MelodyStore\artifacts\store-check-85afcerx\wwwroot\images\products\upload-810ffecaa1fc44aebe5a1c621c027f90.jpg'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/images/products/upload-810ffecaa1fc44aebe5a1c621c027f90.jpg - 200 45048 image/jpeg 1.1902ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin/Products - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Products", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Products() on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Products.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Products executed in 23.8486ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Products (MelodyStore) in 24.1623ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin/Products - 200 - text/html;+charset=utf-8 24.8785ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5257/Admin/DeleteProduct - application/x-www-form-urlencoded 232
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.DeleteProduct (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "DeleteProduct", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult DeleteProduct(Int32) on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.RedirectToActionResult[1]
+      Executing RedirectResult, redirecting to /Admin/Products.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.DeleteProduct (MelodyStore) in 7.6128ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.DeleteProduct (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5257/Admin/DeleteProduct - 302 0 - 10.6714ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5257/Admin/Products - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Products", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Products() on controller MelodyStore.Controllers.AdminController (MelodyStore).
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[1]
+      Executing ViewResult, running view Products.
+info: Microsoft.AspNetCore.Mvc.ViewFeatures.ViewResultExecutor[4]
+      Executed ViewResult - view Products executed in 22.7205ms.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action MelodyStore.Controllers.AdminController.Products (MelodyStore) in 23.0088ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'MelodyStore.Controllers.AdminController.Products (MelodyStore)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5257/Admin/Products - 200 - text/html;+charset=utf-8 23.7345ms

@@ -1,0 +1,17 @@
+@model MelodyStore.Models.Product
+@inject MelodyStore.Services.ProductPhotoService Photos
+<div class="product-visual" data-product-id="@Model.Id" data-category="@Model.Category">
+    @if (!string.IsNullOrWhiteSpace(Model.ImageUrl))
+    {
+        @if (Photos.Get(Model.ImageUrl) is { } layout)
+        {
+            <svg class="product-photo product-photo-fitted" viewBox="@layout.ViewBox" preserveAspectRatio="xMidYMid meet" role="img" aria-label="@Model.Brand @Model.Name — вид целиком"><title>@Model.Brand @Model.Name</title><image href="@Model.ImageUrl" x="0" y="0" width="@layout.Width" height="@layout.Height" /></svg>
+        }
+        else
+        { <img class="product-photo" src="@Model.ImageUrl" alt="@Model.Brand @Model.Name — вид целиком" width="1040" height="1040" loading="lazy" decoding="async" /> }
+    }
+    else
+    {
+        <span class="product-photo-missing">Фото товара скоро появится</span>
+    }
+</div>

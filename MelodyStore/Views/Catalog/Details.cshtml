@@ -1,0 +1,31 @@
+@model MelodyStore.Models.ProductDetailsViewModel
+@{
+    var product = Model.Product;
+    ViewData["Title"] = product.Name;
+}
+
+<section class="product-page page-shell">
+    <nav class="breadcrumbs"><a asp-controller="Home" asp-action="Index">Главная</a><span>/</span><a asp-action="Index" asp-route-category="@product.Category">@product.Category</a><span>/</span><b>@product.Name</b></nav>
+    <div class="product-detail">
+        <div class="product-gallery">
+            <span class="pill">@product.DisplayBadge</span>
+            <partial name="_ProductVisual" model="product" />
+        </div>
+        <div class="product-info" data-stock="@product.Stock">
+            <span class="eyebrow">@product.Brand · @product.Category</span>
+            <h1>@product.Name</h1>
+            <div class="rating large"><a href="#product-reviews"><span>★ @product.Rating.ToString("0.0")</span><small>@product.Reviews отзывов — смотреть</small></a><span class="stock">● В наличии: @product.Stock шт.</span></div>
+            <p class="product-description">@product.Description</p>
+            <div class="product-price"><strong>@product.Price.ToString("N0") ₽</strong>@if (product.OldPrice.HasValue) { <del>@product.OldPrice.Value.ToString("N0") ₽</del> }</div>
+            <div class="product-actions"><button class="button button-primary js-add-cart" type="button" data-id="@product.Id" data-name="@product.Brand @product.Name" data-price="@product.Price.ToString(System.Globalization.CultureInfo.InvariantCulture)" data-image="@product.ImageUrl" data-accent="@product.Accent">Добавить в корзину <span>＋</span></button><button class="icon-button product-favorite" type="button" data-product-id="@product.Id" aria-pressed="false" aria-label="В избранное">♡</button></div>
+            <div class="delivery-note"><span>↗</span><div><strong>Бесплатная доставка</strong><p>По Москве — завтра. По России — от 2 дней.</p></div></div>
+        </div>
+    </div>
+    <div class="spec-panel">
+        <div><span class="eyebrow">ОБ ИНСТРУМЕНТЕ</span><h2>Характеристики</h2></div>
+        <dl>@foreach (var feature in product.Features) { var parts = feature.Split(':', 2); <div><dt>@parts[0]</dt><dd>@(parts.Length > 1 ? parts[1] : "В комплекте")</dd></div> }</dl>
+        <div class="spec-quote">«Инструмент должен вдохновлять ещё до того, как ты сыграл первую ноту»<span>Команда Melody</span></div>
+    </div>
+
+    <partial name="_ProductReviews" model="Model" />
+</section>

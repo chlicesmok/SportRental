@@ -1,0 +1,18 @@
+@model MelodyStore.Models.Product
+<article class="product-card" style="--product-accent:@Model.Accent" data-product-id="@Model.Id" data-stock="@Model.Stock">
+    <a class="product-card__visual" asp-controller="Catalog" asp-action="Details" asp-route-id="@Model.Id">
+        <partial name="_ProductVisual" model="Model" />
+    </a>
+    <span class="pill product-card__badge">@Model.DisplayBadge</span>
+    <button class="icon-button favorite-button" type="button" data-product-id="@Model.Id" aria-pressed="false" aria-label="Добавить @Model.Brand @Model.Name в избранное">♡</button>
+    <div class="product-card__body">
+        <p class="eyebrow">@Model.Brand · @Model.Category</p>
+        <a class="product-card__title" asp-controller="Catalog" asp-action="Details" asp-route-id="@Model.Id">@Model.Name</a>
+        <p class="product-card__description">@Model.Description</p>
+        <a class="product-card__rating" asp-controller="Catalog" asp-action="Details" asp-route-id="@Model.Id" asp-fragment="product-reviews" aria-label="Отзывы о товаре @Model.Brand @Model.Name"><div class="rating"><span>★ @Model.Rating.ToString("0.0")</span><small>@Model.Reviews отзывов · читать</small></div></a>
+        <div class="product-card__footer">
+            <div><strong>@Model.Price.ToString("N0") ₽</strong>@if (Model.OldPrice.HasValue) { <del>@Model.OldPrice.Value.ToString("N0") ₽</del> }</div>
+            <button class="icon-button add-cart-button js-add-cart" type="button" aria-label="Добавить в корзину" data-id="@Model.Id" data-name="@Model.Brand @Model.Name" data-price="@Model.Price.ToString(System.Globalization.CultureInfo.InvariantCulture)" data-image="@Model.ImageUrl" data-accent="@Model.Accent">+</button>
+        </div>
+    </div>
+</article>

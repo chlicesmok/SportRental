@@ -1,0 +1,19 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "qa-check@example.test",
+    "Salt": "l1qZ0wulM/DTwqy9zu8y2w==",
+    "PasswordHash": "zaNjbAd\u002BqGl8IH8OHmReZtflWg5ksZdJkK20bnlhWAA=",
+    "RegisteredAt": "2026-10-16T22:49:35.9508898+03:00",
+    "LoyaltyPoints": 3864,
+    "LoyaltyHistory": [
+      {
+        "Key": "earn:101",
+        "Points": 3364,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1101",
+        "CreatedAt": "2026-10-16T22:49:36.3364532+03:00"
+      }
+    ]
+  }
+]

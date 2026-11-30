@@ -1,0 +1,111 @@
+@model MelodyStore.Models.ProfileViewModel
+@{
+    ViewData["Title"] = "Профиль";
+}
+
+<section class="profile-page page-shell">
+    <div class="profile-hero">
+        <div>
+            <span class="kicker"><i></i> ЛИЧНЫЙ КАБИНЕТ</span>
+            <h1>@(Model.IsAdmin ? "Администратор" : "Мой профиль")</h1>
+            <p>@User.FindFirst(System.Security.Claims.ClaimTypes.Email)?.Value</p>
+            <div class="profile-status"><span>● Аккаунт подтверждён</span><span>@(Model.IsAdmin ? "Администратор" : "Участник Melody Club")</span></div>
+        </div>
+        <div class="profile-points">
+            <span>Баланс Melody Club</span>
+            <strong>@(Model.Customer?.LoyaltyPoints ?? 0)</strong>
+            <small>баллов</small>
+            @if (Model.Customer?.LoyaltyPoints < 0) { <small>Баланс пересчитан после отмены. Новые начисления сначала покроют разницу.</small> }
+        </div>
+    </div>
+
+    <div class="profile-grid">
+        <section class="profile-panel">
+            <div class="panel-heading">
+                <div>
+                    <span class="eyebrow">ПОКУПКИ</span>
+                    <h2>Последние заказы</h2>
+                </div>
+            </div>
+
+            @if (Model.Orders.Count == 0)
+            {
+                <div class="profile-empty">
+                    <span>♫</span>
+                    <h3>Заказов пока нет</h3>
+                    <p>Добавьте понравившийся инструмент в корзину.</p>
+                    <a class="button button-primary" asp-controller="Catalog" asp-action="Index">Перейти в каталог</a>
+                </div>
+            }
+            else
+            {
+                @foreach (var order in Model.Orders)
+                {
+                    var trackingStatus = order.Status == "Новый" ? "Подтверждён" : order.Status;
+                    var trackingIndex = Array.IndexOf(MelodyStore.Services.OrderService.DeliveryStatuses, trackingStatus);
+                    <div class="profile-order">
+                        <div>
+                            <strong>#@order.Number</strong>
+                            <small>@order.CreatedAt.ToString("dd.MM.yyyy") · <b class="profile-order__status">@order.Status</b></small>
+                        </div>
+                        <div class="profile-order__total"><span>@order.Total.ToString("N0") ₽</span><a asp-controller="Checkout" asp-action="Receipt" asp-route-id="@order.Id">Чек →</a></div>
+                    </div>
+                    <div class="profile-order-tracking" aria-label="Статус доставки заказа @order.Number">
+                        @if (order.Status == "Отменён")
+                        {
+                            <p class="profile-order-tracking__cancelled">Заказ отменён</p>
+                        }
+                        else if (order.Status == "Ожидает оплаты")
+                        {
+                            <p class="profile-order-tracking__waiting">Ожидает оплаты. После подтверждения заказ начнёт собираться.</p>
+                        }
+                        else
+                        {
+                            <ol class="profile-order-steps">
+                                @for (var stepIndex = 0; stepIndex < MelodyStore.Services.OrderService.DeliveryStatuses.Length; stepIndex++)
+                                {
+                                    var stepName = MelodyStore.Services.OrderService.DeliveryStatuses[stepIndex];
+                                    var stepEvent = order.StatusHistory.LastOrDefault(x => x.Status == stepName);
+                                    var stepClass = stepIndex < trackingIndex ? "is-complete" : stepIndex == trackingIndex ? "is-current" : "";
+                                    <li class="@stepClass"><span class="profile-order-steps__dot">@(stepIndex < trackingIndex ? "✓" : stepIndex + 1)</span><span class="profile-order-steps__text"><strong>@stepName</strong>@if (stepEvent is not null) { <small>@stepEvent.ChangedAt.ToString("dd.MM.yyyy HH:mm")</small> }</span></li>
+                                }
+                            </ol>
+                        }
+                        <div class="profile-order-items">
+                            @foreach (var item in order.Items)
+                            { <span>@item.Name <small>× @item.Quantity</small></span> }
+                        </div>
+                    </div>
+                    @if (order.BonusSpent > 0 || order.BonusEarned > 0)
+                    { <p class="order-points-note">Баллы: списано @order.BonusSpent · @(order.Status == "Отменён" ? "пересчитаны после отмены" : order.LoyaltyProcessed ? $"начислено {order.BonusEarned}" : $"будет начислено {order.BonusEarned}")</p> }
+                    @foreach (var purchase in Model.EligibleReviews.Where(x => x.OrderId == order.Id))
+                    {
+                        <a class="profile-review-link" asp-controller="Catalog" asp-action="Details" asp-route-id="@purchase.ProductId" asp-fragment="review-form">Оставить отзыв: @purchase.ProductName <span>→</span></a>
+                    }
+                    @foreach (var purchase in Model.ReviewedPurchases.Where(x => x.OrderId == order.Id))
+                    {
+                        <div class="profile-review-link profile-review-link--done">Отзыв оставлен: @purchase.ProductName <span>✓</span></div>
+                    }
+                }
+            }
+        </section>
+
+        <aside class="profile-panel profile-links">
+            <h2>Быстрые ссылки</h2>
+            <a asp-controller="Catalog" asp-action="Favorites">Избранное <span>♡</span></a>
+            <a asp-controller="Info" asp-action="Loyalty">Программа лояльности <span>→</span></a>
+            <a asp-controller="Info" asp-action="Warranty">Гарантия <span>→</span></a>
+            <form asp-action="Logout" method="post">
+                <button class="button button-secondary button-wide" type="submit">Выйти</button>
+            </form>
+        </aside>
+    </div>
+    @if (Model.Customer is { } customer)
+    {
+        <section class="profile-panel loyalty-history"><h2>История баллов</h2><p>1 балл = 1 ₽. До 30% заказа можно оплатить баллами. За оплату начисляется 5% от оставшейся суммы.</p>
+        @if (customer.LoyaltyHistory.Count == 0) { <p>На балансе — приветственные баллы. Начисления и списания за покупки появятся здесь.</p> }
+        @foreach (var entry in customer.LoyaltyHistory.OrderByDescending(x => x.CreatedAt).Take(30))
+        { <div class="loyalty-history__row"><div><strong>@entry.Description</strong><small>@entry.CreatedAt.ToString("dd.MM.yyyy HH:mm")</small></div><b class="@(entry.Points > 0 ? "points-plus" : "")">@(entry.Points > 0 ? "+" : "")@entry.Points</b></div> }
+        </section>
+    }
+</section>

@@ -1,0 +1,42 @@
+@model MelodyStore.Models.CheckoutViewModel
+@{ ViewData["Title"]="Оформление заказа"; }
+<section class="checkout-page page-shell">
+    <div class="checkout-heading"><span class="kicker"><i></i> БЫСТРОЕ ОФОРМЛЕНИЕ</span><h1>Оформление <em>брони</em></h1><p>Контакты, доставка и удобный способ оплаты — всё на одной странице.</p></div>
+    <form id="checkout-form" method="post" class="checkout-grid" data-bonus-balance="@Model.BonusBalance" data-loyalty-active="@User.IsInRole("User").ToString().ToLowerInvariant()">
+        <div class="checkout-fields">
+            <div asp-validation-summary="All" class="form-error"></div>
+            <section class="checkout-card">
+                <h2><span>01</span> Получатель</h2>
+                <div class="form-row"><label>Фамилия<input asp-for="LastName" required minlength="2" maxlength="80" autocomplete="family-name" placeholder="Иванов"><span asp-validation-for="LastName"></span></label><label>Имя<input asp-for="FirstName" required minlength="2" maxlength="80" autocomplete="given-name" placeholder="Иван"><span asp-validation-for="FirstName"></span></label></div>
+                <label>Отчество<input asp-for="MiddleName" required maxlength="80" autocomplete="additional-name" placeholder="Иванович"><small>Если отчества нет, укажите «Нет».</small><span asp-validation-for="MiddleName"></span></label>
+                <div class="form-row"><label>Телефон<input asp-for="Phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}" maxlength="18" aria-describedby="phone-hint"><small id="phone-hint">Для связи с курьером: +7 (999) 123-45-67.</small><span asp-validation-for="Phone"></span></label><label>Email для чека<input asp-for="Email" type="email" required maxlength="254" autocomplete="email" spellcheck="false" placeholder="name@example.ru"><span asp-validation-for="Email"></span></label></div>
+            </section>
+            <section class="checkout-card">
+                <h2><span>02</span> Адрес доставки</h2>
+                <label>Город<input asp-for="City" required maxlength="100" autocomplete="address-level2" placeholder="Москва"><span asp-validation-for="City"></span></label>
+                <label>Улица<input asp-for="Street" required maxlength="150" autocomplete="address-line1" placeholder="Тверская"><span asp-validation-for="Street"></span></label>
+                <div class="form-row"><label>Дом, корпус<input asp-for="House" required maxlength="40" autocomplete="address-line2" placeholder="12, корпус 1"><span asp-validation-for="House"></span></label><label>Квартира / офис<input asp-for="Apartment" required maxlength="40" autocomplete="address-line3" placeholder="42 или «Частный дом»"><span asp-validation-for="Apartment"></span></label></div>
+                <label>Комментарий к заказу <small>Необязательно</small><textarea asp-for="Comment" maxlength="1000" rows="3" placeholder="Подъезд, этаж, код домофона или пожелания к доставке"></textarea><span asp-validation-for="Comment"></span></label>
+            </section>
+            <section class="checkout-card"><h2><span>03</span> Способ оплаты</h2><div class="payment-methods">
+                <label><input asp-for="PaymentMethod" type="radio" value="yookassa"><span class="payment-logo yoo">Ю</span><div><strong>ЮKassa</strong><small>Все доступные способы на странице оплаты</small></div><b>›</b></label>
+                <label><input asp-for="PaymentMethod" type="radio" value="sbp"><span class="payment-logo sbp">СБП</span><div><strong>Система быстрых платежей</strong><small>Оплата через приложение вашего банка</small></div><b>›</b></label>
+                <label><input asp-for="PaymentMethod" type="radio" value="bank_card"><span class="payment-logo card">▰</span><div><strong>Банковская карта</strong><small>Данные вводятся на защищённой странице</small></div><b>›</b></label>
+                <label><input asp-for="PaymentMethod" type="radio" value="cash"><span class="payment-logo cash">₽</span><div><strong>При получении</strong><small>Наличными или картой курьеру</small></div><b>›</b></label>
+            </div></section>
+            <input asp-for="CartJson" type="hidden">
+            <section class="checkout-card loyalty-checkout"><h2>Melody Club</h2>
+                @if (User.IsInRole("User"))
+                {
+                    <p>На счёте <strong>@Model.BonusBalance баллов</strong>. 1 балл = 1 ₽, можно оплатить до 30% брони.</p>
+                    <label>Списать баллы<div class="bonus-input"><input asp-for="BonusToSpend" type="number" min="0" max="@Model.BonusBalance" inputmode="numeric"><button class="button button-secondary" type="button" id="use-max-bonus">Списать максимум</button></div><span asp-validation-for="BonusToSpend"></span></label>
+                    <small id="bonus-limit"></small>
+                }
+                else
+                { <p><a asp-controller="Account" asp-action="Login" asp-route-returnUrl="/Checkout">Войдите в профиль</a>, чтобы списать баллы и получить 5% за эту бронь.</p> }
+            </section>
+        </div>
+        <aside class="checkout-summary"><span class="eyebrow">ВАШ ЗАКАЗ</span><h2>Итого</h2><div id="checkout-items"></div><div class="checkout-line"><span>Списание баллов</span><strong id="bonus-discount">0 ₽</strong></div><div class="checkout-line points-plus"><span>Будет начислено</span><strong id="bonus-earned">0 баллов</strong></div><small class="muted">Баллы начисляются после оплаты, при оплате курьеру — после доставки.</small><div class="checkout-total"><span>К оплате</span><strong id="checkout-total">0 ₽</strong></div><button class="button button-primary button-wide" type="submit">Перейти к оплате</button><div class="checkout-secure">◇ Защищённое соединение · электронный чек</div><a asp-controller="Catalog" asp-action="Index">← Продолжить покупки</a></aside>
+    </form>
+</section>
+@section Scripts { <script src="~/js/checkout.js" asp-append-version="true"></script> }

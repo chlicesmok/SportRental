@@ -1,0 +1,20 @@
+@{ ViewData["Title"]="Регистрация"; }
+
+<section class="account-gate page-shell">
+    <div class="account-gate__card">
+        <a class="account-gate__back" asp-controller="Catalog" asp-action="Index">← Назад в каталог</a>
+        <div class="account-gate__logo"><span class="brand-mark"><i></i><i></i><i></i></span><strong>SPORT RENTAL.</strong></div>
+        <span class="eyebrow">MELODY CLUB</span>
+        <h1>Создать профиль</h1>
+        <p>Получите 500 приветственных баллов и сохраняйте историю покупок.</p>
+        <div class="account-tabs"><a asp-action="Login">Войти</a><span class="active">Регистрация</span></div>
+        <div asp-validation-summary="All" class="form-error"></div>
+        <form method="post">
+            <label>Email<input name="email" type="email" required autocomplete="email" placeholder="name@example.ru"></label>
+            <label>Пароль<input name="password" type="password" minlength="8" required autocomplete="new-password" placeholder="Не менее 8 символов"></label>
+            <label>Повторите пароль<input name="confirmation" type="password" minlength="8" required autocomplete="new-password"></label>
+            <button class="button button-primary button-wide" type="submit">Создать профиль</button>
+        </form>
+        <small class="account-consent">Нажимая кнопку, вы соглашаетесь с правилами программы лояльности.</small>
+    </div>
+</section>

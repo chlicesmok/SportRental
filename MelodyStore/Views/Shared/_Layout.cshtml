@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] — Sport Rental</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/MelodyStore.styles.css" asp-append-version="true" /> @* Если имя проекта другое, оставьте как было *@
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body>
+    <header class="site-header">
+        <div class="page-shell header-inner">
+            <a class="brand" asp-controller="Home" asp-action="Index">
+                <span class="brand-mark"><i></i><i></i><i></i></span>
+                <strong>SPORT RENTAL</strong>
+            </a>
+
+            <nav class="main-nav">
+                <a asp-controller="Home" asp-action="Index">Главная</a>
+                <a asp-controller="Catalog" asp-action="Index">Каталог</a>
+                <a asp-controller="Info" asp-action="Loyalty">Лояльность</a>
+
+                @* --- ВОТ ОНА, КНОПКА АДМИНА --- *@
+                @if (User.IsInRole("Admin"))
+                {
+                    <a asp-controller="Admin" asp-action="Index" style="color: var(--accent); font-weight: bold;">
+                        ⚙️ Админ-панель
+                    </a>
+                }
+            </nav>
+
+            <div class="header-actions">
+                <!-- Иконка избранного -->
+                <a class="icon-button" asp-controller="Catalog" asp-action="Favorites" title="Избранное">♡</a>
+
+                <!-- Корзина -->
+                <a class="icon-button" asp-controller="Checkout" asp-action="Index" title="Корзина">
+                    🛒 <span class="cart-count js-cart-count">0</span>
+                </a>
+
+                <!-- Профиль / Вход -->
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <a class="icon-button" asp-controller="Account" asp-action="Profile" title="Профиль">👤</a>
+                    <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                        <button class="icon-button" type="submit" title="Выйти">🚪</button>
+                    </form>
+                }
+                else
+                {
+                    <a class="button button-secondary" asp-controller="Account" asp-action="Login" style="padding: 8px 16px; font-size: 14px;">Войти</a>
+                }
+            </div>
+        </div>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-shell footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark"><i></i><i></i><i></i></span>
+                <strong>SPORT RENTAL</strong>
+                <p>Инвентарь для тех, кто активен.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <strong>Покупателям</strong>
+                    <a asp-controller="Catalog" asp-action="Index">Каталог</a>
+                    <a asp-controller="Info" asp-action="Loyalty">Программа лояльности</a>
+                    <a asp-controller="Info" asp-action="Warranty">Гарантия</a>
+                </div>
+                <div>
+                    <strong>Контакты</strong>
+                    <span>8 800 123-45-67</span>
+                    <span>hello@sportrental.ru</span>
+                    <span>Ежедневно, 10:00–21:00</span>
+                </div>
+            </div>
+        </div>
+        <div class="page-shell footer-bottom">
+            <p>© @DateTime.Now.Year Sport Rental. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

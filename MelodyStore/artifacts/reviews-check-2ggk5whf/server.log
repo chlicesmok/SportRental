@@ -1,0 +1,14 @@
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[58]
+      Creating key {db1ad74c-8468-4881-a38f-7bdc2830347a} with creation date 2026-10-16 17:44:18Z, activation date 2026-10-16 17:44:18Z, and expiration date 2027-01-14 17:44:18Z.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {db1ad74c-8468-4881-a38f-7bdc2830347a} may be persisted to storage in unencrypted form.
+info: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[39]
+      Writing data to file 'D:\саша_аня\MelodyStore\artifacts\reviews-check-2ggk5whf\App_Data\Keys\key-db1ad74c-8468-4881-a38f-7bdc2830347a.xml'.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:64813
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\саша_аня\MelodyStore\artifacts\reviews-check-2ggk5whf

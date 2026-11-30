@@ -1,0 +1,30 @@
+@model MelodyStore.Models.CheckoutSuccessViewModel
+@{
+    ViewData["Title"] = "Заказ оформлен";
+    var order = Model.Order;
+}
+<section class="success-page page-shell">
+    <div class="success-icon">✓</div>
+    <span class="kicker"><i></i> ЗАКАЗ ОФОРМЛЕН</span>
+    <h1>Спасибо за <em>покупку!</em></h1>
+    <p>Заказ <strong>#@order.Number</strong> принят. Подтверждение и ссылка на чек подготовлены для @order.Email.</p>
+    <div class="success-receipt"><span>@order.CreatedAt.ToString("dd.MM.yyyy HH:mm")</span><strong>@order.Total.ToString("N0") ₽</strong><small>@order.Status</small></div>
+    @if (order.BonusEarned > 0 || order.BonusSpent > 0)
+    { <p class="order-points-note">Списано @order.BonusSpent баллов · @(order.LoyaltyProcessed ? $"Начислено {order.BonusEarned}" : $"Будет начислено {order.BonusEarned} после доставки")</p> }
+    @if (Model.EligibleReviews.Count > 0)
+    {
+        <div class="success-review-links">
+            <strong>Как инструмент? Расскажите другим музыкантам:</strong>
+            @foreach (var purchase in Model.EligibleReviews)
+            {
+                <a asp-controller="Catalog" asp-action="Details" asp-route-id="@purchase.ProductId" asp-fragment="review-form">Оставить отзыв о @purchase.ProductName <span>→</span></a>
+            }
+        </div>
+    }
+    @foreach (var purchase in Model.ReviewedPurchases)
+    {
+        <p>✓ Отзыв о @purchase.ProductName уже оставлен. Спасибо!</p>
+    }
+    <div class="hero-actions"><a class="button button-primary" asp-action="Receipt" asp-route-id="@order.Id">Открыть чек</a><a class="button button-secondary" asp-controller="Catalog" asp-action="Index">Вернуться в каталог</a></div>
+</section>
+@section Scripts { <script>localStorage.removeItem('melody-cart');window.dispatchEvent(new StorageEvent('storage', {key:'melody-cart'}));</script> }

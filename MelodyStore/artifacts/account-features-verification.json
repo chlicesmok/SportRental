@@ -1,0 +1,178 @@
+[
+  {
+    "check": "delivery navigation removed",
+    "passed": true
+  },
+  {
+    "check": "guest redirected to login /Checkout",
+    "passed": true
+  },
+  {
+    "check": "guest redirected to login /Checkout/Payment/1",
+    "passed": true
+  },
+  {
+    "check": "guest redirected to login /Checkout/Success/1",
+    "passed": true
+  },
+  {
+    "check": "guest redirected to login /Checkout/Receipt/1",
+    "passed": true
+  },
+  {
+    "check": "guest redirected to login /Catalog/Favorites",
+    "passed": true
+  },
+  {
+    "check": "guest cannot submit order directly",
+    "passed": true
+  },
+  {
+    "check": "guest favorites empty",
+    "passed": true
+  },
+  {
+    "check": "register account-a@example.test",
+    "passed": true
+  },
+  {
+    "check": "register account-b@example.test",
+    "passed": true
+  },
+  {
+    "check": "favorite mutation requires csrf",
+    "passed": true
+  },
+  {
+    "check": "favorite saved for A",
+    "passed": true
+  },
+  {
+    "check": "B does not inherit A favorites",
+    "passed": true
+  },
+  {
+    "check": "accounts have independent selections",
+    "passed": true
+  },
+  {
+    "check": "logout hides favorite selection",
+    "passed": true
+  },
+  {
+    "check": "favorites restored after login",
+    "passed": true
+  },
+  {
+    "check": "authenticated checkout works",
+    "passed": true
+  },
+  {
+    "check": "profile text removed from menu",
+    "passed": true
+  },
+  {
+    "check": "management hidden from customer",
+    "passed": true
+  },
+  {
+    "check": "author sees edit and delete controls",
+    "passed": true
+  },
+  {
+    "check": "other buyer does not see author controls",
+    "passed": true
+  },
+  {
+    "check": "author edit requires csrf",
+    "passed": true
+  },
+  {
+    "check": "author delete requires csrf",
+    "passed": true
+  },
+  {
+    "check": "another account cannot edit author review",
+    "passed": true
+  },
+  {
+    "check": "another account cannot delete author review",
+    "passed": true
+  },
+  {
+    "check": "author edit validates rating and text",
+    "passed": true
+  },
+  {
+    "check": "wrong product id cannot redirect review mutation",
+    "passed": true
+  },
+  {
+    "check": "author updates text and rating",
+    "passed": true
+  },
+  {
+    "check": "edited rating reflected in catalog",
+    "passed": true
+  },
+  {
+    "check": "author can delete own review",
+    "passed": true
+  },
+  {
+    "check": "deleted review cannot be edited back into catalog",
+    "passed": true
+  },
+  {
+    "check": "author can publish again after own deletion",
+    "passed": true
+  },
+  {
+    "check": "switching accounts cannot reuse purchase cookie",
+    "passed": true
+  },
+  {
+    "check": "administrator has management menu link",
+    "passed": true
+  },
+  {
+    "check": "admin sees delete control on product page",
+    "passed": true
+  },
+  {
+    "check": "customer does not see delete control",
+    "passed": true
+  },
+  {
+    "check": "customer cannot delete review by direct post",
+    "passed": true
+  },
+  {
+    "check": "moderation requires csrf",
+    "passed": true
+  },
+  {
+    "check": "admin review deletion persists",
+    "passed": true
+  },
+  {
+    "check": "review statistics updated",
+    "passed": true
+  },
+  {
+    "check": "catalog refresh does not recreate deleted sample",
+    "passed": true
+  },
+  {
+    "check": "favorites survive restart",
+    "passed": true
+  },
+  {
+    "check": "review stays deleted after restart",
+    "passed": true
+  },
+  {
+    "check": "author edit and deletion persist across restart",
+    "passed": true
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "check": "unchanged page guest /",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Catalog",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Catalog?sale=true",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Catalog?brand=Yamaha&sort=price-asc",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Catalog/Details/1",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Catalog/Details/33",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Info/Loyalty",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Info/Warranty",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Account/Login",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Account/Register",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Account/ForgotPassword",
+    "passed": true
+  },
+  {
+    "check": "unchanged page guest /Checkout",
+    "passed": true
+  },
+  {
+    "check": "unchanged page buyer /Account/Profile",
+    "passed": true
+  },
+  {
+    "check": "unchanged page buyer /Catalog/Favorites",
+    "passed": true
+  },
+  {
+    "check": "unchanged page buyer /Catalog/Details/1",
+    "passed": true
+  },
+  {
+    "check": "unchanged page buyer /Checkout",
+    "passed": true
+  },
+  {
+    "check": "unchanged page buyer /Checkout/Payment/105",
+    "passed": true
+  },
+  {
+    "check": "unchanged page buyer /Checkout/Success/105",
+    "passed": true
+  },
+  {
+    "check": "unchanged page buyer /Checkout/Receipt/105",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Catalog",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Admin",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Admin?period=today",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Admin?period=week",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Admin?period=month",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Admin/Products",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Admin/EditProduct/1",
+    "passed": true
+  },
+  {
+    "check": "unchanged page admin /Admin/Orders",
+    "passed": true
+  },
+  {
+    "check": "existing JSON data unchanged on startup and reads",
+    "passed": true
+  }
+]

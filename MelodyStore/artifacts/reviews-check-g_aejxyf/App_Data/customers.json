@@ -1,0 +1,39 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "legacy-review@example.test",
+    "Salt": "bCKEKRZF9\u002B\u002BZ6D9gTObaXg==",
+    "PasswordHash": "CO2Q8bnOE1FnsACan3t63fzDdI2KOCKbe4vFxOUDpj8=",
+    "RegisteredAt": "2026-10-16T22:49:33.50268+03:00",
+    "LoyaltyPoints": 500,
+    "LoyaltyHistory": []
+  },
+  {
+    "Id": 2,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "review-account@example.test",
+    "Salt": "ZPsmr3hnCuUND\u002BJVGQBdAg==",
+    "PasswordHash": "uAWVVuB5M5dX3bvWvLcynLF6TEL7X2DXuDG\u002ByyQdE\u002Bc=",
+    "RegisteredAt": "2026-10-16T22:49:35.0528317+03:00",
+    "LoyaltyPoints": 4079,
+    "LoyaltyHistory": [
+      {
+        "Key": "earn:100004",
+        "Points": 3579,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-101004",
+        "CreatedAt": "2026-10-16T22:49:35.1280096+03:00"
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "different-receipt@example.test",
+    "Salt": "C\u002BS/TZ7qZP4A224RTplJxQ==",
+    "PasswordHash": "qQWbVIty/6MgsI83ErhhwvNKxZVjyq5dV49B8YBFovI=",
+    "RegisteredAt": "2026-10-16T22:49:35.464521+03:00",
+    "LoyaltyPoints": 500,
+    "LoyaltyHistory": []
+  }
+]

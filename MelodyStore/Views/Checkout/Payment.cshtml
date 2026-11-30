@@ -1,0 +1,36 @@
+@model MelodyStore.Models.Order
+@{
+    ViewData["Title"] = "Оплата заказа";
+    var method = Model.PaymentMethod switch
+    {
+        "sbp" => "СБП",
+        "bank_card" => "Банковская карта",
+        _ => "ЮKassa"
+    };
+}
+
+<section class="payment-page page-shell">
+    <div class="payment-provider">
+        <div class="payment-provider__brand">
+            <span>Ю</span><strong>Безопасная оплата</strong>
+        </div>
+        <div class="payment-provider__order">
+            <small>Заказ @Model.Number</small>
+            <h1>@Model.Total.ToString("N0") ₽</h1>
+            <p>@method</p>
+        </div>
+        <div class="payment-provider__method">
+            <span>@(Model.PaymentMethod == "sbp" ? "СБП" : "₽")</span>
+            <div>
+                <strong>@method</strong>
+                <small>@(Model.PaymentMethod == "sbp" ? "Откроется приложение выбранного банка" : "Подтверждение платежа на защищённой странице")</small>
+            </div>
+        </div>
+        <form asp-action="ConfirmPayment" method="post">
+            <input type="hidden" name="id" value="@Model.Id">
+            <button class="button button-primary button-wide" type="submit">Подтвердить оплату</button>
+        </form>
+        <a asp-action="Index">← Изменить способ оплаты</a>
+        <div class="payment-provider__trust">Замок · данные платежа защищены</div>
+    </div>
+</section>

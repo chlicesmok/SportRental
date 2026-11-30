@@ -1,0 +1,41 @@
+@model MelodyStore.Models.HomeViewModel
+@{
+    ViewData["Title"] = "Прокат спортивного инвентаря";
+}
+
+<section class="hero hero-photo page-shell">
+    <div class="hero-copy"><span class="kicker"><i></i> SPORT RENTAL · С 2008 ГОДА</span><h1>Найди инвентарь,<br>который станет <em>твоим</em></h1><p>Лыжи, сноуборды, велосипеды, туристическое снаряжение — с проверкой перед выдачей и поддержкой спортсменов.</p><div class="hero-actions"><a class="button button-primary" asp-controller="Catalog" asp-action="Index">Смотреть каталог <span>↗</span></a><a class="text-link" href="#showcase">Листать подборку ↓</a></div></div>
+    <div class="hero-stage yamaha-stage"><img src="/images/products/skis.jpg" alt="Горные лыжи на склоне"><div class="hero-product-copy"><span>SALOMON</span><strong>SKI SET</strong><small>ИНВЕНТАРЬ МЕСЯЦА</small></div></div>
+    <div class="hero-facts"><div><span>◉</span><p><strong>150 позиций</strong>в наличии</p></div><div><span>◇</span><p><strong>Доставка по РФ</strong>и курортам</p></div><div><span>☆</span><p><strong>Гарантия</strong>и сервис после проката</p></div></div>
+</section>
+
+<section class="category-section page-shell"><div class="section-heading"><div><span class="kicker"><i></i> КАТАЛОГ</span><h2>Выбирай по <em>назначению</em></h2></div><a class="text-link" asp-controller="Catalog" asp-action="Index">Все категории →</a></div><div class="category-showcase">@foreach(var category in Model.Categories){
+    <a class="category-tile" asp-controller="Catalog" asp-action="Index" asp-route-category="@category.Name" style="--category-image:url('@category.ImageUrl')"><span>@category.Count позиций</span><h3>@category.Name</h3><p>@category.Caption</p><b>→</b></a>
+}
+</div></section>
+
+<section class="offers page-shell" id="offers"><a class="offer offer-sale" asp-controller="Catalog" asp-action="Index" asp-route-sale="true"><span class="eyebrow">ОСОБАЯ ЦЕНА</span><h2>Больше спорта.<br>Меньше цена.</h2><p>Снаряжение со скидкой</p><span class="offer-arrow">→</span></a><a class="offer offer-gift" asp-controller="Account" asp-action="Register"><span class="eyebrow">ПЕРВЫЙ ПРОКАТ</span><h2>500 баллов в подарок</h2><p>После регистрации в Sport Club</p><span class="gift-box">✦</span></a><div class="offer offer-brands" id="brands"><span class="eyebrow">ПОПУЛЯРНЫЕ БРЕНДЫ</span><div class="brand-cloud"><b>Salomon</b><b>Atomic</b><b>Burton</b><b>Merida</b><b>Outventure</b><b>Nova Tour</b></div><a class="text-link" asp-controller="Catalog" asp-action="Index">Смотреть все →</a></div></section>
+
+<section class="showcase-slider page-shell" id="showcase" aria-label="Подборка инвентаря">
+    <div class="showcase-head">
+        <div><span class="kicker"><i></i> СМОТРИ И ВЫБИРАЙ</span><h2>Инвентарь <em>крупным планом</em></h2></div>
+        <div class="slider-controls"><button class="slider-prev" type="button" aria-label="Предыдущий слайд">←</button><button class="slider-next" type="button" aria-label="Следующий слайд">→</button></div>
+    </div>
+    <div class="slider-track">
+        @for (var i = 0; i < Model.Spotlight.Count; i++)
+        {
+            var product = Model.Spotlight[i];
+            <article class="showcase-slide @(i == 0 ? "active" : "")" aria-hidden="@(i != 0 ? "true" : "false")">
+                <img src="@product.ImageUrl" alt="@product.Brand @product.Name — спортивный инвентарь" width="1040" height="1040" loading="lazy">
+                <div><span>@((i + 1).ToString("D2")) · @product.Category.ToUpper()</span><h3>@product.Brand @product.Name</h3><p>@product.Description</p><a asp-controller="Catalog" asp-action="Details" asp-route-id="@product.Id">Посмотреть инвентарь →</a></div>
+            </article>
+        }
+    </div>
+</section>
+
+<section class="section page-shell" id="featured"><div class="section-heading"><div><span class="kicker"><i></i> ВЫБОР СПОРТСМЕНОВ</span><h2>Хиты Sport <em>Rental</em></h2></div><a class="text-link" asp-controller="Catalog" asp-action="Index">Весь каталог →</a></div><div class="product-grid">@foreach(var product in Model.Featured){
+    <partial name="_ProductCard" model="product" />
+}
+</div></section>
+
+<section class="about-store page-shell"><div class="about-lead"><span class="kicker"><i></i> О ПРОКАТЕ</span><h2>Спортивный инвентарь в центре <em>Sport Rental</em></h2><p>Sport Rental — лидер по прокату спортивного инвентаря в России. Мы собрали снаряжение мировых производителей для зимних и летних видов спорта в одном понятном месте.</p></div><div class="about-grid"><article><b>01</b><h3>Качество</h3><p>Прямые поставки, регулярное обслуживание и проверка перед выдачей.</p></article><article><b>02</b><h3>Сервис</h3><p>Консультации инструкторов, удобная доставка и понятные правила возврата.</p></article><article><b>03</b><h3>Удобство оплаты</h3><p>Карта, СБП, ЮKassa и оплата при получении. Залог возвращается после сдачи.</p></article><article><b>04</b><h3>Онлайн-бронирование</h3><p>Выбирайте дома, сравнивайте характеристики и получайте скидки и баллы.</p></article><article><b>05</b><h3>Доставка в регионы</h3><p>Самовывоз или транспортная компания по России, включая курорты.</p></article><article><b>06</b><h3>Корпоративам</h3><p>Специальные условия для групп, турфирм и спортивных школ.</p></article></div></section>

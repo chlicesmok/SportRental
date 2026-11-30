@@ -1,0 +1,14 @@
+[
+  {
+    "Email": "admin@melody.local",
+    "DisplayName": "\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440",
+    "Salt": "H8IUZSP3UH90wOtIf1QCRw==",
+    "PasswordHash": "MwkPWKqq0gEyVe8riqcrlpyd6rD0ibbK2z/\u002BaJHaZx4="
+  },
+  {
+    "Email": "anya@melody.local",
+    "DisplayName": "\u0410\u043D\u044F",
+    "Salt": "FtXT6XGQli7NbSXd81/ZLQ==",
+    "PasswordHash": "G0iqI0/6HTe9916Q/ytVrEj1c0nE8KLJr30IILc6fO8="
+  }
+]

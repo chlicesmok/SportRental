@@ -1,0 +1,20 @@
+@{ ViewData["Title"] = "Вход в профиль"; }
+
+<section class="account-gate page-shell">
+    <div class="account-gate__card">
+        <a class="account-gate__back" asp-controller="Catalog" asp-action="Index">← Назад в каталог</a>
+        <div class="account-gate__logo"><span class="brand-mark"><i></i><i></i><i></i></span><strong>SPORT RENTAL.</strong></div>
+        <span class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</span>
+        <h1>Вход или регистрация</h1>
+        <p>Заказы, бонусы и избранные инструменты будут храниться в одном месте.</p>
+        <div class="account-tabs"><span class="active">Войти</span><a asp-action="Register">Регистрация</a></div>
+        <div asp-validation-summary="All" class="form-error"></div>
+        <form method="post">
+            <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl">
+            <label>Email<input type="email" name="email" placeholder="name@example.ru" autocomplete="username" required></label>
+            <label>Пароль<span class="input-wrap"><input type="password" name="password" placeholder="Не менее 8 символов" autocomplete="current-password" required><button type="button" class="password-toggle" aria-label="Показать пароль">◉</button></span></label>
+            <div class="form-meta"><label class="check"><input type="checkbox" name="remember" value="true"><span>Запомнить меня</span></label><a asp-action="ForgotPassword">Забыли пароль?</a></div>
+            <button class="button button-primary button-wide" type="submit">Продолжить <span>→</span></button>
+        </form>
+    </div>
+</section>

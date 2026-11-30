@@ -1,0 +1,194 @@
+[
+  {
+    "check": "discount selection includes exactly discounted products",
+    "passed": true
+  },
+  {
+    "check": "discount survives sorting and category filtering",
+    "passed": true
+  },
+  {
+    "check": "all 150 models have readable model-specific specification rows",
+    "passed": true
+  },
+  {
+    "check": "all model descriptions are distinct",
+    "passed": true
+  },
+  {
+    "check": "product page 1 renders full photo and specifications",
+    "passed": true
+  },
+  {
+    "check": "product page 33 renders full photo and specifications",
+    "passed": true
+  },
+  {
+    "check": "product page 59 renders full photo and specifications",
+    "passed": true
+  },
+  {
+    "check": "product page 106 renders full photo and specifications",
+    "passed": true
+  },
+  {
+    "check": "favorites requires account login",
+    "passed": true
+  },
+  {
+    "check": "local font available /fonts/Manrope.ttf",
+    "passed": true
+  },
+  {
+    "check": "local font available /fonts/Unbounded.ttf",
+    "passed": true
+  },
+  {
+    "check": "registered buyer receives usable profile",
+    "passed": true
+  },
+  {
+    "check": "favorites has separate page with empty-state and product IDs",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid LastName Иванов123",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid FirstName 12",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid MiddleName Иванович3",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid House 12/4",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid Apartment 42<script>",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid Email hello@world",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid Email hello@a..ru",
+    "passed": true
+  },
+  {
+    "check": "registration rejects incomplete email hello@world",
+    "passed": true
+  },
+  {
+    "check": "registration rejects incomplete email hello@a..ru",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid bonus spending -1",
+    "passed": true
+  },
+  {
+    "check": "server rejects invalid bonus spending 501",
+    "passed": true
+  },
+  {
+    "check": "guest cannot spend account points",
+    "passed": true
+  },
+  {
+    "check": "duplicate cart rows cannot bypass stock check",
+    "passed": true
+  },
+  {
+    "check": "bonus order reaches payment",
+    "passed": true
+  },
+  {
+    "check": "bonus deducted once and total recalculated on server",
+    "passed": true
+  },
+  {
+    "check": "payment credits five percent",
+    "passed": true
+  },
+  {
+    "check": "repeat payment does not duplicate points",
+    "passed": true
+  },
+  {
+    "check": "receipt includes spent and earned points",
+    "passed": true
+  },
+  {
+    "check": "admin can authenticate",
+    "passed": true
+  },
+  {
+    "check": "customer cannot mutate order status",
+    "passed": true
+  },
+  {
+    "check": "invalid order status is rejected",
+    "passed": true
+  },
+  {
+    "check": "backward order transition rejected",
+    "passed": true
+  },
+  {
+    "check": "admin sets status Собирается",
+    "passed": true
+  },
+  {
+    "check": "admin sets status Передан в доставку",
+    "passed": true
+  },
+  {
+    "check": "admin sets status В пути",
+    "passed": true
+  },
+  {
+    "check": "admin sets status Передан курьеру",
+    "passed": true
+  },
+  {
+    "check": "buyer sees live status and history",
+    "passed": true
+  },
+  {
+    "check": "cancellation restores inventory and net point balance",
+    "passed": true
+  },
+  {
+    "check": "repeat cancellation does not duplicate refunds",
+    "passed": true
+  },
+  {
+    "check": "cancelled order cannot be paid",
+    "passed": true
+  },
+  {
+    "check": "cancelled purchase cannot publish review",
+    "passed": true
+  },
+  {
+    "check": "cash order reserves points without immediate earning",
+    "passed": true
+  },
+  {
+    "check": "delivered cash order earns points once",
+    "passed": true
+  },
+  {
+    "check": "loyalty balance and status survive restart",
+    "passed": true
+  },
+  {
+    "check": "repeated action after restart preserves final status and balance",
+    "passed": true
+  }
+]

@@ -1,0 +1,47 @@
+@inject MelodyStore.Services.OrderService OrderService
+@{
+    var adminName = "Администратор";
+    var initials = "А";
+}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>@ViewData["Title"] — Melody Admin</title>
+    <script>document.documentElement.dataset.theme=localStorage.getItem('melody-theme')||'dark';</script>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+</head>
+<body class="admin-body">
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    <aside class="admin-sidebar">
+        <a class="brand" asp-controller="Admin" asp-action="Index"><span class="brand-mark"><i></i><i></i><i></i></span><span>MELODY</span><small>ADMIN</small></a>
+        <nav>
+            <span>РАБОЧЕЕ ПРОСТРАНСТВО</span>
+            <a asp-controller="Admin" asp-action="Index" class="@(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")"><i>⌁</i> Обзор</a>
+            <a asp-controller="Admin" asp-action="Products" class="@(ViewContext.RouteData.Values["action"]?.ToString() == "Products" ? "active" : "")"><i>◇</i> Товары</a>
+            <a asp-controller="Admin" asp-action="Orders" class="@(ViewContext.RouteData.Values["action"]?.ToString() == "Orders" ? "active" : "")"><i>▤</i> Заказы <b>@OrderService.All.Count</b></a>
+        </nav>
+        <a class="admin-back" asp-controller="Home" asp-action="Index">← Вернуться в магазин</a>
+    </aside>
+    <div class="admin-main">
+        <header class="admin-header">
+            <div><span class="eyebrow">MELODY CONTROL</span><strong>@ViewData["Title"]</strong></div>
+            <div>
+                <button class="icon-button theme-toggle" type="button" aria-label="Переключить тему"><span class="theme-icon">☼</span></button>
+                <div class="admin-profile"><span>@initials</span><div><strong>@adminName</strong><small>Управление магазином</small></div></div>
+                <form asp-controller="Account" asp-action="Logout" method="post"><button class="table-action" type="submit" title="Выйти" aria-label="Выйти">↪</button></form>
+            </div>
+        </header>
+        <main class="admin-content" id="main-content">
+            @if (TempData["Message"] is string adminMessage)
+            {
+                <div class="admin-notice">@adminMessage</div>
+            }
+            @RenderBody()
+        </main>
+    </div>
+    <div class="toast" role="status" aria-live="polite">Готово</div>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/admin.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

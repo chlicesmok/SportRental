@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "legacy-review@example.test",
+    "Salt": "l5C2WKtrjiMAeCp1SVr8NQ==",
+    "PasswordHash": "UuNHAbnPtXWxgfKoDLj6WE8ph72HeG4pVRcG/tFHBYk=",
+    "RegisteredAt": "2026-10-16T20:45:40.7456196+03:00",
+    "LoyaltyPoints": 500
+  },
+  {
+    "Id": 2,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "review-account@example.test",
+    "Salt": "\u002BPDsR43/cjPjNArUdIgs3w==",
+    "PasswordHash": "2uyI9t3XbT1oRvZLs5T2Pg\u002BmLcrQk5\u002BewhIKKr0S\u002BFI=",
+    "RegisteredAt": "2026-10-16T20:45:41.3406951+03:00",
+    "LoyaltyPoints": 500
+  },
+  {
+    "Id": 3,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "different-receipt@example.test",
+    "Salt": "iClYWZuyrDtGj1yO6biuEA==",
+    "PasswordHash": "dshVswWlYEYRUefGwysEPy4FDDSa9L/tl23EavvGGsI=",
+    "RegisteredAt": "2026-10-16T20:45:41.5983649+03:00",
+    "LoyaltyPoints": 500
+  }
+]

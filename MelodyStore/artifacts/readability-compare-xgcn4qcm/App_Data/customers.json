@@ -1,0 +1,60 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "sfddsfds@sdfds.com",
+    "Salt": "pcvhJECpmV5\u002B8BF16Zhl6w==",
+    "PasswordHash": "kablhdcQWnnXC8fAIkDZ5e5qNsEN8vzOSVu9b3pFroQ=",
+    "RegisteredAt": "2026-10-17T08:24:38.3496939+03:00",
+    "LoyaltyPoints": 6704,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-17T08:24:38.3502402+03:00"
+      },
+      {
+        "Key": "spend:104",
+        "Points": -500,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1104",
+        "CreatedAt": "2026-10-17T08:27:00.2682481+03:00"
+      },
+      {
+        "Key": "earn:104",
+        "Points": 6704,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1104",
+        "CreatedAt": "2026-10-17T08:27:02.3729605+03:00"
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "readability-check@example.test",
+    "Salt": "pURckT3AGJ\u002BcBPJIKd7WKg==",
+    "PasswordHash": "AWqHL8DQcaA\u002BspqKspdAzxipRbkqKYWEkCwaDQ/KuvQ=",
+    "RegisteredAt": "2026-10-20T18:54:52.3969616+03:00",
+    "LoyaltyPoints": 3759,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-20T18:54:52.3970285+03:00"
+      },
+      {
+        "Key": "spend:105",
+        "Points": -100,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1105",
+        "CreatedAt": "2026-10-20T18:54:52.5276957+03:00"
+      },
+      {
+        "Key": "earn:105",
+        "Points": 3359,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1105",
+        "CreatedAt": "2026-10-20T18:54:52.5639128+03:00"
+      }
+    ]
+  }
+]

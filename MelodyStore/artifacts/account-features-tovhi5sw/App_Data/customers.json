@@ -1,0 +1,65 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "sfddsfds@sdfds.com",
+    "Salt": "pcvhJECpmV5\u002B8BF16Zhl6w==",
+    "PasswordHash": "kablhdcQWnnXC8fAIkDZ5e5qNsEN8vzOSVu9b3pFroQ=",
+    "RegisteredAt": "2026-10-17T08:24:38.3496939+03:00",
+    "LoyaltyPoints": 6704,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-17T08:24:38.3502402+03:00"
+      },
+      {
+        "Key": "spend:104",
+        "Points": -500,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1104",
+        "CreatedAt": "2026-10-17T08:27:00.2682481+03:00"
+      },
+      {
+        "Key": "earn:104",
+        "Points": 6704,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1104",
+        "CreatedAt": "2026-10-17T08:27:02.3729605+03:00"
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "account-a@example.test",
+    "Salt": "jbZI/dowbiRK4w8QckyEoQ==",
+    "PasswordHash": "jsZGfhfBiP31YDpRwo4IpFaEhASnALc3noXKyPQ01w0=",
+    "RegisteredAt": "2026-10-20T10:08:29.4623006+03:00",
+    "LoyaltyPoints": 500,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-20T10:08:29.4623635+03:00"
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "account-b@example.test",
+    "Salt": "YYWeFBPbN7vds5XE0S/tMQ==",
+    "PasswordHash": "cKj3sgHY40Q4TXh9xjWDNbzh\u002BiWf9Ll9AC\u002BQ18cBPYA=",
+    "RegisteredAt": "2026-10-20T10:08:29.5778015+03:00",
+    "LoyaltyPoints": 500,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-20T10:08:29.5778051+03:00"
+      }
+    ]
+  }
+]

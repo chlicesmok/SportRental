@@ -1,0 +1,27 @@
+@model MelodyStore.Models.Product
+@{ Layout="_AdminLayout"; ViewData["Title"]="Редактирование товара"; }
+<div class="admin-title"><div><h1>Редактировать товар</h1><p>#@Model.Id.ToString("D4") · изменения сохранятся в каталоге.</p></div><a class="button button-secondary" asp-action="Products">← Назад</a></div>
+<section class="admin-panel edit-product-panel">
+    <form asp-action="EditProduct" method="post" enctype="multipart/form-data">
+        <input type="hidden" asp-for="Id">
+        <input type="hidden" asp-for="Rating"><input type="hidden" asp-for="Reviews"><input type="hidden" asp-for="Badge"><input type="hidden" asp-for="Accent"><input type="hidden" asp-for="PhotoCredit">
+        <div class="edit-product-preview">
+            <img src="@Model.ImageUrl" alt="@Model.Name">
+            <label class="photo-upload photo-upload--compact" for="photo-input">
+                <strong>Заменить фото</strong>
+                <small>Нажмите и выберите файл с компьютера</small>
+                <input type="file" id="photo-input" name="photo" accept="image/*">
+            </label>
+        </div>
+        <div class="edit-product-fields">
+            <div class="form-row"><label>Название<input asp-for="Name" required></label><label>Бренд<input asp-for="Brand" required></label></div>
+            <div class="form-row"><label>Категория<select asp-for="Category"><option>Электрогитары</option><option>Акустические гитары</option><option>Бас-гитары</option><option>Клавишные</option><option>Ударные</option><option>Наушники</option><option>Микрофоны</option><option>Усилители</option><option>Студийное оборудование</option><option>DJ и электронная музыка</option></select></label><label>Остаток<input asp-for="Stock" type="number" min="0"></label></div>
+            <div class="form-row"><label>Цена<input asp-for="Price" type="number" min="1"></label><label>Старая цена<input asp-for="OldPrice" type="number" min="0"></label></div>
+            <label>Ссылка на фото или URL<input asp-for="ImageUrl" placeholder="/images/products/... или https://..."></label>
+            <label>Описание<textarea asp-for="Description" rows="4"></textarea></label>
+            <label>Характеристики (по одной строке)<textarea name="Features" rows="4">@string.Join("\n",Model.Features)</textarea></label>
+            <label class="inline-check"><input asp-for="IsFeatured"> Показывать на главной</label>
+            <div class="modal-actions"><button class="button button-primary" type="submit">Сохранить изменения</button></div>
+        </div>
+    </form>
+</section>

@@ -1,0 +1,92 @@
+@model IReadOnlyList<MelodyStore.Models.Product>
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Товары";
+    var categories = new[] { "Электрогитары", "Акустические гитары", "Бас-гитары", "Клавишные", "Ударные", "Наушники", "Микрофоны", "Усилители", "Студийное оборудование", "DJ и электронная музыка" };
+}
+
+<div class="admin-title">
+    <div>
+        <h1>Товары</h1>
+        <p>@Model.Count позиций · @Model.Count(x => x.Stock > 0) в наличии · @Model.Count(x => x.Stock > 0 && x.Stock < 5) заканчиваются</p>
+    </div>
+    <button class="button button-primary" type="button" id="open-add-product">＋ Добавить товар</button>
+</div>
+
+<section class="admin-panel admin-table-panel">
+    <div class="products-toolbar">
+        <label class="admin-search">⌕ <input type="search" placeholder="Поиск по товарам, бренду, категории" aria-label="Поиск по товарам"></label>
+        <div class="filter-group">
+            <button class="filter-button active" type="button">Все <b>@Model.Count</b></button>
+            <button class="filter-button" type="button">В наличии <b>@Model.Count(x => x.Stock > 0)</b></button>
+            <button class="filter-button" type="button">Мало <b>@Model.Count(x => x.Stock > 0 && x.Stock < 5)</b></button>
+        </div>
+    </div>
+    <div class="table-wrap">
+        <table class="products-table">
+            <thead><tr><th>Товар</th><th>Категория</th><th>Цена</th><th>Остаток</th><th>Статус</th><th></th></tr></thead>
+            <tbody>
+                @foreach (var product in Model)
+                {
+                    <tr data-stock="@product.Stock">
+                        <td>
+                            <div class="table-product">
+                                <span style="--product-accent:@product.Accent"><img src="@product.ImageUrl" alt="" loading="lazy"></span>
+                                <div><strong>@product.Name</strong><small>@product.Brand · #@product.Id.ToString("D4")</small></div>
+                            </div>
+                        </td>
+                        <td>@product.Category</td>
+                        <td><strong>@product.Price.ToString("N0") ₽</strong></td>
+                        <td>@product.Stock шт.</td>
+                        <td><span class="status @(product.Stock < 5 ? "status-work" : "status-done")">@(product.Stock < 5 ? "Мало" : "В наличии")</span></td>
+                        <td>
+                            <div class="table-actions">
+                                <a class="table-action table-action--text" asp-controller="Catalog" asp-action="Details" asp-route-id="@product.Id" asp-fragment="product-reviews" title="Отзывы товара">Отзывы</a>
+                                <a class="table-action" asp-action="EditProduct" asp-route-id="@product.Id" aria-label="Редактировать" title="Редактировать">✎</a>
+                                <form asp-action="DeleteProduct" method="post" onsubmit="return confirm('Удалить товар «@product.Name»?')"><input type="hidden" name="id" value="@product.Id"><button class="table-action danger" type="submit" aria-label="Удалить" title="Удалить">×</button></form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<div class="admin-modal" id="add-product-modal" aria-hidden="true">
+    <div class="admin-modal__overlay" data-close-modal></div>
+    <div class="admin-modal__card" role="dialog" aria-modal="true" aria-label="Новый товар">
+        <div class="form-head">
+            <div><span class="eyebrow">КАТАЛОГ</span><h2>Новый товар</h2></div>
+            <button class="table-action" type="button" data-close-modal aria-label="Закрыть">×</button>
+        </div>
+        <form asp-action="AddProduct" method="post" enctype="multipart/form-data" class="product-form">
+            <label class="photo-upload" for="photo-input">
+                <img class="photo-upload__preview" id="photo-preview" alt="" hidden>
+                <span class="photo-upload__icon" id="photo-icon">🖼</span>
+                <strong>Добавить фото</strong>
+                <small id="photo-hint">Нажмите и выберите файл · JPG, PNG, WEBP, GIF до 5 МБ</small>
+                <input type="file" id="photo-input" name="photo" accept="image/*">
+            </label>
+            <label>Ссылка на фото (если без файла)<input name="ImageUrl" placeholder="/images/products/... или https://..."></label>
+            <label>Название<input name="Name" required placeholder="Например: Player II Stratocaster"></label>
+            <div class="form-row">
+                <label>Бренд<input name="Brand" required placeholder="Fender"></label>
+                <label>Категория<select name="Category">@foreach (var category in categories) { <option>@category</option> }</select></label>
+            </div>
+            <div class="form-row">
+                <label>Цена, ₽<input name="Price" type="number" min="1" required placeholder="62990"></label>
+                <label>Старая цена, ₽<input name="OldPrice" type="number" min="0" placeholder="необязательно"></label>
+            </div>
+            <div class="form-row">
+                <label>Остаток, шт<input name="Stock" type="number" min="0" value="1" required></label>
+                <label>Показывать на главной<select name="IsFeatured"><option value="false">Нет</option><option value="true">Да</option></select></label>
+            </div>
+            <label>Описание<textarea name="Description" rows="3" placeholder="Короткое описание товара"></textarea></label>
+            <div class="modal-actions">
+                <button class="button button-primary" type="submit">Сохранить товар</button>
+                <button class="button button-secondary" type="button" data-close-modal>Отмена</button>
+            </div>
+        </form>
+    </div>
+</div>

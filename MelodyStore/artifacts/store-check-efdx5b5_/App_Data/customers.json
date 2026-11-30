@@ -1,0 +1,11 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "qa-check@example.test",
+    "Salt": "X7BJXvywmoZ8vBpEuk/q2Q==",
+    "PasswordHash": "v7K8l6vdhkVBfGHmUSprYIlt5x1IML45o85YEJRx7h8=",
+    "RegisteredAt": "2026-10-16T18:05:14.8695357+03:00",
+    "LoyaltyPoints": 500
+  }
+]

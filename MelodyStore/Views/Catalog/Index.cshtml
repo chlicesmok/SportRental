@@ -1,0 +1,38 @@
+@model IReadOnlyList<MelodyStore.Models.Product>
+@{
+    ViewData["Title"] = "Прокат инвентаря";
+    var categories = (string[])ViewBag.Categories;
+    var activeCategory = (string)ViewBag.Category;
+    var sale = (bool)ViewBag.Sale;
+}
+
+<section class="catalog-hero page-shell">
+    <span class="kicker"><i></i> НАЙДИ СВОЙ ИНВЕНТАРЬ</span>
+    <div><h1>@(sale ? "Товары со скидкой" : "Каталог снаряжения")</h1><p>@Model.Count позиций в подборке</p></div>
+    <form class="catalog-search" method="get"><input type="hidden" name="sale" value="@sale.ToString().ToLowerInvariant()"><input type="hidden" name="category" value="@activeCategory"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg><input type="search" name="query" value="@ViewBag.Query" placeholder="Поиск по каталогу" aria-label="Поиск"><button type="submit">Найти</button></form>
+</section>
+
+<section class="catalog-layout page-shell">
+    <aside class="filters">
+        <div class="filter-head"><strong>Категории</strong><span>@categories.Length</span></div>
+        <a class="@(activeCategory == "Все" && !sale ? "active" : "")" asp-action="Index">Все позиции <span>→</span></a>
+        <a class="@(sale && activeCategory == "Все" ? "active" : "")" asp-action="Index" asp-route-sale="true">Товары со скидкой <span>%</span></a>
+        @foreach (var category in categories)
+        {
+            <a class="@(activeCategory == category ? "active" : "")" asp-action="Index" asp-route-category="@category" asp-route-sale="@(sale ? "true" : null)">@category <span>→</span></a>
+        }
+    </aside>
+    <div>
+        <div class="catalog-toolbar"><span>Показано: <strong>@Model.Count</strong></span><form method="get"><input type="hidden" name="sale" value="@sale.ToString().ToLowerInvariant()"><input type="hidden" name="category" value="@activeCategory"><input type="hidden" name="query" value="@ViewBag.Query"><input type="hidden" name="brand" value="@ViewBag.Brand"><select name="sort" aria-label="Сортировка" onchange="this.form.submit()"><option value="popular" selected="@(ViewBag.Sort == "popular")">Сначала популярные</option><option value="price-asc" selected="@(ViewBag.Sort == "price-asc")">Сначала дешевле</option><option value="price-desc" selected="@(ViewBag.Sort == "price-desc")">Сначала дороже</option><option value="rating" selected="@(ViewBag.Sort == "rating")">По рейтингу</option></select></form></div>
+        @if (Model.Count == 0)
+        {
+            <div class="empty-state"><h2>В этой подборке пока нет позиций</h2><p>Попробуйте другую категорию или измените запрос.</p><a class="button button-secondary" asp-action="Index">Весь каталог</a></div>
+        }
+        <div class="product-grid catalog-grid">
+            @foreach (var product in Model)
+            {
+                <partial name="_ProductCard" model="product" />
+            }
+        </div>
+    </div>
+</section>

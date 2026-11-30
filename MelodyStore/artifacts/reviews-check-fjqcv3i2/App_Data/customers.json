@@ -1,0 +1,59 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "legacy-review@example.test",
+    "Salt": "WuDbstuHM4A2eg6qcKj0WQ==",
+    "PasswordHash": "9EWBZ3fk6lXNNxNPhjJzmwIy36TodEesNpBKRnSlCCg=",
+    "RegisteredAt": "2026-10-16T22:59:36.7843068+03:00",
+    "LoyaltyPoints": 500,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-16T22:59:36.7845625+03:00"
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "review-account@example.test",
+    "Salt": "iTZCa/bGUB7fgXZdIvXlww==",
+    "PasswordHash": "j6r2gKBDJRjRUPTyHZ1YrpKLIp/bVKqqhd9gh0Kv8cI=",
+    "RegisteredAt": "2026-10-16T22:59:37.7164405+03:00",
+    "LoyaltyPoints": 4079,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-16T22:59:37.7164474+03:00"
+      },
+      {
+        "Key": "earn:100004",
+        "Points": 3579,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-101004",
+        "CreatedAt": "2026-10-16T22:59:37.8057969+03:00"
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "different-receipt@example.test",
+    "Salt": "xepmXg2ImzsJdf/YyjYRlg==",
+    "PasswordHash": "dDp/sApo9U4b66JL\u002BOQLrXDfC96FHhhuwM95A4FJQAY=",
+    "RegisteredAt": "2026-10-16T22:59:38.2090065+03:00",
+    "LoyaltyPoints": 500,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-16T22:59:38.2090152+03:00"
+      }
+    ]
+  }
+]

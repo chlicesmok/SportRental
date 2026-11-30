@@ -1,0 +1,931 @@
+[
+  {
+    "id": 1,
+    "source": "https://www.fender.com/products/player-ii-stratocaster",
+    "features": [
+      "Тип: электрогитара Stratocaster",
+      "Корпус: ольха (Polar White)",
+      "Гриф: клён, профиль Modern C",
+      "Накладка грифа: палисандр (Polar White)",
+      "Мензура: 25,5 дюйма (648 мм)",
+      "Количество ладов: 22 Medium Jumbo",
+      "Звукосниматели: 3 × Player Series Alnico V Single-Coil",
+      "Бридж: двухопорное синхронизированное тремоло",
+      "Переключатель: 5 положений"
+    ]
+  },
+  {
+    "id": 2,
+    "source": "https://simme.fo/products/fender-player-ii-telecaster%C2%AE-butterscotch-blonde",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 3,
+    "source": "https://www.creamcitymusic.com/fender-vintera-ii-60s-stratocaster-rosewood-olympic-white/",
+    "features": []
+  },
+  {
+    "id": 4,
+    "source": "https://www.getloudmusic.ca/gibson-les-paul-standard-60s-figured-top-sixties-c.html",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 5,
+    "source": "https://gibsonguitaravenue.com.sg/products/gibson-sg-standard-electric-malaysia-guitar-heritage-cherry",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 6,
+    "source": "https://www.chicagomusicexchange.com/products/epiphone-les-paul-custom-alpine-white-2059053",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 7,
+    "source": "https://www.yamaha.com/ja/about/experience/innovation-road/collection/detail/3127/",
+    "features": []
+  },
+  {
+    "id": 8,
+    "source": "https://www.musicbliss.com.my/products/yamaha-pacifica-pac612viix-malaysia-electric-guitar-vintage-white",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 9,
+    "source": "https://www.creamcitymusic.com/ibanez-rg550-rg-genesis-collection-electric-blue/",
+    "features": []
+  },
+  {
+    "id": 10,
+    "source": "https://www.zzounds.com/item--IBAAZ2204N",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 11,
+    "source": "https://chucklevins.com/products/prs-se-custom-24-electric-guitar-turquoise",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 12,
+    "source": "https://www.chicagomusicexchange.com/products/prs-se-silver-sky-maple-moon-white-2488994",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 13,
+    "source": "https://www.session.de/products/esp-ltd-ec-1000-blk-fluence/",
+    "features": []
+  },
+  {
+    "id": 14,
+    "source": "https://www.schecter-guitars.de/gitarren/sls-elite-serie/c-1-sls-elite",
+    "features": []
+  },
+  {
+    "id": 15,
+    "source": "https://www.russomusic.com/products/gretsch-g2622-streamliner-center-block-black",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 16,
+    "source": "https://www.musicworks.co.nz/yamaha-fg830-dreadnought-acoustic-guitar-natural-fg830nt",
+    "features": []
+  },
+  {
+    "id": 17,
+    "source": "https://vietmusic.vn/products/dan-guitar-yamaha-ll16-are-acoustic",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 18,
+    "source": "https://www.ma2da-online.net/product/16867",
+    "features": []
+  },
+  {
+    "id": 19,
+    "source": "https://www.sweelee.ph/products/fender-redondo-player-dreadnought-acoustic-guitar-walnut-fb-sunburst",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 20,
+    "source": "https://www.chicagomusicexchange.com/products/taylor-214ce-deluxe-sitkarosewood-natural-es2-990173",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 21,
+    "source": "https://www.gear4music.com/Guitar-and-Bass/Taylor-GS-Mini-Mahogany-Acoustic-Guitar-Secondhand/6NPR",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 22,
+    "source": "https://www.zzounds.com/item--MRTD10E",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 23,
+    "source": "https://www.guitarstore.ae/products/martin-lx1-little-martin",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 24,
+    "source": "https://www.guitarguitar.co.uk/product/250206436849008--gibson-j-45-standard-natural",
+    "features": []
+  },
+  {
+    "id": 25,
+    "source": "https://www.chicagomusicexchange.com/products/epiphone-modern-hummingbird-studio-natural-2334160",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 26,
+    "source": "https://engadinemusic.com.au/products/ibanez-aeg50-acoustic-electric-guitar",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 27,
+    "source": "https://jam.ua/ua/cort_earth70_op?srsltid=AfmBOorNjmoBV8QF0kuDALOoWU0MyPu7JLz8b-FUyxabpvnBIlb6Pp5n",
+    "features": []
+  },
+  {
+    "id": 28,
+    "source": "https://takamine.co.uk/products/gd30ce",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 29,
+    "source": "https://www.hotsound-store.com/crafter-lite-g16-grand-auditorium-akustische-gitarre-mit-fichtendecke-massiv-15554",
+    "features": []
+  },
+  {
+    "id": 30,
+    "source": "https://pelicanbeachmusic.com/pt-br/products/alvarez-artist-series-ad60-dreadnought-acoustic-guitar",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 31,
+    "source": "https://www.chicagomusicexchange.com/products/fender-player-ii-jazz-bass-hialeah-yellow-2038835",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 32,
+    "source": "https://www.session.de/products/fender-player-ii-precision-bass-rw-pw/",
+    "features": []
+  },
+  {
+    "id": 33,
+    "source": "https://www.fender.com/products/classic-vibe-60s-jazz-bass",
+    "features": [
+      "Тип: четырёхструнная бас-гитара",
+      "Мензура: 34 дюйма (864 мм)",
+      "Звукосниматели: 2 × Fender-Designed Alnico Single-Coil",
+      "Профиль грифа: C",
+      "Количество ладов: 20"
+    ]
+  },
+  {
+    "id": 34,
+    "source": "https://www.riskomusic.com/products/yamaha-trbx304ftb-889025129589?srsltid=AfmBOorOiIrpRxQi7kI17dRg_QQPvidXmC5jcI8M-CcFvO9_nB7FoIDp",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 35,
+    "source": "https://www.loganspianos.com.au/products/yamaha-bb734a",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 36,
+    "source": "https://www.americanmusical.com/p/ibanez-sr300e-electric-bass-guitar",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 37,
+    "source": "https://www.creamcitymusic.com/ibanez-btb745-standard-5-string-electric-bass-in-natural-low-gloss/",
+    "features": []
+  },
+  {
+    "id": 38,
+    "source": "https://www.zzounds.com/item--WARRBCB4A",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 39,
+    "source": "https://hiendguitar.com/products/ernie-ball-music-man-stingray-special-bass-guitar-speed-blue-with-rosewood-fingerboard-f96542",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 40,
+    "source": "https://www.pitbullaudio.com/sterling-by-music-man-sub-series-ray4-4-string-electric-bass-vintage-cream.html",
+    "features": [
+      "Ширина порожка: 38mm",
+      "Бридж: Fixed",
+      "Звукосниматели: H"
+    ]
+  },
+  {
+    "id": 41,
+    "source": "https://allegrosupplies.com.au/products/cort-action-bass-plus-bass-guitar",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 42,
+    "source": "https://www.zzounds.com/item--SCESTS4",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 43,
+    "source": "https://www.russomusic.com/products/epiphone-thunderbird-60s-bass-alpine-white",
+    "features": [
+      "Материал корпуса: Mahogany",
+      "Материал грифа: 7-Ply; Mahogany / Walnut Layered",
+      "Накладка грифа: Indian Laurel",
+      "Размер ладов: Medium Jumbo",
+      "Мензура: 34\"",
+      "Бридж: 1960s TB-Bass Tune-o-matic; Adjustable"
+    ]
+  },
+  {
+    "id": 44,
+    "source": "https://www.miche.com.co/products/bajo-electrico-jackson-js3q-iv-spectra-4-cuerdas-azul",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 45,
+    "source": "https://vietmusic.vn/products/dan-guitar-bass-sire-marcus-miller-v7-4-string-2nd-generation-alder",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 46,
+    "source": "https://promusig.ch/produkt/24916-yamaha-p-225-white.aspx",
+    "features": []
+  },
+  {
+    "id": 47,
+    "source": "https://www.alamomusic.com/products/yamaha-ck61-61-key-stage-keyboard-w-built-in-speakers",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 48,
+    "source": "https://www.shopfavs.com.br/teclado-yamaha-psr-sx600-arranjador-preto",
+    "features": []
+  },
+  {
+    "id": 49,
+    "source": "https://elmelid.se/roland-fp-30x-wh-white-digital-piano",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 50,
+    "source": "https://www.zuhalmuzik.com/roland-rd-88-siyah-dijital-tanabilir-sahne-piyanosu-rd-88-ex",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 51,
+    "source": "https://moogaudio.com/products/roland-juno-d6-61-note-performance-synthesizer",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 52,
+    "source": "https://shop.cyuncai.com/korg-kross-2-61",
+    "features": [
+      "Количество клавиш: 61",
+      "Пэды: 16 x pads (8 banks)",
+      "Полифония: 120 Notes",
+      "Пресеты: 1075",
+      "USB: 1 x Type B",
+      "MIDI: In/Out"
+    ]
+  },
+  {
+    "id": 53,
+    "source": "https://www.gear4music.com/Keyboards-and-Pianos/Korg-B2-Digital-Piano-Black-Ex-Demo/82BJ",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 54,
+    "source": "https://www.otaiweb.com/shop-item-fidp17257.html",
+    "features": []
+  },
+  {
+    "id": 55,
+    "source": "https://www.musik-produktiv.de/casio-cdp-s110-we.html",
+    "features": []
+  },
+  {
+    "id": 56,
+    "source": "https://www.casiomusic.co.nz/products/px-s3100",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 57,
+    "source": "https://www.univers-sons.com/nord-lead-stage-4-88-p88578.html",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 58,
+    "source": "https://www.sonovente.com/studiologic-numa-x-piano-73-p91877.html",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 59,
+    "source": "https://www.arturia.com/products/hybrid-synths/keylab-essential-mk3/overview",
+    "features": [
+      "Тип: USB/MIDI-контроллер",
+      "Количество клавиш: 61, чувствительные к скорости нажатия",
+      "Пэды: 8 RGB, чувствительные к нажатию",
+      "Энкодеры: 9",
+      "Фейдеры: 9",
+      "Функции: арпеджиатор, аккорды, гаммы",
+      "Подключение: USB-C, MIDI Out, вход педали"
+    ]
+  },
+  {
+    "id": 60,
+    "source": "https://shop.ucanplay.org.uk/products/novation-launchkey-49-mk4",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 61,
+    "source": "https://multisononline.com/set-baterias-completas/yamaha-stage-custom-birch-studio-natural-hw780.html",
+    "features": []
+  },
+  {
+    "id": 62,
+    "source": "https://goughanddavy.co.uk/products/yamaha-dtx6k-x-electric-drum-kit",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 63,
+    "source": "https://www.micheomusic.com/products/roland-v-drums-td-17kv2-5-piece-electronic-drum-set",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 64,
+    "source": "https://chucklevins.com/products/roland-td-27kv2-v-drums-electronic-kit",
+    "features": [
+      "Малый барабан: PD-140DS",
+      "Бас-барабан: KD-10"
+    ]
+  },
+  {
+    "id": 65,
+    "source": "https://www.sonovente.com/en-gb/pearl-exx705nnbrc-864-export-satin-scarlet-14-x-5-5-hwp-834-px-14-16-20-p119055.html",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 66,
+    "source": "https://www.bax-shop.co.uk/drum-kit/pearl-dmp925f-c215-decade-maple-satin-gold-meringue-5-piece-drum-kit",
+    "features": []
+  },
+  {
+    "id": 67,
+    "source": "https://melodicamusicstore.com/products/tama-imperialstar-ie52kh6w-nzw-drum-kit-natural-zebrawood-wrap",
+    "features": [
+      "Материал корпусов: 100% Poplar"
+    ]
+  },
+  {
+    "id": 68,
+    "source": "https://item.rakuten.co.jp/gakkiwatanabe/a167155/",
+    "features": []
+  },
+  {
+    "id": 69,
+    "source": "https://riff.net.pl/perkusje-akustyczne/56567-mapex-mars-ma529sf-iw-perkusja-5904329950136.html",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 70,
+    "source": "https://www.sweetwater.com/store/detail/AR529S-DD--mapex-armory-5-piece-shell-pack-desert-dune",
+    "features": []
+  },
+  {
+    "id": 71,
+    "source": "https://vietmusic.vn/blogs/kinh-nghiem-mua-trong-dien-trong-co/review-danh-gia-bo-trong-ludwig-breakbeats",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 72,
+    "source": "https://www.thomann.co.uk/sonor_aq2_stage_set_tsb.htm",
+    "features": [
+      "Материал корпусов: 7-ply maple shell"
+    ]
+  },
+  {
+    "id": 73,
+    "source": "https://www.sonovente.com/alesis-nitro-max-kit-p91240.html",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 74,
+    "source": "https://edrumcenter.com/products/alesis-strata-core-electronic-drum-kit",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 75,
+    "source": "https://www.rockshop.co.nz/pdp-concept-maple-drumkit-cm5-10x8mt-12x9mt-16x14ft-14x5-5sd-22x18bd-natural-lacquer-with-800-series-hardware-pack",
+    "features": []
+  },
+  {
+    "id": 76,
+    "source": "https://www.globalnetshop.it/products/audio-technica-ath-m50x-cuffia-monitor-professionale-nera",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 77,
+    "source": "https://www.henrys.com/audio-technica-ath-m40x-headphones/5637234620.p",
+    "features": []
+  },
+  {
+    "id": 78,
+    "source": "https://www.altomusic.com/products/beyerdynamic-dt-770-pro-80-ohm-studio-headphone-dt770pro80",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 79,
+    "source": "https://www.gamesworldegypt.com/beyerdynamic-dt-990-pro-250-ohm-over-ear-studio-headphones",
+    "features": [
+      "Импеданс: 250 Ohm",
+      "Частотный диапазон: Wide & Detailed"
+    ]
+  },
+  {
+    "id": 80,
+    "source": "https://andreassonmusik.se/sennheiser-hd280-pro",
+    "features": []
+  },
+  {
+    "id": 81,
+    "source": "https://www.sennheiser.com/en-se/catalog/products/headphones/hd-25/hd-25-506909?srsltid=AfmBOooKk5qKtV_EE86-4RmDpYpGkdA1-bQgyQvlQj-97cfN5osDOaKf",
+    "features": []
+  },
+  {
+    "id": 82,
+    "source": "https://www.audiosaurus.co.za/products/sony-mdr-7506-professional-headphones",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 83,
+    "source": "https://www.ldlc.com/en/product/PB00247945.html",
+    "features": [
+      "Импеданс: 55 Ohm"
+    ]
+  },
+  {
+    "id": 84,
+    "source": "https://emusicmart.com/products/akg-k371-closed-over-ear-studio-folding-headphones-black",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 85,
+    "source": "https://www.parts-express.com/Shure-SRH-840-BK-Professional-Closed-back-Over-ear-Reference-Headphones-242-2111",
+    "features": []
+  },
+  {
+    "id": 86,
+    "source": "https://www.syntex.cz/yamaha-hph-mt8-headphones-chphmt8",
+    "features": [
+      "Импеданс: 37 Ω (při 1 kHz)"
+    ]
+  },
+  {
+    "id": 87,
+    "source": "https://studiocare.com/products/focal-listen-professional",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 88,
+    "source": "https://www.frontendaudio.com/neumann-ndh-20-headphones-black/",
+    "features": []
+  },
+  {
+    "id": 89,
+    "source": "https://www.audiopro.hr/proizvod/austrian-audio-hi-x50-studijske-slusalice?idPro=51188",
+    "features": []
+  },
+  {
+    "id": 90,
+    "source": "https://soundium.com/products/pioneer-hdj-x10",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 91,
+    "source": "https://eventelectricalhire.com/products/shure-sm58",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 92,
+    "source": "https://www.andertons.co.uk/shure-sm57-dynamic-instrument-microphone/",
+    "features": [
+      "Тип: Dynamic",
+      "Частотный диапазон: 40 to 15,000 Hz",
+      "Диаграмма направленности: Cardioid",
+      "Импеданс: Rated impedance is 150 Ω (310 Ω actual) for connection to microphone inputs rated low impedance",
+      "Разъём: Three-pin professional audio connector (male XLR type)"
+    ]
+  },
+  {
+    "id": 93,
+    "source": "https://www.sweelee.com.my/products/shure-beta-58a-supercardioid-dynamic-vocal-microphone?srsltid=AfmBOooZP3mK0rAaxGuOst4DXt_vxXW5cw_rJfqvwMr0h8_vGIFcYWQO",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 94,
+    "source": "https://www.dijkmanmuziek.nl/rode-nt1-5th-gen-silver",
+    "features": []
+  },
+  {
+    "id": 95,
+    "source": "https://www.thomannmusic.com/rode_nt1a_complete_vocal_recording.htm",
+    "features": [
+      "Диаграмма направленности: Cardioid",
+      "Частотный диапазон: 20 - 20,000 Hz"
+    ]
+  },
+  {
+    "id": 96,
+    "source": "https://www.abt.com/RODE-PodMic-USB-Microphone-Dynamic-Broadcast-in-White-PODMICUSBW/p/210961.html",
+    "features": [
+      "Тип микрофона: USB Microphone",
+      "Диаграмма направленности: Cardioid",
+      "Частотный диапазон: 20Hz - 20kHz"
+    ]
+  },
+  {
+    "id": 97,
+    "source": "https://portlandmusiccompany.com/products/audio-technica-at2020-cardioid-condenser-microphone",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 98,
+    "source": "https://www.bananas.com/products/audio-technica-at4040-large-diaphragm-studio-microphone",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 99,
+    "source": "https://electrostock.com.py/producto/7b205dec-microfono-c214-akg",
+    "features": []
+  },
+  {
+    "id": 100,
+    "source": "https://qatarhomestudio.com/products/akg-p120-condenser-microphone",
+    "features": []
+  },
+  {
+    "id": 101,
+    "source": "https://www.gear4music.com/blog/best-microphones-for-home-studios/",
+    "features": [
+      "Тип: Condenser",
+      "Диаграмма направленности: Uni-directional Cardioid",
+      "Частотный диапазон: 30Hz – 20kHz",
+      "Максимальный SPL: 132dB",
+      "Импеданс: 200Ω",
+      "Размер диафрагмы: 34mm large diaphragm",
+      "Разъёмы: XLR",
+      "Тип микрофона: Transformer-balanced condenser",
+      "Разъём: XLR"
+    ]
+  },
+  {
+    "id": 102,
+    "source": "https://www.audioprime.com.br/microfone-dinamico-cardioide-sennheiser-e835",
+    "features": [],
+    "error": "URLError"
+  },
+  {
+    "id": 103,
+    "source": "https://www.thomann.de/be/sennheiser_md_421_kompakt.htm",
+    "features": [
+      "Диаграмма направленности: Cardioid",
+      "Разъём: XLR-3 male"
+    ]
+  },
+  {
+    "id": 104,
+    "source": "https://www.pixelproaudio.com/blogs/pixelbpm/microphones-under-500-you-should-absolutely-consider-getting-for-your-studio",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 105,
+    "source": "https://supersound.pl/electro-voice-re20-cult-reporter-and-radio-microphone-an-excellent-choice-for-a-professional-youtuber",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 106,
+    "source": "https://www.fender.com/products/mustang-lt25",
+    "features": [
+      "Тип: цифровой гитарный комбоусилитель",
+      "Выходная мощность: 25 Вт",
+      "Динамик: 1 × 8 дюймов Fender Special Design",
+      "Пресеты: 60 ячеек",
+      "Модели усилителей: 20",
+      "Эффекты: 25",
+      "Подключение: инструментальный вход, AUX, наушники, USB"
+    ]
+  },
+  {
+    "id": 107,
+    "source": "https://fouldsguitars.com/products/fender-blues-junior-iv",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 108,
+    "source": "https://www.getloudmusic.ca/fender-tone-master-deluxe-reverb-100w-1x12-amp.html",
+    "features": []
+  },
+  {
+    "id": 109,
+    "source": "https://www.rockshop.co.nz/marshall-dsl40cr-1x12-dual-super-lead-40w-valve-guitar-amp-combo-w-reverb-pedl-90012-2-btn-f-switch",
+    "features": []
+  },
+  {
+    "id": 110,
+    "source": "https://richtonemusic.co.uk/Marshall-MG30GFX-Combo/",
+    "features": [
+      "Каналы: 4 (Store and Recall)",
+      "Выходы: 1 x 3.5mm Jack Headphone Output",
+      "Входы: 1 x 1/4\" Jack Instrument Input, 1 x 3.5mm Aux In"
+    ]
+  },
+  {
+    "id": 111,
+    "source": "https://www.bonnersmusic.co.uk/products/vox-ac15c1-guitar-combo",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 112,
+    "source": "https://www.chicagomusicexchange.com/products/vox-pf10-pathfinder-10-2371067",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 113,
+    "source": "https://www.highstrungguitars.com/products/orange-crush-35-watt-guitar-amplifier-with-reverb-tuner",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 114,
+    "source": "https://orangeamps.com/products/rocker-15-combo",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 115,
+    "source": "https://bigboss.jp/store/products/detail/36409",
+    "features": []
+  },
+  {
+    "id": 116,
+    "source": "https://bigboss.jp/store/products/detail/36410",
+    "features": []
+  },
+  {
+    "id": 117,
+    "source": "https://musikalen.se/products/yamaha-thr10ii-guitar-amp-valve-amp-tone-for-the-living-room",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 118,
+    "source": "https://blackstaramps.com/product/ht-5r-mk-iii/",
+    "features": []
+  },
+  {
+    "id": 119,
+    "source": "https://zedem.ca/fr/products/line6-catalyst-cx-60-watt-1x12-guitar-digital-guitar-amplifier",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 120,
+    "source": "https://emusicmart.com/products/positive-grid-spark-2-50w-smart-guitar-practice-amp-bluetooth-speaker-with-built-in-looper-ai-features-smart-app-for-electr",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 121,
+    "source": "https://podcastoutfitters.com/products/focusrite-scarlett-2i2-4th-gen-audio-interface",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 122,
+    "source": "https://www.gear4music.com/Recording-and-Computers/Focusrite-Scarlett-18i20-4th-Gen/6I86",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 123,
+    "source": "https://www.zenproaudio.com/universal-audio-apollo-twin-x-duo-gen-2-essentials",
+    "features": []
+  },
+  {
+    "id": 124,
+    "source": "https://lunchboxaudio.com/presonus-studio-24c-usb-c-audio-interface/",
+    "features": []
+  },
+  {
+    "id": 125,
+    "source": "https://www.trendyol.com/audient/id14-mkii-p-101226002",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 126,
+    "source": "https://mtunda.com/products/solid-state-logic-ssl-2-plus-usb-audio-interface",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 127,
+    "source": "https://shop.tsukumo.co.jp/goods/4957812675680/",
+    "features": []
+  },
+  {
+    "id": 128,
+    "source": "https://www.gear4music.com/Recording-and-Computers/Mackie-CR4-X-4-Multimedia-Monitor-Speakers/3A97",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 129,
+    "source": "https://www.musicworks.co.nz/yamaha-hs5-5-inch-powered-studio-monitor-white-hs5w",
+    "features": []
+  },
+  {
+    "id": 130,
+    "source": "https://www.zenproaudio.com/yamaha-hs8-w?srsltid=AfmBOoqnFsCtdAJ-xjeg97tsRZnz2uFLMqlpbrByJSVYmmA_3kOKOrZA",
+    "features": [
+      "Выходная мощность: 120W (75W + 45W)"
+    ]
+  },
+  {
+    "id": 131,
+    "source": "https://woofer.com.uy/catalogo/caja-acustica-krk-rokit-5-5-white-5th-gen-monitor-c-u_RP5G5W_RP5G5W",
+    "features": []
+  },
+  {
+    "id": 132,
+    "source": "https://www.rockshop.co.nz/adam-audio-t7v-each-u-art-ribbon-tweeter-7-inch-woofer-70w-lf-rms-nearfield-active-studio-monitor-2-year-warranty",
+    "features": []
+  },
+  {
+    "id": 133,
+    "source": "https://www.athensproaudio.gr/en/jbl-305p-mkii.html",
+    "features": []
+  },
+  {
+    "id": 134,
+    "source": "https://www.broadcastmarketitaly.com/studio-broadcasting-equipment/studio-monitors-speakers/monitor-da-studio-8030c-genelec-",
+    "features": []
+  },
+  {
+    "id": 135,
+    "source": "https://prodj.ua/ru/studio-monitors/kali-audio-lp-6-2nd-wave-white",
+    "features": []
+  },
+  {
+    "id": 136,
+    "source": "https://easymusiccenter.com/products/pioneer-ddj-flx4",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 137,
+    "source": "https://www.avbyfp.com/products/pioneer-dj-ddj-grv6-4-channel-dj-controller",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 138,
+    "source": "https://djhubshop.com.au/products/pioneer-xdj-rx3",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 139,
+    "source": "https://www.therevolverclub.com/products/alphatheta-omnis-duo",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 140,
+    "source": "https://www.recordcase.de/fr/alphatheta-xdj-az-dans-le-test",
+    "features": []
+  },
+  {
+    "id": 141,
+    "source": "https://thedjhookup.com/products/numark-mixtrack-platinum-fx",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 142,
+    "source": "https://www.turramusic.com.au/products/numark-ns4fx",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 143,
+    "source": "https://www.getinthemix.com/denon-prime-4-.htm",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 144,
+    "source": "https://marktplaza.nl/denon-dj-sc6000-prime-94276016",
+    "features": []
+  },
+  {
+    "id": 145,
+    "source": "https://megamusiconline.com.au/products/native-instruments-traktor-kontrol-s4-mk3-2-deck-dj-controller",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 146,
+    "source": "https://www.altomusic.com/products/native-instruments-traktor-x1-mk3-29750",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 147,
+    "source": "https://soundium.com/products/akai-professional-mpk-mini-mk3?srsltid=AfmBOorcOkOCy6yv5HwrEmbpGHAnrDM9shKbOyPh6YtJDVDQMoA1B9Tl",
+    "features": [],
+    "error": "HTTPError"
+  },
+  {
+    "id": 148,
+    "source": "https://www.mpcstuff.com/akai-mpc-one-standalone-music-production-unit/?srsltid=AfmBOopM4zs4w-pVcWNXZ3V42b7_wJ9jESmRw9SjrTBLCQZRPftUbCJB",
+    "features": []
+  },
+  {
+    "id": 149,
+    "source": "https://www.cutoff.es/es/controladores-midi/14146-ableton-push-3-standalone.html",
+    "features": [
+      "Пэды: 64 pads sensibles a la presión con tecnología MPE, respuesta a aftertouch polifónico, capacidad de deslizamiento en tres dimensiones para mayor expresividad"
+    ]
+  },
+  {
+    "id": 150,
+    "source": "https://www.audiopro.hr/proizvod/novation-circuit-tracks-groovebox-uredaj?idPro=55705",
+    "features": []
+  }
+]

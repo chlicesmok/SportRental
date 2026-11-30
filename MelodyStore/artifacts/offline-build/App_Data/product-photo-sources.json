@@ -1,0 +1,2402 @@
+[
+  {
+    "id": 1,
+    "brand": "Fender",
+    "model": "Player II Stratocaster",
+    "title": "Fender Player II Stratocaster in Polar White",
+    "local": "/images/products/model-001.jpg",
+    "source": "https://ardensmusic.com/cdn/shop/files/FenderPlayerIIStrat-PolarWhiteRW.jpg?v=1720291395",
+    "page": "https://ardensmusic.com/products/fender-player-ii-stratocaster-polar-white-rosewood-fingerboard",
+    "originalSize": [
+      2415,
+      2415
+    ],
+    "foregroundRatio": 3.92,
+    "selectionScore": 2.0,
+    "sha256": "ad935f940807ae78bcf5084c9a3d6b77d76a7abad0c5b6c9091912c37562dd10"
+  },
+  {
+    "id": 2,
+    "brand": "Fender",
+    "model": "Player II Telecaster",
+    "title": "Fender Player II Telecaster® Butterscotch Blonde",
+    "local": "/images/products/model-002.jpg",
+    "source": "https://simme.fo/cdn/shop/files/fender-player-ii-telecaster-butterscotch-blonde-269824.jpg?v=1721969500&width=1000",
+    "page": "https://simme.fo/products/fender-player-ii-telecaster%C2%AE-butterscotch-blonde",
+    "originalSize": [
+      1000,
+      1000
+    ],
+    "foregroundRatio": 3.11,
+    "selectionScore": 2.0,
+    "sha256": "027d1626bd4ed2aa527f17d93f01ee3c5cc642241b88b5ce3aec656d165d7858"
+  },
+  {
+    "id": 3,
+    "brand": "Fender",
+    "model": "Vintera II '60s Stratocaster",
+    "title": "Fender Vintera II '60s Stratocaster in Olympic White",
+    "local": "/images/products/model-003.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-dks6ju/images/stencil/original/products/30234/579115/671d08a3-1aa9-51fe-a2e4-20d85f74c3bf__39426.1731017719.jpg?c=2",
+    "page": "https://www.creamcitymusic.com/fender-vintera-ii-60s-stratocaster-rosewood-olympic-white/",
+    "originalSize": [
+      3000,
+      3000
+    ],
+    "foregroundRatio": 3.89,
+    "selectionScore": 2.0,
+    "sha256": "17df5bfec2aae92cbeb91dc36312948e13dab52c80943be93776b9c8a25356ba"
+  },
+  {
+    "id": 4,
+    "brand": "Gibson",
+    "model": "Les Paul Standard '60s",
+    "title": "Gibson Les Paul Standard '60s Figured Top – Sixties Cherry",
+    "local": "/images/products/model-004.jpg",
+    "source": "https://cdn.shoplightspeed.com/shops/608329/files/59473369/gibson-gibson-les-paul-standard-60s-figured-top-si.jpg",
+    "page": "https://www.getloudmusic.ca/gibson-les-paul-standard-60s-figured-top-sixties-c.html",
+    "originalSize": [
+      1040,
+      1200
+    ],
+    "foregroundRatio": 3.03,
+    "selectionScore": 2.0,
+    "sha256": "4486285c4c853115f1124a3499d32b26a1480dfc4a708bd4a9bc5ff1126730d7"
+  },
+  {
+    "id": 5,
+    "brand": "Gibson",
+    "model": "SG Standard",
+    "title": "Gibson SG Standard in Heritage Cherry",
+    "local": "/images/products/model-005.jpg",
+    "source": "https://gibsonguitaravenue.com.sg/cdn/shop/files/Mainfront-2023-03-16T155201.255.jpg?v=1745892093&width=1250",
+    "page": "https://gibsonguitaravenue.com.sg/products/gibson-sg-standard-electric-malaysia-guitar-heritage-cherry",
+    "originalSize": [
+      1250,
+      2083
+    ],
+    "foregroundRatio": 2.25,
+    "selectionScore": 2.0,
+    "sha256": "9280e7d323ee0482fc960a65972538c3f81ee4ca9697bc6634aa784ad715eae6"
+  },
+  {
+    "id": 6,
+    "brand": "Epiphone",
+    "model": "Inspired by Gibson Les Paul Custom",
+    "title": "Epiphone Les Paul Custom Alpine White",
+    "local": "/images/products/model-006.jpg",
+    "source": "https://www.chicagomusicexchange.com/cdn/shop/files/epiphone-electric-guitars-solid-body-epiphone-les-paul-custom-alpine-white-epiphone-les-paul-custom-alpine-white-eiglpcawgh1-1127203639.jpg?v=1768093220",
+    "page": "https://www.chicagomusicexchange.com/products/epiphone-les-paul-custom-alpine-white-2059053",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 3.13,
+    "selectionScore": 2.0,
+    "sha256": "d0e1e4fc92f1e92040eb2130e593aa25f883ec35ca6dfba3f8038b05340c616e"
+  },
+  {
+    "id": 7,
+    "brand": "Yamaha",
+    "model": "Revstar Standard RSS20",
+    "title": "Yamaha Revstar Standard RSS20",
+    "local": "/images/products/model-007.jpg",
+    "source": "https://www.yamaha.com/ja/about/experience/innovation-road/collection/detail/3127/image/3127.jpg",
+    "page": "https://www.yamaha.com/ja/about/experience/innovation-road/collection/detail/3127/",
+    "originalSize": [
+      1000,
+      900
+    ],
+    "foregroundRatio": 2.8,
+    "selectionScore": 2.0,
+    "sha256": "537a0f24222bcf4510744ab8852d70697f80a7e65bb34164b323e859d35c1062"
+  },
+  {
+    "id": 8,
+    "brand": "Yamaha",
+    "model": "Pacifica PAC612VIIX",
+    "title": "Yamaha Pacifica PAC612VIIX Electric Guitar",
+    "local": "/images/products/model-008.jpg",
+    "source": "https://www.musicbliss.com.my/cdn/shop/files/YamahaPacificaPAC612VIIXElectricGuitar-VintageWhite_700x700.png?v=1736933642",
+    "page": "https://www.musicbliss.com.my/products/yamaha-pacifica-pac612viix-malaysia-electric-guitar-vintage-white",
+    "originalSize": [
+      700,
+      700
+    ],
+    "foregroundRatio": 3.08,
+    "selectionScore": 2.0,
+    "sha256": "17c03bc06fa260e24d9b4e9fe8f9f69c9c5d8501cefeda7df958d66c85172c5a"
+  },
+  {
+    "id": 9,
+    "brand": "Ibanez",
+    "model": "RG550 Genesis Collection",
+    "title": "Ibanez RG550 Genesis Collection – Electric Blue",
+    "local": "/images/products/model-009.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-dks6ju/images/stencil/1280x1280/products/37148/607543/c1652730-2a4c-5a6d-8660-35c9d16c309b__42489.1766183280.png?c=2",
+    "page": "https://www.creamcitymusic.com/ibanez-rg550-rg-genesis-collection-electric-blue/",
+    "originalSize": [
+      1280,
+      1280
+    ],
+    "foregroundRatio": 3.17,
+    "selectionScore": 2.0,
+    "sha256": "915bb11130eb816b6b94f45028eea00398db35bd3e9089246afbcb46449f72d1"
+  },
+  {
+    "id": 10,
+    "brand": "Ibanez",
+    "model": "AZ2204N Prestige",
+    "title": "Ibanez AZ2204N Prestige Electric Guitar",
+    "local": "/images/products/model-010.jpg",
+    "source": "https://cf1.zzounds.com/media/productmedia/fit%2C2018by3200/quality%2C85/1_Full_Straight_Front_54648-6291c47c355c3c7a4cfa242d81ac1f8e.jpg",
+    "page": "https://www.zzounds.com/item--IBAAZ2204N",
+    "originalSize": [
+      971,
+      3200
+    ],
+    "foregroundRatio": 3.19,
+    "selectionScore": 2.0,
+    "sha256": "8f3acce28872301d7e6049c927b671cc89a221e1a9e7cf63092e2501a21f14f9"
+  },
+  {
+    "id": 11,
+    "brand": "PRS",
+    "model": "SE Custom 24",
+    "title": "PRS SE Custom 24 Electric Guitar – Turquoise",
+    "local": "/images/products/model-011.jpg",
+    "source": "https://chucklevins.com/cdn/shop/files/8bcc72b7-a5e1-4f48-8135-96573bc7c874.png?v=1739492657&width=1214",
+    "page": "https://chucklevins.com/products/prs-se-custom-24-electric-guitar-turquoise",
+    "originalSize": [
+      1214,
+      1214
+    ],
+    "foregroundRatio": 3.0,
+    "selectionScore": 2.0,
+    "sha256": "9aca91b97ecea93de21244b8e2d8393845de048b490bd03a441c695be0340d5a"
+  },
+  {
+    "id": 12,
+    "brand": "PRS",
+    "model": "SE Silver Sky",
+    "title": "PRS SE Silver Sky Maple Moon White",
+    "local": "/images/products/model-012.jpg",
+    "source": "https://www.chicagomusicexchange.com/cdn/shop/files/prs-electric-guitars-solid-body-prs-se-silver-sky-maple-moon-white-prs-se-silver-sky-maple-moon-white-112108-3j-1224375287.jpg?v=1772212672",
+    "page": "https://www.chicagomusicexchange.com/products/prs-se-silver-sky-maple-moon-white-2488994",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 3.17,
+    "selectionScore": 2.0,
+    "sha256": "96b9ee551fffc47f99c204fbac2d584e423869cdd478da63a8631ba4aa7735e9"
+  },
+  {
+    "id": 13,
+    "brand": "ESP LTD",
+    "model": "EC-1000",
+    "title": "ESP LTD EC-1000 BLK Fluence",
+    "local": "/images/products/model-013.jpg",
+    "source": "https://www.session.de/media/6a/1a/14/1706696804/esp-ltd-ec-1000-black-fluence.png.jpg",
+    "page": "https://www.session.de/products/esp-ltd-ec-1000-blk-fluence/",
+    "originalSize": [
+      2794,
+      2794
+    ],
+    "foregroundRatio": 2.97,
+    "selectionScore": 2.0,
+    "sha256": "5366f7dfc65785f33016fb8841ea4e283329b71867af37c07997545da600803e"
+  },
+  {
+    "id": 14,
+    "brand": "Schecter",
+    "model": "C-1 SLS Elite",
+    "title": "Schecter C-1 SLS Elite Electric Guitar",
+    "local": "/images/products/model-014.jpg",
+    "source": "https://www.schecter-guitars.de/typo3temp/assets/_processed_/products/sc1370-02-web-original_005ce025.png",
+    "page": "https://www.schecter-guitars.de/gitarren/sls-elite-serie/c-1-sls-elite",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 3.06,
+    "selectionScore": 2.0,
+    "sha256": "9f857bd137ac57a69f6affcf2a4043f7377ab8877d78b332dd2a528db4368941"
+  },
+  {
+    "id": 15,
+    "brand": "Gretsch",
+    "model": "G2622 Streamliner Center Block",
+    "title": "Gretsch G2622 Streamliner Center Block - Black",
+    "local": "/images/products/model-015.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/1210/3886/products/gretsch-g2622-streamliner-center-block-black_3_1600x.jpg?v=1516896228",
+    "page": "https://www.russomusic.com/products/gretsch-g2622-streamliner-center-block-black",
+    "originalSize": [
+      1600,
+      1600
+    ],
+    "foregroundRatio": 2.65,
+    "selectionScore": 2.0,
+    "sha256": "67a19cc079be5f031380c55a34ad4755ba593417828d2ddc1629a174c51c67c0"
+  },
+  {
+    "id": 16,
+    "brand": "Yamaha",
+    "model": "FG830",
+    "title": "Yamaha FG830 Dreadnought Acoustic Guitar",
+    "local": "/images/products/model-016.jpg",
+    "source": "https://www.musicworks.co.nz/content/products/yamaha-fg830-nt-acoustic-solid-top-natural-gloss-fg830nt-0847156001739233746.jpg?canvas=1%3A1&width=2500",
+    "page": "https://www.musicworks.co.nz/yamaha-fg830-dreadnought-acoustic-guitar-natural-fg830nt",
+    "originalSize": [
+      2560,
+      2560
+    ],
+    "foregroundRatio": 2.5,
+    "selectionScore": 2.0,
+    "sha256": "6a25d5d53cadb4cad53dfb6a593069ea109783eb39c6c52affc19810d3c60e83"
+  },
+  {
+    "id": 17,
+    "brand": "Yamaha",
+    "model": "LL16 ARE",
+    "title": "Yamaha LL16 ARE Acoustic Guitar",
+    "local": "/images/products/model-017.jpg",
+    "source": "https://vietmusic.vn/cdn/shop/files/dan-guitar-acoustic-yamaha-ll16-are-ll-series-viet-music.jpg?v=1712229281",
+    "page": "https://vietmusic.vn/products/dan-guitar-yamaha-ll16-are-acoustic",
+    "originalSize": [
+      2500,
+      2500
+    ],
+    "foregroundRatio": 2.46,
+    "selectionScore": 2.0,
+    "sha256": "a7db748ca14e1eae73471aafb9828cf7a1ae6760a8e97d8c150cbc3584e9348f"
+  },
+  {
+    "id": 18,
+    "brand": "Fender",
+    "model": "CD-60S",
+    "title": "Fender CD-60S Dreadnought Natural Acoustic Guitar",
+    "local": "/images/products/model-018.jpg",
+    "source": "https://www.ma2da-online.net/data/matsuda/product/20250927_c1c3de.jpg",
+    "page": "https://www.ma2da-online.net/product/16867",
+    "originalSize": [
+      848,
+      1200
+    ],
+    "foregroundRatio": 2.59,
+    "selectionScore": 2.0,
+    "sha256": "ca8125abfd36a7494c035837e4eac2c8180564a963945d0b25528d8b3171a7dd"
+  },
+  {
+    "id": 19,
+    "brand": "Fender",
+    "model": "Redondo Player",
+    "title": "Fender Redondo Player Dreadnought Acoustic Guitar",
+    "local": "/images/products/model-019.jpg",
+    "source": "https://www.sweelee.ph/cdn/shop/files/products_2FF03-097-0713-003_2FF03-097-0713-003_1600160096740.jpg?v=1696305150&width=2048",
+    "page": "https://www.sweelee.ph/products/fender-redondo-player-dreadnought-acoustic-guitar-walnut-fb-sunburst",
+    "originalSize": [
+      2048,
+      2048
+    ],
+    "foregroundRatio": 2.62,
+    "selectionScore": 2.0,
+    "sha256": "f84d13d6ae8701d2b940a7f7ab9dbf15fdc07cd05ec2beddfe536b73841c4d5a"
+  },
+  {
+    "id": 20,
+    "brand": "Taylor",
+    "model": "214ce Deluxe",
+    "title": "Taylor 214ce Deluxe Sitka/Rosewood Natural ES2",
+    "local": "/images/products/model-020.jpg",
+    "source": "https://www.chicagomusicexchange.com/cdn/shop/products/taylor-acoustic-guitars-om-and-auditorium-taylor-214ce-deluxe-sitka-rosewood-natural-es2-f202002111003280000-28050298306695.jpg?v=1652022306",
+    "page": "https://www.chicagomusicexchange.com/products/taylor-214ce-deluxe-sitkarosewood-natural-es2-990173",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 2.58,
+    "selectionScore": 2.0,
+    "sha256": "7a4c054d99c2e3bf884ce3c7c288d34f669cda344cb8c87976fca979590e5a98"
+  },
+  {
+    "id": 21,
+    "brand": "Taylor",
+    "model": "GS Mini Mahogany",
+    "title": "Taylor GS Mini Mahogany Acoustic Guitar",
+    "local": "/images/products/model-021.jpg",
+    "source": "https://r2.gear4music.com/media/112/1124117/1200/preview.jpg",
+    "page": "https://www.gear4music.com/Guitar-and-Bass/Taylor-GS-Mini-Mahogany-Acoustic-Guitar-Secondhand/6NPR",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 2.39,
+    "selectionScore": 2.0,
+    "sha256": "188c398ba339d1c8da02ee1cf7099b546c84c9ea7f2d419a99d30d01fde83403"
+  },
+  {
+    "id": 22,
+    "brand": "Martin",
+    "model": "D-10E Road Series",
+    "title": "Martin D-10E Road Series Acoustic-Electric Guitar",
+    "local": "/images/products/model-022.jpg",
+    "source": "https://c1.zzounds.com/media/productmedia/fit%2C2018by3200/quality%2C85/1_Full_Straight_Front_NA-e782feb57cd116673ad65b8502fcd7fd.jpg",
+    "page": "https://www.zzounds.com/item--MRTD10E",
+    "originalSize": [
+      1234,
+      3200
+    ],
+    "foregroundRatio": 2.59,
+    "selectionScore": 2.0,
+    "sha256": "2021e5a5303a0ee76b24777cf31ee481cdd1d797f17cc0da6e57afcb01f49135"
+  },
+  {
+    "id": 23,
+    "brand": "Martin",
+    "model": "LX1 Little Martin",
+    "title": "Martin LX1 Little Martin Acoustic Guitar",
+    "local": "/images/products/model-023.jpg",
+    "source": "https://www.guitarstore.ae/cdn/shop/files/1_89d4b394-3871-4e79-9fc8-db7a5ca0ecc2.webp?v=1732632430",
+    "page": "https://www.guitarstore.ae/products/martin-lx1-little-martin",
+    "originalSize": [
+      924,
+      1200
+    ],
+    "foregroundRatio": 2.98,
+    "selectionScore": 2.0,
+    "sha256": "7dc6af9df714a27e2becf5362aaaf9c263fb19633311df7c8419bcebddf3af79"
+  },
+  {
+    "id": 24,
+    "brand": "Gibson",
+    "model": "J-45 Standard",
+    "title": "Gibson J-45 Standard Natural",
+    "local": "/images/products/model-024.jpg",
+    "source": "https://images.guitarguitar.co.uk/cdn/large/170/250206436849008f.jpg",
+    "page": "https://www.guitarguitar.co.uk/product/250206436849008--gibson-j-45-standard-natural",
+    "originalSize": [
+      1901,
+      4718
+    ],
+    "foregroundRatio": 2.48,
+    "selectionScore": 2.0,
+    "sha256": "03be2e74fbda19528b6210749a0b79bdf1b45e9332e916fc550dca311618a4b3"
+  },
+  {
+    "id": 25,
+    "brand": "Epiphone",
+    "model": "Hummingbird Studio",
+    "title": "Epiphone Modern Hummingbird Studio Natural",
+    "local": "/images/products/model-025.jpg",
+    "source": "https://www.chicagomusicexchange.com/cdn/shop/files/epiphone-acoustic-guitars-dreadnought-epiphone-modern-hummingbird-studio-natural-epiphone-modern-hummingbird-studio-natural-eashbannh1-1210796078.jpg?v=1768927234",
+    "page": "https://www.chicagomusicexchange.com/products/epiphone-modern-hummingbird-studio-natural-2334160",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 2.64,
+    "selectionScore": 2.0,
+    "sha256": "aa0f8b4b7a20aee4ff93400bdd8041faf9695912e99fcc733ad4cfe0d1b6656c"
+  },
+  {
+    "id": 26,
+    "brand": "Ibanez",
+    "model": "AEG50",
+    "title": "Ibanez AEG50 Acoustic-Electric Guitar",
+    "local": "/images/products/model-026.jpg",
+    "source": "https://engadinemusic.com.au/cdn/shop/files/Ibanez-AEG50-Acoustic-Electric-Guitar-Available-in-multiple-colours-Acoustic-Electric-Guitar-Australis-Black_1024x1024.png?v=1721788079",
+    "page": "https://engadinemusic.com.au/products/ibanez-aeg50-acoustic-electric-guitar",
+    "originalSize": [
+      600,
+      800
+    ],
+    "foregroundRatio": 2.65,
+    "selectionScore": 2.0,
+    "sha256": "726e6e6fc6bcaa5572d38d7897675bf14e3be6620b0b1287ce204ec2e3b0c238"
+  },
+  {
+    "id": 27,
+    "brand": "Cort",
+    "model": "Earth 70",
+    "title": "Cort Earth 70 (Open Pore) Acoustic Guitar",
+    "local": "/images/products/model-027.jpg",
+    "source": "https://jam.ua/images/item/Earth70-OP.61c1a241ca3ad.jpg",
+    "page": "https://jam.ua/ua/cort_earth70_op?srsltid=AfmBOorNjmoBV8QF0kuDALOoWU0MyPu7JLz8b-FUyxabpvnBIlb6Pp5n",
+    "originalSize": [
+      785,
+      1800
+    ],
+    "foregroundRatio": 2.54,
+    "selectionScore": 2.0,
+    "sha256": "6d7aae4bb6c8c4d55cf65811037999725e00900c6024e622eb222abdb14caa13"
+  },
+  {
+    "id": 28,
+    "brand": "Takamine",
+    "model": "GD30CE",
+    "title": "Takamine GD30CE Natural Acoustic Guitar",
+    "local": "/images/products/model-028.jpg",
+    "source": "https://takamine.co.uk/cdn/shop/files/GD30CE-NATFront_3056506d-3110-444b-80ed-8ca6402b6730.jpg?v=1750426281&width=2500",
+    "page": "https://takamine.co.uk/products/gd30ce",
+    "originalSize": [
+      2500,
+      2500
+    ],
+    "foregroundRatio": 2.58,
+    "selectionScore": 2.0,
+    "sha256": "05533275c9e4ec72006df7428891ddbdefdb0bbde81dc7aa412e7c0e3af55826"
+  },
+  {
+    "id": 29,
+    "brand": "Crafter",
+    "model": "LITE G-16",
+    "title": "Crafter Lite G16 Grand Auditorium Acoustic Guitar",
+    "local": "/images/products/model-029.jpg",
+    "source": "https://hotsound.cstatic.io/media/image/cd/ef/c9/CrafterLiteD160.jpg",
+    "page": "https://www.hotsound-store.com/crafter-lite-g16-grand-auditorium-akustische-gitarre-mit-fichtendecke-massiv-15554",
+    "originalSize": [
+      568,
+      1200
+    ],
+    "foregroundRatio": 2.54,
+    "selectionScore": 1.5,
+    "sha256": "e8bd5280c96dc95116ef26aa3b5955db12fa85362c997eaca53f6c5308814497"
+  },
+  {
+    "id": 30,
+    "brand": "Alvarez",
+    "model": "AD60",
+    "title": "Alvarez AD60 Dreadnought Acoustic Guitar",
+    "local": "/images/products/model-030.jpg",
+    "source": "https://pelicanbeachmusic.com/cdn/shop/products/AD60-Front-2_1024x1024%402x.jpg?v=1584081662",
+    "page": "https://pelicanbeachmusic.com/pt-br/products/alvarez-artist-series-ad60-dreadnought-acoustic-guitar",
+    "originalSize": [
+      1840,
+      2000
+    ],
+    "foregroundRatio": 2.69,
+    "selectionScore": 2.0,
+    "sha256": "73cde8ad0a5629e0a8c6092c1d6e0d2adbbb16dabc2aa753551b67a2221cd769"
+  },
+  {
+    "id": 31,
+    "brand": "Fender",
+    "model": "Player II Jazz Bass",
+    "title": "Fender Player II Jazz Bass in Hialeah Yellow",
+    "local": "/images/products/model-031.jpg",
+    "source": "https://www.chicagomusicexchange.com/cdn/shop/files/fender-bass-guitars-4-string-fender-player-ii-jazz-bass-hialeah-yellow-fender-player-ii-jazz-bass-hialeah-yellow-0140480561-1079228754.jpg?v=1768865134",
+    "page": "https://www.chicagomusicexchange.com/products/fender-player-ii-jazz-bass-hialeah-yellow-2038835",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 3.52,
+    "selectionScore": 2.0,
+    "sha256": "6b8d2852f2973d7422b2d77aa337a3a892484e18fd58d2feaa1c8d4d6ddcdc2e"
+  },
+  {
+    "id": 32,
+    "brand": "Fender",
+    "model": "Player II Precision Bass",
+    "title": "Fender Player II Precision Bass RW PW",
+    "local": "/images/products/model-032.jpg",
+    "source": "https://www.session.de/media/9b/4a/4c/1718712978/fender-player-ii-precision-bass-rw-pw-07.jpg?ts=1718712978",
+    "page": "https://www.session.de/products/fender-player-ii-precision-bass-rw-pw/",
+    "originalSize": [
+      3060,
+      3060
+    ],
+    "foregroundRatio": 4.67,
+    "selectionScore": 2.0,
+    "sha256": "e94b62cb242080ef080fe3fb20982d804957eb4ae955854cd1cf2b80117d62a2"
+  },
+  {
+    "id": 33,
+    "brand": "Squier",
+    "model": "Classic Vibe '60s Jazz Bass",
+    "title": "Squier Classic Vibe ’60s Jazz Bass – Black",
+    "local": "/images/products/model-033.jpg",
+    "source": "https://massstreetmusic.com/cdn/shop/products/48869db703506fc600e4c14df2b67440_grande.jpg?v=1610383059",
+    "page": "https://massstreetmusic.com/products/squier-jazz-bass-60s-classic-vibe-black",
+    "originalSize": [
+      600,
+      600
+    ],
+    "foregroundRatio": 3.38,
+    "selectionScore": 2.0,
+    "sha256": "b31d2b1450f947063babf5449ed3955f04986a6be46af5fd5af1b89e714cb24a"
+  },
+  {
+    "id": 34,
+    "brand": "Yamaha",
+    "model": "TRBX304",
+    "title": "Yamaha TRBX304 FTB Electric Bass",
+    "local": "/images/products/model-034.jpg",
+    "source": "https://www.riskomusic.com/cdn/shop/products/Yamaha---TRBX304FTB--32432222.png?v=1681522116&width=1946",
+    "page": "https://www.riskomusic.com/products/yamaha-trbx304ftb-889025129589?srsltid=AfmBOorOiIrpRxQi7kI17dRg_QQPvidXmC5jcI8M-CcFvO9_nB7FoIDp",
+    "originalSize": [
+      1946,
+      1946
+    ],
+    "foregroundRatio": 3.38,
+    "selectionScore": 2.0,
+    "sha256": "38e7beffc6742bfc4ad4ffe4773b855596a867a7754ade199cad079417f2b8f2"
+  },
+  {
+    "id": 35,
+    "brand": "Yamaha",
+    "model": "BB734A",
+    "title": "Yamaha BB734A Bass Guitar",
+    "local": "/images/products/model-035.jpg",
+    "source": "https://www.loganspianos.com.au/cdn/shop/products/Yamaha-BB734A-Bass-Translucent-Matte-Black-Logans-Pianos.jpg?v=1765888966",
+    "page": "https://www.loganspianos.com.au/products/yamaha-bb734a",
+    "originalSize": [
+      4000,
+      4000
+    ],
+    "foregroundRatio": 3.42,
+    "selectionScore": 2.0,
+    "sha256": "99d9ee2b353c9a55402f9fe68115bca2635dc5e3196c0f082ad57d0f25313041"
+  },
+  {
+    "id": 36,
+    "brand": "Ibanez",
+    "model": "SR300E",
+    "title": "Ibanez SR300E Electric Bass Guitar",
+    "local": "/images/products/model-036.jpg",
+    "source": "https://www.americanmusical.com/media/catalog/product/1/7/171744-generic-1-original-m.jpg?canvas=2000%2C&fit=bounds&height=&optimize=medium&width=2000",
+    "page": "https://www.americanmusical.com/p/ibanez-sr300e-electric-bass-guitar",
+    "originalSize": [
+      1500,
+      2000
+    ],
+    "foregroundRatio": 3.53,
+    "selectionScore": 2.0,
+    "sha256": "05b124861f7b917e1b874962fb6b3fd1d65eb5295bff67172291bc89e4c94db4"
+  },
+  {
+    "id": 37,
+    "brand": "Ibanez",
+    "model": "BTB745",
+    "title": "Ibanez BTB745 Standard 5-String Electric Bass",
+    "local": "/images/products/model-037.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-dks6ju/images/stencil/1280w/products/13590/345258/BTB745NTL_1__32862.1718168809.jpg?c=2",
+    "page": "https://www.creamcitymusic.com/ibanez-btb745-standard-5-string-electric-bass-in-natural-low-gloss/",
+    "originalSize": [
+      1280,
+      1280
+    ],
+    "foregroundRatio": 3.29,
+    "selectionScore": 2.0,
+    "sha256": "08ac16c861272c8e596e9f5e3f5cbdbb6a544e97bbce63731ee4ce3a777807c3"
+  },
+  {
+    "id": 38,
+    "brand": "Warwick",
+    "model": "RockBass Corvette Basic 4",
+    "title": "Warwick RockBass Corvette Basic 4 Natural Electric Bass",
+    "local": "/images/products/model-038.jpg",
+    "source": "https://cf1.zzounds.com/media/productmedia/fit%2C2018by3200/quality%2C85/Warwick_RB_Corvette_Basic_4S_Nat_TS_Main_887966-03e3aa77b2c30085268d4df5ac58bc39.jpg",
+    "page": "https://www.zzounds.com/item--WARRBCB4A",
+    "originalSize": [
+      522,
+      1834
+    ],
+    "foregroundRatio": 3.56,
+    "selectionScore": 2.0,
+    "sha256": "30766e2b79c613721f0f0236cdec7d0af1353682fa9a003e27fa984e72f9ebf2"
+  },
+  {
+    "id": 39,
+    "brand": "Music Man",
+    "model": "StingRay Special 4",
+    "title": "Ernie Ball Music Man StingRay Special Bass Guitar",
+    "local": "/images/products/model-039.jpg",
+    "source": "https://hiendguitar.com/cdn/shop/products/107-DS-20-01-CS-BM-1-edit.jpg?v=1645075829&width=1280",
+    "page": "https://hiendguitar.com/products/ernie-ball-music-man-stingray-special-bass-guitar-speed-blue-with-rosewood-fingerboard-f96542",
+    "originalSize": [
+      1280,
+      1920
+    ],
+    "foregroundRatio": 3.41,
+    "selectionScore": 1.8,
+    "sha256": "34d85f023efe15da69dd32356d182796ba34dc3b32b0370d2e7818912c1342e3"
+  },
+  {
+    "id": 40,
+    "brand": "Sterling by Music Man",
+    "model": "SUB Ray4",
+    "title": "Sterling by Music Man SUB Series Ray4 Bass",
+    "local": "/images/products/model-040.jpg",
+    "source": "https://www.pitbullaudio.com/media/catalog/product/r/a/ray4-vc_front_full.jpg?bg-color=255%2C255%2C255&fit=bounds&height=&quality=100&width=",
+    "page": "https://www.pitbullaudio.com/sterling-by-music-man-sub-series-ray4-4-string-electric-bass-vintage-cream.html",
+    "originalSize": [
+      1000,
+      1000
+    ],
+    "foregroundRatio": 4.12,
+    "selectionScore": 2.0,
+    "sha256": "db04605031e4fee66c7bf1ca6873140508ee3e86583958e269bb1a8fa0a3aa30"
+  },
+  {
+    "id": 41,
+    "brand": "Cort",
+    "model": "Action Bass Plus",
+    "title": "Cort Action Bass Plus – Gloss Black",
+    "local": "/images/products/model-041.jpg",
+    "source": "https://allegrosupplies.com.au/cdn/shop/products/actionbassplusbk_800x.png?v=1675743694",
+    "page": "https://allegrosupplies.com.au/products/cort-action-bass-plus-bass-guitar",
+    "originalSize": [
+      800,
+      800
+    ],
+    "foregroundRatio": 3.26,
+    "selectionScore": 2.0,
+    "sha256": "fd3305bb8138ad66a75111f84195f11d9b4c6cea761efee147941c0ed677dcb4"
+  },
+  {
+    "id": 42,
+    "brand": "Schecter",
+    "model": "Stiletto Studio-4",
+    "title": "Schecter Stiletto Studio Electric Bass",
+    "local": "/images/products/model-042.jpg",
+    "source": "https://cf1.zzounds.com/media/productmedia/fit%2C2018by3200/quality%2C85/1_Full_Straight_Front_NA-ef50a8963c720f0a7af40c083b0ed2bc.jpg",
+    "page": "https://www.zzounds.com/item--SCESTS4",
+    "originalSize": [
+      935,
+      3200
+    ],
+    "foregroundRatio": 3.48,
+    "selectionScore": 1.75,
+    "sha256": "1a76aa6428cc5897b297003342b90b4326ee7399abead216227d0e591f94ae9f"
+  },
+  {
+    "id": 43,
+    "brand": "Epiphone",
+    "model": "Thunderbird '60s Bass",
+    "title": "Epiphone Thunderbird 60s Bass in Alpine White",
+    "local": "/images/products/model-043.jpg",
+    "source": "https://www.russomusic.com/cdn/shop/products/epiphone-thunderbird-60s-bass-alpine-white_1.jpg?v=1609952144",
+    "page": "https://www.russomusic.com/products/epiphone-thunderbird-60s-bass-alpine-white",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 5.36,
+    "selectionScore": 2.0,
+    "sha256": "4f1e96b9f274910495b02c5207a2ee17ef2ca9bf053d7492dde528cdfc35ea94"
+  },
+  {
+    "id": 44,
+    "brand": "Jackson",
+    "model": "Spectra Bass JS3Q",
+    "title": "Jackson JS3Q Spectra 4-String Bass Guitar",
+    "local": "/images/products/model-044.jpg",
+    "source": "https://www.miche.com.co/cdn/shop/files/4_38dea229-2a8a-4d32-9e17-e266ae57ea11_2048x2048.png?v=1770479703",
+    "page": "https://www.miche.com.co/products/bajo-electrico-jackson-js3q-iv-spectra-4-cuerdas-azul",
+    "originalSize": [
+      2048,
+      2048
+    ],
+    "foregroundRatio": 3.57,
+    "selectionScore": 2.0,
+    "sha256": "75e080f2a9c2b9b5c18b749a00a6c7dc4a59f208d5cd541d499c502944367543"
+  },
+  {
+    "id": 45,
+    "brand": "Sire",
+    "model": "Marcus Miller V7 Alder",
+    "title": "Sire Marcus Miller V7 2nd Generation Bass Guitar",
+    "local": "/images/products/model-045.jpg",
+    "source": "https://vietmusic.vn/cdn/shop/files/dan-guitar-bass-sire-marcus-miller-v7-2nd-generation-alder-4-strings-viet-music-3.jpg?v=1694119264",
+    "page": "https://vietmusic.vn/products/dan-guitar-bass-sire-marcus-miller-v7-4-string-2nd-generation-alder",
+    "originalSize": [
+      2485,
+      2485
+    ],
+    "foregroundRatio": 3.35,
+    "selectionScore": 1.8,
+    "sha256": "2722ae59c0041274b110a675f0d544bc73cc6b90c377bc9f838dba3e1a3c56b1"
+  },
+  {
+    "id": 46,
+    "brand": "Yamaha",
+    "model": "P-225",
+    "title": "Yamaha P-225 White Digital Piano",
+    "local": "/images/products/model-046.jpg",
+    "source": "https://promusig.ch/shop/artikel/images/YAMAHA-P-225-WH.jpg",
+    "page": "https://promusig.ch/produkt/24916-yamaha-p-225-white.aspx",
+    "originalSize": [
+      4000,
+      4000
+    ],
+    "foregroundRatio": 0.21,
+    "selectionScore": 1.2,
+    "sha256": "cf32ec59c525119b495bd74c4be8a55fe6f6cd9b2c9133c68a4433130edaaf36"
+  },
+  {
+    "id": 47,
+    "brand": "Yamaha",
+    "model": "CK61",
+    "title": "Yamaha CK61 61-Key Stage Keyboard",
+    "local": "/images/products/model-047.jpg",
+    "source": "https://www.alamomusic.com/cdn/shop/products/91467dff-0077-500f-a136-d0a16a77d85a_1024x1024.jpg?v=1681915074",
+    "page": "https://www.alamomusic.com/products/yamaha-ck61-61-key-stage-keyboard-w-built-in-speakers",
+    "originalSize": [
+      850,
+      1000
+    ],
+    "foregroundRatio": 0.28,
+    "selectionScore": 1.2,
+    "sha256": "50b433e93300ecb03d9a2bccab7f73469979d3743e31011c5efbe0ac121ab89a"
+  },
+  {
+    "id": 48,
+    "brand": "Yamaha",
+    "model": "PSR-SX600",
+    "title": "Yamaha PSR-SX600 Arranger Keyboard",
+    "local": "/images/products/model-048.jpg",
+    "source": "https://images.tcdn.com.br/img/img_prod/1359744/teclado_yamaha_psr_sx600_arranjador_preto_1877_1_ff9c0c1cabfa0dda2a239afcc0c959db.jpg",
+    "page": "https://www.shopfavs.com.br/teclado-yamaha-psr-sx600-arranjador-preto",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 0.42,
+    "selectionScore": 1.2,
+    "sha256": "5488e8da5fcf5b6e4b149fc9ba5412acac6eff00dfc315008e206836f8d35933"
+  },
+  {
+    "id": 49,
+    "brand": "Roland",
+    "model": "FP-30X",
+    "title": "Roland FP-30X-WH White Digital Piano",
+    "local": "/images/products/model-049.jpg",
+    "source": "https://elmelid.se/content/images/thumbs/0016822_roland-fp-30x-wh-white-digital-piano.png",
+    "page": "https://elmelid.se/roland-fp-30x-wh-white-digital-piano",
+    "originalSize": [
+      1500,
+      1500
+    ],
+    "foregroundRatio": 0.23,
+    "selectionScore": 1.2,
+    "sha256": "5b07c73c9feebf4a235589dc0e0c6e188ac677fe48d13c4b6d46691f941618b2"
+  },
+  {
+    "id": 50,
+    "brand": "Roland",
+    "model": "RD-88 EX",
+    "title": "Roland RD-88 EX Digital Stage Piano",
+    "local": "/images/products/model-050.jpg",
+    "source": "https://www.zuhalmuzik.com/images/product/124553RD-88%20EX_1.jpg",
+    "page": "https://www.zuhalmuzik.com/roland-rd-88-siyah-dijital-tanabilir-sahne-piyanosu-rd-88-ex",
+    "originalSize": [
+      1000,
+      1000
+    ],
+    "foregroundRatio": 0.2,
+    "selectionScore": 1.2,
+    "sha256": "5da3559f4aacd029dd9a37f2c988bc339d52af3b85c93501e45bbae193eed04e"
+  },
+  {
+    "id": 51,
+    "brand": "Roland",
+    "model": "JUNO-D6",
+    "title": "Roland JUNO-D6 Performance Synthesizer",
+    "local": "/images/products/model-051.jpg",
+    "source": "https://moogaudio.com/cdn/shop/files/Roland-JUNO-D6-61-Note-Perfromance-Synthesizer.jpg?v=1725542756",
+    "page": "https://moogaudio.com/products/roland-juno-d6-61-note-performance-synthesizer",
+    "originalSize": [
+      2048,
+      2048
+    ],
+    "foregroundRatio": 0.32,
+    "selectionScore": 1.2,
+    "sha256": "63d6ff7db05077c38ea7695d2bda070a142e91b23867ebfa1432eeb854bd0548"
+  },
+  {
+    "id": 52,
+    "brand": "Korg",
+    "model": "KROSS 2-61",
+    "title": "Korg Kross 2 61-Key Synthesizer Workstation",
+    "local": "/images/products/model-052.jpg",
+    "source": "https://shop.cyuncai.com/image/cache/Catalog_1000x1000/KB%201000x1000/Kross2-61-new-1500x1500.png",
+    "page": "https://shop.cyuncai.com/korg-kross-2-61",
+    "originalSize": [
+      1500,
+      1500
+    ],
+    "foregroundRatio": 0.28,
+    "selectionScore": 1.2,
+    "sha256": "4f1ac6c1a7813745082d4ff8dfe1f2d4254f490f1d4a74aa64732b9badab9a72"
+  },
+  {
+    "id": 53,
+    "brand": "Korg",
+    "model": "B2",
+    "title": "Korg B2 Digital Piano (Black)",
+    "local": "/images/products/model-053.jpg",
+    "source": "https://r2.gear4music.com/media/137/1373004/1200/preview.jpg",
+    "page": "https://www.gear4music.com/Keyboards-and-Pianos/Korg-B2-Digital-Piano-Black-Ex-Demo/82BJ",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 0.26,
+    "selectionScore": 1.2,
+    "sha256": "a67cf4883c9c84c200717da70be952673212e865f795799c641cfb3179a1fb75"
+  },
+  {
+    "id": 54,
+    "brand": "Korg",
+    "model": "NAUTILUS 61 AT",
+    "title": "KORG Nautilus-61 AT Workstation",
+    "local": "/images/products/model-054.jpg",
+    "source": "https://www.otaiweb.com/item_images/p17257.jpg",
+    "page": "https://www.otaiweb.com/shop-item-fidp17257.html",
+    "originalSize": [
+      600,
+      600
+    ],
+    "foregroundRatio": 0.36,
+    "selectionScore": 1.2,
+    "sha256": "9b3d1c9dbb11c3bc6b21ab77e65b38e80faae136bee2a2152ff6ebf84f4e6fd5"
+  },
+  {
+    "id": 55,
+    "brand": "Casio",
+    "model": "CDP-S110",
+    "title": "Casio CDP‑S110 WE Stage Piano",
+    "local": "/images/products/model-055.jpg",
+    "source": "https://sc1.musik-produktiv.com/pic-010141697xxl/casio-cdp-s110-we.jpg",
+    "page": "https://www.musik-produktiv.de/casio-cdp-s110-we.html",
+    "originalSize": [
+      1920,
+      1920
+    ],
+    "foregroundRatio": 0.18,
+    "selectionScore": 1.2,
+    "sha256": "a947ffb06a5e7c462057b71959b8dcd46d463f0c84356e2fb389bebb0f556339"
+  },
+  {
+    "id": 56,
+    "brand": "Casio",
+    "model": "Privia PX-S3100",
+    "title": "Casio Privia PX‑S3100 Digital Piano",
+    "local": "/images/products/model-056.jpg",
+    "source": "https://www.casiomusic.co.nz/cdn/shop/products/PX-S3100BK_P.png?v=1626925827",
+    "page": "https://www.casiomusic.co.nz/products/px-s3100",
+    "originalSize": [
+      3307,
+      2618
+    ],
+    "foregroundRatio": 0.15,
+    "selectionScore": 1.2,
+    "sha256": "68a1bd9cf4a85709e920a83aea5185545e7280fb970f654f9511b4d731c47606"
+  },
+  {
+    "id": 57,
+    "brand": "Nord",
+    "model": "Stage 4 88",
+    "title": "Nord Stage 4 88 Professional Stage Piano",
+    "local": "/images/products/model-057.jpg",
+    "source": "https://static.univers-sons.com/img/library/zoom/88/US/88578_1.jpg",
+    "page": "https://www.univers-sons.com/nord-lead-stage-4-88-p88578.html",
+    "originalSize": [
+      3000,
+      3000
+    ],
+    "foregroundRatio": 0.27,
+    "selectionScore": 1.2,
+    "sha256": "2935592317c4e87ba5d3a556142c1c0b1a520f78fdddbc5f36b2bf086711fd9d"
+  },
+  {
+    "id": 58,
+    "brand": "Studiologic",
+    "model": "Numa X Piano 73",
+    "title": "Studiologic Numa X Piano 73",
+    "local": "/images/products/model-058.jpg",
+    "source": "https://static.sonovente.com/img/library/zoom/91/optim/91877_2.jpg",
+    "page": "https://www.sonovente.com/studiologic-numa-x-piano-73-p91877.html",
+    "originalSize": [
+      3000,
+      3000
+    ],
+    "foregroundRatio": 0.29,
+    "selectionScore": 1.2,
+    "sha256": "f91ad58b6ddddb6573c10535333fca633f1abb1c0b1ced4462179b7132ce2604"
+  },
+  {
+    "id": 59,
+    "brand": "Arturia",
+    "model": "KeyLab Essential 61 mk3",
+    "title": "Arturia KeyLab Essential 61 MK3",
+    "local": "/images/products/model-059.jpg",
+    "source": "https://www.athensproaudio.gr/storage/infocube_image_cache/1200x630/i3commerce/images/k/l/kle61_white_top.jpg?ext=jpg&v=20260324031",
+    "page": "https://www.athensproaudio.gr/en/arturia-keylab-essential-61-mk3.html",
+    "originalSize": [
+      1200,
+      630
+    ],
+    "foregroundRatio": 0.28,
+    "selectionScore": 1.2,
+    "sha256": "43f9034ac38944351da83ed3021b2142ae263f97fed61f9d5cb36808ddb9fe13"
+  },
+  {
+    "id": 60,
+    "brand": "Novation",
+    "model": "Launchkey 49 MK4",
+    "title": "Novation Launchkey 49 MK4 MIDI Controller",
+    "local": "/images/products/model-060.jpg",
+    "source": "https://shop.ucanplay.org.uk/cdn/shop/files/preview_e2501868-f97c-4446-8055-6a0e54521e6f_2048x.jpg?v=1728473612",
+    "page": "https://shop.ucanplay.org.uk/products/novation-launchkey-49-mk4",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 0.38,
+    "selectionScore": 1.2,
+    "sha256": "2b94ff7249c443d29b60379080eba90e4cadd1d7569d6163facc5c6519bf1a13"
+  },
+  {
+    "id": 61,
+    "brand": "Yamaha",
+    "model": "Stage Custom Birch",
+    "title": "Yamaha Stage Custom Birch Studio Drum Kit",
+    "local": "/images/products/model-061.jpg",
+    "source": "https://i.multisononline.com/89198/yamaha-stage-custom-birch-studio-natural-hw780.jpg",
+    "page": "https://multisononline.com/set-baterias-completas/yamaha-stage-custom-birch-studio-natural-hw780.html",
+    "originalSize": [
+      6048,
+      4032
+    ],
+    "foregroundRatio": 0.68,
+    "selectionScore": 1.2,
+    "sha256": "133e73c0f1032c284a6cd6688a158db81141be73c7f1875b64a929c75bd5fc71"
+  },
+  {
+    "id": 62,
+    "brand": "Yamaha",
+    "model": "DTX6K-X",
+    "title": "Yamaha DTX6K-X Electric Drum Kit",
+    "local": "/images/products/model-062.jpg",
+    "source": "https://goughanddavy.co.uk/cdn/shop/files/y1_881x700.png?v=1692360271",
+    "page": "https://goughanddavy.co.uk/products/yamaha-dtx6k-x-electric-drum-kit",
+    "originalSize": [
+      881,
+      700
+    ],
+    "foregroundRatio": 0.89,
+    "selectionScore": 1.2,
+    "sha256": "e17439ff84087cdaeeccff0abb95f64203774574b0effcd64842819241a6e3e8"
+  },
+  {
+    "id": 63,
+    "brand": "Roland",
+    "model": "TD-17KV2",
+    "title": "Roland V-Drums TD-17KV2 Electronic Drum Set",
+    "local": "/images/products/model-063.jpg",
+    "source": "https://www.micheomusic.com/cdn/shop/files/TD-17KV2-BACK.webp?v=1717085319",
+    "page": "https://www.micheomusic.com/products/roland-v-drums-td-17kv2-5-piece-electronic-drum-set",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 0.83,
+    "selectionScore": 1.2,
+    "sha256": "a077e81fd1a78cd94362570bc4f2fccbf6fe601f580b5688fe2eb14b1807151b"
+  },
+  {
+    "id": 64,
+    "brand": "Roland",
+    "model": "TD-27KV2",
+    "title": "Roland TD-27KV2 V-Drums Electronic Kit",
+    "local": "/images/products/model-064.jpg",
+    "source": "https://chucklevins.com/cdn/shop/files/b019ff75-22eb-4049-a3a6-c77d8e212a5b.png?v=1736366254&width=2200",
+    "page": "https://chucklevins.com/products/roland-td-27kv2-v-drums-electronic-kit",
+    "originalSize": [
+      2200,
+      2200
+    ],
+    "foregroundRatio": 0.72,
+    "selectionScore": 1.2,
+    "sha256": "193a0861051f4e28862284143a5b1ec880c26ac94d98a0e48afb1b76d93af0f3"
+  },
+  {
+    "id": 65,
+    "brand": "Pearl",
+    "model": "Export EXX705NBR",
+    "title": "Pearl Export EXX705NNBRC-864 Satin Scarlet Drum Kit",
+    "local": "/images/products/model-065.jpg",
+    "source": "https://static.sonovente.com/img/library/zoom/119/optim/119055_3.jpg",
+    "page": "https://www.sonovente.com/en-gb/pearl-exx705nnbrc-864-export-satin-scarlet-14-x-5-5-hwp-834-px-14-16-20-p119055.html",
+    "originalSize": [
+      3000,
+      3000
+    ],
+    "foregroundRatio": 0.74,
+    "selectionScore": 0.87,
+    "sha256": "5b677c9a067bcc78c22e21ad6661bfefaf934c94b7f7d5a0a0e4ceef6b0c2a23"
+  },
+  {
+    "id": 66,
+    "brand": "Pearl",
+    "model": "Decade Maple DMP925SP",
+    "title": "Pearl Decade Maple Satin Gold Meringue Drum Kit",
+    "local": "/images/products/model-066.jpg",
+    "source": "https://static.bax-shop.es/image/product/696047/2415054/aedd9ee5/1600670668DMP925F-C215_1.jpg?key=og",
+    "page": "https://www.bax-shop.co.uk/drum-kit/pearl-dmp925f-c215-decade-maple-satin-gold-meringue-5-piece-drum-kit",
+    "originalSize": [
+      4405,
+      4405
+    ],
+    "foregroundRatio": 0.73,
+    "selectionScore": 0.95,
+    "sha256": "0502cba1c22731798888e3dd0fd97c1cd11017c3f95baecb1a7bc1781baaea46"
+  },
+  {
+    "id": 67,
+    "brand": "Tama",
+    "model": "Imperialstar IE52KH6W",
+    "title": "Tama Imperialstar IE52KH6W-NZW Drum Kit",
+    "local": "/images/products/model-067.jpg",
+    "source": "https://melodicamusicstore.com/cdn/shop/products/pen_IE52KH6_NZW_large.png?v=1706454255",
+    "page": "https://melodicamusicstore.com/products/tama-imperialstar-ie52kh6w-nzw-drum-kit-natural-zebrawood-wrap",
+    "originalSize": [
+      480,
+      480
+    ],
+    "foregroundRatio": 0.76,
+    "selectionScore": 1.2,
+    "sha256": "2c1a656e18c7609e43267c64515968ffb147af1bc08914713ebb8e72e975652b"
+  },
+  {
+    "id": 68,
+    "brand": "Tama",
+    "model": "Superstar Classic CL52KRS",
+    "title": "TAMA Superstar Classic CL52KRS Shell Kit",
+    "local": "/images/products/model-068.jpg",
+    "source": "https://shop.r10s.jp/gakkiwatanabe/cabinet/online/167/539.jpg",
+    "page": "https://item.rakuten.co.jp/gakkiwatanabe/a167155/",
+    "originalSize": [
+      1280,
+      1280
+    ],
+    "foregroundRatio": 0.88,
+    "selectionScore": 1.2,
+    "sha256": "1af73d48a6270f202e0c68868285b9995b3a8d55744a890d701314be5d30f8c2"
+  },
+  {
+    "id": 69,
+    "brand": "Mapex",
+    "model": "Mars MA529SF",
+    "title": "Mapex Mars MA529SF Acoustic Drum Kit",
+    "local": "/images/products/model-069.jpg",
+    "source": "https://riff.net.pl/52543-large_default/mapex-mars-ma529sf-iw-perkusja.jpg",
+    "page": "https://riff.net.pl/perkusje-akustyczne/56567-mapex-mars-ma529sf-iw-perkusja-5904329950136.html",
+    "originalSize": [
+      975,
+      975
+    ],
+    "foregroundRatio": 0.76,
+    "selectionScore": 1.2,
+    "sha256": "f59cbf551810cd3525550a9b0eec761fd4c3fe41bf2b0644ba09baef285a352e"
+  },
+  {
+    "id": 70,
+    "brand": "Mapex",
+    "model": "Armory AR529S",
+    "title": "Mapex Armory AR529S 5-piece Desert Dune Shell Pack",
+    "local": "/images/products/model-070.jpg",
+    "source": "https://media.sweetwater.com/m/products/image/b2e0cebb740duS5UBUqPZz6JeVdhXQOPgXyTNajX.jpg?ha=b2e0cebb7449cca5b0b554b041dff44f4667a35d&quality=82",
+    "page": "https://www.sweetwater.com/store/detail/AR529S-DD--mapex-armory-5-piece-shell-pack-desert-dune",
+    "originalSize": [
+      3000,
+      2896
+    ],
+    "foregroundRatio": 0.94,
+    "selectionScore": 1.2,
+    "sha256": "b233f32c50c242d793bf5deb712e3ef09d2eec22bd81fb458edb5881dd173b05"
+  },
+  {
+    "id": 71,
+    "brand": "Ludwig",
+    "model": "Breakbeats LC179X",
+    "title": "Ludwig Breakbeats Drum Kit",
+    "local": "/images/products/model-071.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0575/2710/7752/files/Ludwig_Breakbeats_1_1024x1024.jpg?v=1693932797",
+    "page": "https://vietmusic.vn/blogs/kinh-nghiem-mua-trong-dien-trong-co/review-danh-gia-bo-trong-ludwig-breakbeats",
+    "originalSize": [
+      750,
+      688
+    ],
+    "foregroundRatio": 0.88,
+    "selectionScore": 0.87,
+    "sha256": "d7f851c4116ae987fdaec1dcad632f16786345df771f6d575d83aeb79a9f6119"
+  },
+  {
+    "id": 72,
+    "brand": "Sonor",
+    "model": "AQ2 Stage Set",
+    "title": "Sonor AQ2 Stage Set TSB",
+    "local": "/images/products/model-072.jpg",
+    "source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_42/422786/12713342_800.jpg",
+    "page": "https://www.thomann.co.uk/sonor_aq2_stage_set_tsb.htm",
+    "originalSize": [
+      600,
+      600
+    ],
+    "foregroundRatio": 0.86,
+    "selectionScore": 1.2,
+    "sha256": "449c9a89ad03755817f1157be01dddfb2ab221d3d9dee8015f1ada790424210f"
+  },
+  {
+    "id": 73,
+    "brand": "Alesis",
+    "model": "Nitro Max Kit",
+    "title": "Alesis Nitro Max Electronic Drum Kit",
+    "local": "/images/products/model-073.jpg",
+    "source": "https://static.sonovente.com/img/library/zoom/91/optim/91240_3.jpg",
+    "page": "https://www.sonovente.com/alesis-nitro-max-kit-p91240.html",
+    "originalSize": [
+      3000,
+      3000
+    ],
+    "foregroundRatio": 0.89,
+    "selectionScore": 1.2,
+    "sha256": "27d477a2cfc072e5f7257393a844040b37b2ebbd4e2244a782721c82d7d5f3f5"
+  },
+  {
+    "id": 74,
+    "brand": "Alesis",
+    "model": "Strata Core",
+    "title": "Alesis Strata Core Electronic Drum Kit",
+    "local": "/images/products/model-074.jpg",
+    "source": "https://edrumcenter.com/cdn/shop/files/stratacore-temp_530x%402x.png?v=1729612903",
+    "page": "https://edrumcenter.com/products/alesis-strata-core-electronic-drum-kit",
+    "originalSize": [
+      903,
+      630
+    ],
+    "foregroundRatio": 0.7,
+    "selectionScore": 1.2,
+    "sha256": "414c9662304da8edff392f2b600c6f20c2b3929de4dee5a01b97d71071bbba47"
+  },
+  {
+    "id": 75,
+    "brand": "PDP",
+    "model": "Concept Maple CM5",
+    "title": "PDP Concept Maple Drum Kit",
+    "local": "/images/products/model-075.jpg",
+    "source": "https://cloudadmin.rockshop.co.nz/media/catalog/product/p/d/pdcm2215na_1.jpg",
+    "page": "https://www.rockshop.co.nz/pdp-concept-maple-drumkit-cm5-10x8mt-12x9mt-16x14ft-14x5-5sd-22x18bd-natural-lacquer-with-800-series-hardware-pack",
+    "originalSize": [
+      2500,
+      2500
+    ],
+    "foregroundRatio": 0.81,
+    "selectionScore": 0.95,
+    "sha256": "fdeab042995b6a4ec90282d8d828acd09c70910497687dc871565a63462bb161"
+  },
+  {
+    "id": 76,
+    "brand": "Audio-Technica",
+    "model": "ATH-M50x",
+    "title": "Audio‑Technica ATH‑M50X Professional Monitor Headphones",
+    "local": "/images/products/model-076.jpg",
+    "source": "https://www.globalnetshop.it/cdn/shop/files/03-ATHM50X_1200x.jpg?v=1751382764",
+    "page": "https://www.globalnetshop.it/products/audio-technica-ath-m50x-cuffia-monitor-professionale-nera",
+    "originalSize": [
+      1200,
+      1271
+    ],
+    "foregroundRatio": 1.06,
+    "selectionScore": 1.2,
+    "sha256": "b5b7f233300928ef6ee09b0b24e1ea24b4155dc56eb5cee3cbe2d61245413a95"
+  },
+  {
+    "id": 77,
+    "brand": "Audio-Technica",
+    "model": "ATH-M40x",
+    "title": "Audio-Technica ATH-M40x Studio Headphones",
+    "local": "/images/products/model-077.jpg",
+    "source": "https://images-us-prod.cms.commerce.dynamics.com/cms/api/hbzzfqllpg/imageFileData/search?fallback=%2FProducts%2FV754RES001_000_001.jpg%2C%2FProducts%2FV754RES001_000_001.png%2C%2FProducts%2FV754RES001_000_001.webp&fileName=%2FProducts%2F754RES001_000_001.png&m=6",
+    "page": "https://www.henrys.com/audio-technica-ath-m40x-headphones/5637234620.p",
+    "originalSize": [
+      1150,
+      1500
+    ],
+    "foregroundRatio": 1.3,
+    "selectionScore": 1.2,
+    "sha256": "a5fca2bb60a8b8b14a79a03ca34680aafa166a17378f1fa373598dd88cdda111"
+  },
+  {
+    "id": 78,
+    "brand": "Beyerdynamic",
+    "model": "DT 770 PRO 80 Ohm",
+    "title": "Beyerdynamic DT 770 Pro 80-Ohm Studio Headphones",
+    "local": "/images/products/model-078.jpg",
+    "source": "https://www.altomusic.com/cdn/shop/files/dt770pro-1_2.jpg?v=1725553619&width=1946",
+    "page": "https://www.altomusic.com/products/beyerdynamic-dt-770-pro-80-ohm-studio-headphone-dt770pro80",
+    "originalSize": [
+      1920,
+      1920
+    ],
+    "foregroundRatio": 1.44,
+    "selectionScore": 1.2,
+    "sha256": "576f0df786cb3b0ceb0329c259a56eaf3242e8c6f3eaaea71d4a8e79311ab235"
+  },
+  {
+    "id": 79,
+    "brand": "Beyerdynamic",
+    "model": "DT 990 PRO 250 Ohm",
+    "title": "Beyerdynamic DT 990 Pro 250 Ohm Studio Headphones",
+    "local": "/images/products/model-079.jpg",
+    "source": "https://m.media-amazon.com/images/I/71Kk9o5hDHL.jpg",
+    "page": "https://www.gamesworldegypt.com/beyerdynamic-dt-990-pro-250-ohm-over-ear-studio-headphones",
+    "originalSize": [
+      2142,
+      2500
+    ],
+    "foregroundRatio": 1.73,
+    "selectionScore": 1.2,
+    "sha256": "93e6221faf7b8dc2ecdb0cd3a55294abedac9c6853c79711248ee8f38a67987e"
+  },
+  {
+    "id": 80,
+    "brand": "Sennheiser",
+    "model": "HD 280 Pro",
+    "title": "Sennheiser HD 280 Pro Headphones",
+    "local": "/images/products/model-080.jpg",
+    "source": "https://andreassonmusik.se/content/images/thumbs/0019928_sennheiser-hd-280-pro.jpeg",
+    "page": "https://andreassonmusik.se/sennheiser-hd280-pro",
+    "originalSize": [
+      1312,
+      1312
+    ],
+    "foregroundRatio": 1.62,
+    "selectionScore": 1.2,
+    "sha256": "b27e006c0a2e9d99c99843978b838ab859e8013d4e4b7378af9e22cbd8d8f341"
+  },
+  {
+    "id": 81,
+    "brand": "Sennheiser",
+    "model": "HD 25",
+    "title": "Sennheiser HD 25 Professional Monitoring Headphones",
+    "local": "/images/products/model-081.jpg",
+    "source": "https://www.sennheiser.com/globalassets/digizuite/38356-en-hd_25_product_shot_front.png.png",
+    "page": "https://www.sennheiser.com/en-se/catalog/products/headphones/hd-25/hd-25-506909?srsltid=AfmBOooKk5qKtV_EE86-4RmDpYpGkdA1-bQgyQvlQj-97cfN5osDOaKf",
+    "originalSize": [
+      4855,
+      5149
+    ],
+    "foregroundRatio": 1.13,
+    "selectionScore": 1.2,
+    "sha256": "0dab8b47a38c3ce8567de5af1e882ac2ab321fb86d81d3622607fdc5d2323ce1"
+  },
+  {
+    "id": 82,
+    "brand": "Sony",
+    "model": "MDR-7506",
+    "title": "Sony MDR-7506 Professional Headphones",
+    "local": "/images/products/model-082.jpg",
+    "source": "https://www.audiosaurus.co.za/cdn/shop/files/ASR-Sony-MDR7506-01a.png?v=1768311214&width=2048",
+    "page": "https://www.audiosaurus.co.za/products/sony-mdr-7506-professional-headphones",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 1.57,
+    "selectionScore": 1.2,
+    "sha256": "85f74e409db68756357fd290d2115e88a156ef5a87fa212f919d17fcffff3ca7"
+  },
+  {
+    "id": 83,
+    "brand": "AKG",
+    "model": "K240 Studio",
+    "title": "AKG K240 Studio Semi-Open Headphones",
+    "local": "/images/products/model-083.jpg",
+    "source": "https://media.ldlc.com/r1600/ld/products/00/04/86/05/LD0004860528_2.jpg",
+    "page": "https://www.ldlc.com/en/product/PB00247945.html",
+    "originalSize": [
+      1600,
+      1600
+    ],
+    "foregroundRatio": 1.96,
+    "selectionScore": 1.2,
+    "sha256": "15949a95e4e301728449c2d09472b0176bc206eace00ea2a12cfaba322d31726"
+  },
+  {
+    "id": 84,
+    "brand": "AKG",
+    "model": "K371",
+    "title": "AKG K371 Closed-Back Studio Headphones",
+    "local": "/images/products/model-084.jpg",
+    "source": "https://emusicmart.com/cdn/shop/files/71pYrSBB9QL.jpg?v=1747155735&width=1200",
+    "page": "https://emusicmart.com/products/akg-k371-closed-over-ear-studio-folding-headphones-black",
+    "originalSize": [
+      1200,
+      2216
+    ],
+    "foregroundRatio": 1.73,
+    "selectionScore": 1.2,
+    "sha256": "371aab85bb826ae8e1e0e4bdeefd97ce088c2dd745245477a46f2dfe542defe9"
+  },
+  {
+    "id": 85,
+    "brand": "Shure",
+    "model": "SRH840A",
+    "title": "Shure SRH840A Professional Closed-back Over-ear Reference Headphones",
+    "local": "/images/products/model-085.jpg",
+    "source": "https://www.parts-express.com/SSP%20Applications/PartsExpress%40SuiteCentric/SCA%202019.1/img/242-2111_ALT_0.jpg?resizeh=600&resizeid=104&resizew=600",
+    "page": "https://www.parts-express.com/Shure-SRH-840-BK-Professional-Closed-back-Over-ear-Reference-Headphones-242-2111",
+    "originalSize": [
+      600,
+      600
+    ],
+    "foregroundRatio": 1.17,
+    "selectionScore": 1.2,
+    "sha256": "d51ae7a8a841fbd84a316a53a7378ef6ca46a9fa428a1a40bdaad4811b0c8a3e"
+  },
+  {
+    "id": 86,
+    "brand": "Yamaha",
+    "model": "HPH-MT8",
+    "title": "Yamaha HPH-MT8 Studio Monitoring Headphones",
+    "local": "/images/products/model-086.jpg",
+    "source": "https://www.syntex.cz/media/produkty/23688/cedb3bfe7b434a8898c5afa70f7f0e02.jpg",
+    "page": "https://www.syntex.cz/yamaha-hph-mt8-headphones-chphmt8",
+    "originalSize": [
+      990,
+      990
+    ],
+    "foregroundRatio": 1.59,
+    "selectionScore": 1.2,
+    "sha256": "8aa6526372c442c7fc519a9a3bf4f6ca3ce2662b54f50b46472b423b799f18d6"
+  },
+  {
+    "id": 87,
+    "brand": "Focal",
+    "model": "Listen Professional",
+    "title": "Focal Listen Professional Headphones",
+    "local": "/images/products/model-087.jpg",
+    "source": "https://studiocare.com/cdn/shop/products/focal-listen-pro_97554_1_700x700.jpg?v=1578923584",
+    "page": "https://studiocare.com/products/focal-listen-professional",
+    "originalSize": [
+      700,
+      700
+    ],
+    "foregroundRatio": 1.09,
+    "selectionScore": 1.2,
+    "sha256": "2e75ef9bc54997a29ebc4b9963d662237030f07744bedcd91c64f61871b25f4f"
+  },
+  {
+    "id": 88,
+    "brand": "Neumann",
+    "model": "NDH 20",
+    "title": "Neumann NDH 20 Black Studio Headphones",
+    "local": "/images/products/model-088.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-tsw2okvg64/images/stencil/1280x1280/products/27964/96797/img_1693318681_NDH-20-Black-Edition-Cable_Neumann-Headphone_MRcopy__25893.1693318685.jpg?c=2",
+    "page": "https://www.frontendaudio.com/neumann-ndh-20-headphones-black/",
+    "originalSize": [
+      1280,
+      1280
+    ],
+    "foregroundRatio": 1.13,
+    "selectionScore": 1.2,
+    "sha256": "969119763a0bb9c78dd12a2df6cbce8f99bb2d0b5653129716dd98ab5ba6deaf"
+  },
+  {
+    "id": 89,
+    "brand": "Austrian Audio",
+    "model": "Hi-X55",
+    "title": "Austrian Audio Hi-X55 Studio Headphones",
+    "local": "/images/products/model-089.jpg",
+    "source": "https://www.audiopro.hr/images/artikli/large/audio_pro_artist_doo_20191110-2019_10_AustrianAudio_RL15608.jpg",
+    "page": "https://www.audiopro.hr/proizvod/austrian-audio-hi-x50-studijske-slusalice?idPro=51188",
+    "originalSize": [
+      708,
+      1200
+    ],
+    "foregroundRatio": 1.69,
+    "selectionScore": 1.2,
+    "sha256": "61bff4afff780139be1813e52792d331e7372d9994a556f6a5a6ecd209bc2ae2"
+  },
+  {
+    "id": 90,
+    "brand": "Pioneer DJ",
+    "model": "HDJ-X10",
+    "title": "Pioneer HDJ-X10 Professional DJ Headphones",
+    "local": "/images/products/model-090.jpg",
+    "source": "https://soundium.com/cdn/shop/files/pioneer-hdj-x10-k-4.jpg?v=1770292680&width=1946",
+    "page": "https://soundium.com/products/pioneer-hdj-x10",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 1.06,
+    "selectionScore": 1.2,
+    "sha256": "0bdcd4a12d3bd503926faa7e0cb639411fbf5c15481462305a3071457ac6acc9"
+  },
+  {
+    "id": 91,
+    "brand": "Shure",
+    "model": "SM58",
+    "title": "Shure SM58 Microphone",
+    "local": "/images/products/model-091.jpg",
+    "source": "https://eventelectricalhire.com/cdn/shop/files/Image_Editor_71.png?v=1759926923",
+    "page": "https://eventelectricalhire.com/products/shure-sm58",
+    "originalSize": [
+      1000,
+      1000
+    ],
+    "foregroundRatio": 3.22,
+    "selectionScore": 1.2,
+    "sha256": "16cefde935c7836c3da0491193262d911c40929d1c17d6cb1c75b06e143364ba"
+  },
+  {
+    "id": 92,
+    "brand": "Shure",
+    "model": "SM57",
+    "title": "Shure SM57 Dynamic Instrument Microphone",
+    "local": "/images/products/model-092.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-4hc0jwsnnq/images/stencil/original/products/19027/63768/328846-SHURE%20SM57%20HERO__95274.1715151356.jpg?c=1",
+    "page": "https://www.andertons.co.uk/shure-sm57-dynamic-instrument-microphone/",
+    "originalSize": [
+      600,
+      1700
+    ],
+    "foregroundRatio": 4.96,
+    "selectionScore": 1.2,
+    "sha256": "23551caf51d21cc9a7cb0a9749344c7cfcd5a9f47b0d3302b2c423e8dd43f847"
+  },
+  {
+    "id": 93,
+    "brand": "Shure",
+    "model": "Beta 58A",
+    "title": "Shure BETA 58A Supercardioid Dynamic Vocal Microphone",
+    "local": "/images/products/model-093.jpg",
+    "source": "https://www.sweelee.com.my/cdn/shop/products/S10-BETA0058A_1520581859704.jpg?v=1616558117&width=2048",
+    "page": "https://www.sweelee.com.my/products/shure-beta-58a-supercardioid-dynamic-vocal-microphone?srsltid=AfmBOooZP3mK0rAaxGuOst4DXt_vxXW5cw_rJfqvwMr0h8_vGIFcYWQO",
+    "originalSize": [
+      2048,
+      2048
+    ],
+    "foregroundRatio": 3.17,
+    "selectionScore": 1.2,
+    "sha256": "4d561219739fd739edda4b34e20bb02be143d764c1a7ef3c46d5c8b46c8a0876"
+  },
+  {
+    "id": 94,
+    "brand": "Rode",
+    "model": "NT1 5th Generation",
+    "title": "Rode NT1 5th Generation Silver Microphone",
+    "local": "/images/products/model-094.jpg",
+    "source": "https://www.dijkmanmuziek.nl/49754/rode-nt1-5th-gen-silver.jpg",
+    "page": "https://www.dijkmanmuziek.nl/rode-nt1-5th-gen-silver",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 3.72,
+    "selectionScore": 1.2,
+    "sha256": "88b73db200718ab5dbf245a712abff4f972e226c86bbea9585635eded9e1d180"
+  },
+  {
+    "id": 95,
+    "brand": "Rode",
+    "model": "NT1-A",
+    "title": "Rode NT1-A Complete Vocal Recording Microphone",
+    "local": "/images/products/model-095.jpg",
+    "source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_23/235937/18519174_800.jpg",
+    "page": "https://www.thomannmusic.com/rode_nt1a_complete_vocal_recording.htm",
+    "originalSize": [
+      600,
+      600
+    ],
+    "foregroundRatio": 3.66,
+    "selectionScore": 1.2,
+    "sha256": "f23712c77f387ffa518cf157547390e1fb40ca88622cf3b6b10a1d11ec6e9b01"
+  },
+  {
+    "id": 96,
+    "brand": "Rode",
+    "model": "PodMic USB",
+    "title": "RODE PodMic USB Microphone Overview",
+    "local": "/images/products/model-096.jpg",
+    "source": "https://content.abt.com/image.php/1361c0fbca1518d702c2c734c9289316?canvas=&ck=1&height=550&image=%2Fimages%2Fproducts%2FBDP_Images%2Frode-microphone-PODMIC-USB-W-back-standing-view.jpg&width=750",
+    "page": "https://www.abt.com/RODE-PodMic-USB-Microphone-Dynamic-Broadcast-in-White-PODMICUSBW/p/210961.html",
+    "originalSize": [
+      750,
+      550
+    ],
+    "foregroundRatio": 1.62,
+    "selectionScore": 1.2,
+    "sha256": "68d9a5539441c3092923394b7f2d3bc8d0ea147fd6362b72abb1be3d8066445c"
+  },
+  {
+    "id": 97,
+    "brand": "Audio-Technica",
+    "model": "AT2020",
+    "title": "Audio-Technica AT2020 Condenser Microphone",
+    "local": "/images/products/model-097.jpg",
+    "source": "https://portlandmusiccompany.com/cdn/shop/files/AT2020.png?v=1707871383&width=1946",
+    "page": "https://portlandmusiccompany.com/products/audio-technica-at2020-cardioid-condenser-microphone",
+    "originalSize": [
+      1946,
+      1946
+    ],
+    "foregroundRatio": 3.1,
+    "selectionScore": 1.2,
+    "sha256": "bb71a33160d94354186575495d3c65a96b4c63fff38c1413d543ab4ae1af3c25"
+  },
+  {
+    "id": 98,
+    "brand": "Audio-Technica",
+    "model": "AT4040",
+    "title": "Audio-Technica AT4040 Studio Microphone",
+    "local": "/images/products/model-098.jpg",
+    "source": "https://www.bananas.com/cdn/shop/files/1_ab89b186-0e56-40d7-8aae-be3048be5f6f_2048x.jpg?v=1722476405",
+    "page": "https://www.bananas.com/products/audio-technica-at4040-large-diaphragm-studio-microphone",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 3.2,
+    "selectionScore": 1.2,
+    "sha256": "7a141aebe9ccce481651077df9f6d4af6a7870953c09b89a0851baee3daac2eb"
+  },
+  {
+    "id": 99,
+    "brand": "AKG",
+    "model": "C214",
+    "title": "AKG C214 Large-Diaphragm Condenser Microphone",
+    "local": "/images/products/model-099.jpg",
+    "source": "https://electrostock.com.py/assets/images/productos/7b205dec_prod_59a992fe5e.jpg",
+    "page": "https://electrostock.com.py/producto/7b205dec-microfono-c214-akg",
+    "originalSize": [
+      785,
+      850
+    ],
+    "foregroundRatio": 2.95,
+    "selectionScore": 1.2,
+    "sha256": "491a049c85e311744f8490b0997791c1dc4c5b4cbc1112ed0097912f5b61082c"
+  },
+  {
+    "id": 100,
+    "brand": "AKG",
+    "model": "P120",
+    "title": "AKG P120 Condenser Microphone",
+    "local": "/images/products/model-100.jpg",
+    "source": "https://qatarhomestudio.com/cdn/shop/files/AKG-P120_1800x1800.webp?v=1712334897",
+    "page": "https://qatarhomestudio.com/products/akg-p120-condenser-microphone",
+    "originalSize": [
+      1800,
+      1800
+    ],
+    "foregroundRatio": 3.08,
+    "selectionScore": 1.2,
+    "sha256": "3d48ff1a80bac948f3fc0823250bc7902473fc8ce7e6358d57f4ab332d15f59b"
+  },
+  {
+    "id": 101,
+    "brand": "Neumann",
+    "model": "TLM 103",
+    "title": "Neumann TLM 103 Condenser Microphone",
+    "local": "/images/products/model-101.jpg",
+    "source": "https://storage.googleapis.com/stateless-blog-g4m-co-uk/2023/06/Neumann-TLM-103-Condenser-Microphone-Nickel.jpg",
+    "page": "https://www.gear4music.com/blog/best-microphones-for-home-studios/",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 2.25,
+    "selectionScore": 1.2,
+    "sha256": "38900ed0451575d7b54df95ed4d51c76706fb8f1ae2744e1f1551f8b27e6982b"
+  },
+  {
+    "id": 102,
+    "brand": "Sennheiser",
+    "model": "e 835",
+    "title": "Sennheiser E835 Dynamic Cardioid Microphone",
+    "local": "/images/products/model-102.jpg",
+    "source": "https://audioprime.cdn.magazord.com.br/img/2024/04/produto/26225/microfone-dinamico-cardioide-senheiser-e835-3.png",
+    "page": "https://www.audioprime.com.br/microfone-dinamico-cardioide-sennheiser-e835",
+    "originalSize": [
+      1400,
+      1400
+    ],
+    "foregroundRatio": 3.66,
+    "selectionScore": 0.53,
+    "sha256": "a9d93a6229772fd4c461554e6be734402c64a5f8eab5a31d5c1b486df0c88c62"
+  },
+  {
+    "id": 103,
+    "brand": "Sennheiser",
+    "model": "MD 421 Kompakt",
+    "title": "Sennheiser MD 421 Kompakt Dynamic Microphone",
+    "local": "/images/products/model-103.jpg",
+    "source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_59/598567/20482086_800.jpg",
+    "page": "https://www.thomann.de/be/sennheiser_md_421_kompakt.htm",
+    "originalSize": [
+      600,
+      600
+    ],
+    "foregroundRatio": 2.46,
+    "selectionScore": 1.2,
+    "sha256": "a1f58575aac6fbc48f611b819e831d5b3bb5f0fc9ae209f49a327367160a69f4"
+  },
+  {
+    "id": 104,
+    "brand": "Lewitt",
+    "model": "LCT 440 PURE",
+    "title": "Lewitt LCT 440 Pure Studio Microphone",
+    "local": "/images/products/model-104.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0266/7708/4238/files/220a9b2d-5fd2-4f04-a533-219d1ea644cf.jpg",
+    "page": "https://www.pixelproaudio.com/blogs/pixelbpm/microphones-under-500-you-should-absolutely-consider-getting-for-your-studio",
+    "originalSize": [
+      1800,
+      1012
+    ],
+    "foregroundRatio": 2.66,
+    "selectionScore": 1.2,
+    "sha256": "c5256e5c334a331f8eedf6cd5bb9c4289df3a4eb534c0ce496bb628865d391f4"
+  },
+  {
+    "id": 105,
+    "brand": "Electro-Voice",
+    "model": "RE20",
+    "title": "Electro-Voice RE20 Dynamic Microphone",
+    "local": "/images/products/model-105.jpg",
+    "source": "https://supersound.pl/media/catalog/product/cache/1/image/17f82f742ffe127f42dca9de82fb58b1/o/1/o1_bia_e_t_o-fotor-2024110710120_1_.jpg",
+    "page": "https://supersound.pl/electro-voice-re20-cult-reporter-and-radio-microphone-an-excellent-choice-for-a-professional-youtuber",
+    "originalSize": [
+      2856,
+      2856
+    ],
+    "foregroundRatio": 4.06,
+    "selectionScore": 1.2,
+    "sha256": "e8b51e2241be6aceb74e3c377f65543b1d806b28634c30ead7dd23498f1b370f"
+  },
+  {
+    "id": 106,
+    "brand": "Fender",
+    "model": "Mustang LT25",
+    "title": "Fender Mustang LT25 Amplifier",
+    "local": "/images/products/model-106.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/2501/6068/files/products_2FF03-231-1704-000_2FF03-231-1704-000_1761484508910_496x496_crop_center.jpg?v=1764574109",
+    "page": "https://www.sweelee.com.sg/collections/fender/amplifiers-monitors",
+    "originalSize": [
+      496,
+      496
+    ],
+    "foregroundRatio": 0.93,
+    "selectionScore": 1.2,
+    "sha256": "1c4e6e2116ac6ef41e85b61ca5fca65eb262b6e9a113acc4b877f439159bcf1e"
+  },
+  {
+    "id": 107,
+    "brand": "Fender",
+    "model": "Blues Junior IV",
+    "title": "Fender Blues Junior IV Amplifier",
+    "local": "/images/products/model-107.jpg",
+    "source": "https://fouldsguitars.com/cdn/shop/files/fenderbluesjuniorivfront.jpg?v=1745841611",
+    "page": "https://fouldsguitars.com/products/fender-blues-junior-iv",
+    "originalSize": [
+      1224,
+      1224
+    ],
+    "foregroundRatio": 0.94,
+    "selectionScore": 1.2,
+    "sha256": "68b3bfe56c5be24b6f8b148932589f07e5f898af8e88360f199135d7e356cfa5"
+  },
+  {
+    "id": 108,
+    "brand": "Fender",
+    "model": "Tone Master Deluxe Reverb",
+    "title": "Fender Tone Master Deluxe Reverb Guitar Amplifier",
+    "local": "/images/products/model-108.jpg",
+    "source": "https://cdn.shoplightspeed.com/shops/608329/files/69221208/650x750x2/fender-tone-master-deluxe-reverb-guitar-amplifier.jpg",
+    "page": "https://www.getloudmusic.ca/fender-tone-master-deluxe-reverb-100w-1x12-amp.html",
+    "originalSize": [
+      650,
+      750
+    ],
+    "foregroundRatio": 0.73,
+    "selectionScore": 1.2,
+    "sha256": "68d9b44a812e7e0fe9354eecdf7e83290db0cf5ac93fa944335842c4797fc2ab"
+  },
+  {
+    "id": 109,
+    "brand": "Marshall",
+    "model": "DSL40CR",
+    "title": "Marshall DSL40CR Valve Guitar Amplifier",
+    "local": "/images/products/model-109.jpg",
+    "source": "https://cloudadmin.rockshop.co.nz/media/catalog/product/m/r/mrdsl40c_2_.jpg",
+    "page": "https://www.rockshop.co.nz/marshall-dsl40cr-1x12-dual-super-lead-40w-valve-guitar-amp-combo-w-reverb-pedl-90012-2-btn-f-switch",
+    "originalSize": [
+      2500,
+      2500
+    ],
+    "foregroundRatio": 0.8,
+    "selectionScore": 1.2,
+    "sha256": "cddf41eabe5d0306b2c11acb433b8314f43b407e0bb956c03f501a7cf8590f43"
+  },
+  {
+    "id": 110,
+    "brand": "Marshall",
+    "model": "MG30GFX",
+    "title": "Marshall MG30GFX Combo Amplifier",
+    "local": "/images/products/model-110.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-qzsvj0y9o3/images/stencil/1280x1280/products/18078/539508/MARSHMG30GFX01__36510.1747405196.jpg?c=1",
+    "page": "https://richtonemusic.co.uk/Marshall-MG30GFX-Combo/",
+    "originalSize": [
+      1280,
+      1280
+    ],
+    "foregroundRatio": 0.86,
+    "selectionScore": 1.2,
+    "sha256": "454065544f468f2908c31efb75e3e5651d01f5cbf33b5cb663c11b52b602d542"
+  },
+  {
+    "id": 111,
+    "brand": "Vox",
+    "model": "AC15C1",
+    "title": "VOX AC15C1 Guitar Combo",
+    "local": "/images/products/model-111.jpg",
+    "source": "https://www.bonnersmusic.co.uk/cdn/shop/files/Untitled-4_2bbf10d7-1ce6-476e-9822-1021b825c50b.jpg?v=1704202738&width=1946",
+    "page": "https://www.bonnersmusic.co.uk/products/vox-ac15c1-guitar-combo",
+    "originalSize": [
+      1946,
+      1946
+    ],
+    "foregroundRatio": 0.75,
+    "selectionScore": 1.2,
+    "sha256": "592f9b64aeabc7f7a12f3f66dc2d0b1b589265f8e1db19f89101143f0816b231"
+  },
+  {
+    "id": 112,
+    "brand": "Vox",
+    "model": "Pathfinder 10",
+    "title": "Vox PF10 Pathfinder 10 Guitar Combo Amplifier",
+    "local": "/images/products/model-112.jpg",
+    "source": "https://www.chicagomusicexchange.com/cdn/shop/files/vox-amps-guitar-amps-guitar-combos-vox-pf10-pathfinder-10-vox-pf10-pathfinder-10-v9106-fd1-1190922726.jpg?v=1768012045",
+    "page": "https://www.chicagomusicexchange.com/products/vox-pf10-pathfinder-10-2371067",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 0.73,
+    "selectionScore": 1.2,
+    "sha256": "810050c82e00a8a978b08f8295925a30be71745a92b270e2f65eaebc26559cd7"
+  },
+  {
+    "id": 113,
+    "brand": "Orange",
+    "model": "Crush 35RT",
+    "title": "Orange Crush 35RT Guitar Amplifier",
+    "local": "/images/products/model-113.jpg",
+    "source": "https://www.highstrungguitars.com/cdn/shop/files/Orange-Crush-35RT-6-1500x1500.webp?v=1738155806",
+    "page": "https://www.highstrungguitars.com/products/orange-crush-35-watt-guitar-amplifier-with-reverb-tuner",
+    "originalSize": [
+      1500,
+      1500
+    ],
+    "foregroundRatio": 0.82,
+    "selectionScore": 1.2,
+    "sha256": "091145634566f135f1564aaa8e5e0784b4586bc249d61a5001b5d1f4d5b897e3"
+  },
+  {
+    "id": 114,
+    "brand": "Orange",
+    "model": "Rocker 15",
+    "title": "Orange Rocker 15 Combo Guitar Amplifier",
+    "local": "/images/products/model-114.jpg",
+    "source": "https://orangeamps.com/cdn/shop/files/OrangeRocker15-6.png?v=1758810751&width=1646",
+    "page": "https://orangeamps.com/products/rocker-15-combo",
+    "originalSize": [
+      1646,
+      1646
+    ],
+    "foregroundRatio": 0.86,
+    "selectionScore": 1.2,
+    "sha256": "0e7033ca5d4aeade6734253911246d46bac4b6e92463e3b795714ee99180ea59"
+  },
+  {
+    "id": 115,
+    "brand": "Boss",
+    "model": "Katana-50 Gen 3",
+    "title": "BOSS KATANA-50 GEN 3 Combo Amplifier",
+    "local": "/images/products/model-115.jpg",
+    "source": "https://bigboss.jp/store/html/upload/save_image/0815180759_66bdc56f8d52e.jpg",
+    "page": "https://bigboss.jp/store/products/detail/36409",
+    "originalSize": [
+      1280,
+      980
+    ],
+    "foregroundRatio": 0.88,
+    "selectionScore": 1.2,
+    "sha256": "77563d79e3c2d8cd2945434b2a58f5af6fff6ed30d2d078f51ec2d0c060bec7d"
+  },
+  {
+    "id": 116,
+    "brand": "Boss",
+    "model": "Katana-100 Gen 3",
+    "title": "BOSS KATANA-100 GEN 3 Combo Amplifier",
+    "local": "/images/products/model-116.jpg",
+    "source": "https://bigboss.jp/store/html/upload/save_image/0815181503_66bdc7179712f.jpg",
+    "page": "https://bigboss.jp/store/products/detail/36410",
+    "originalSize": [
+      1280,
+      980
+    ],
+    "foregroundRatio": 0.87,
+    "selectionScore": 1.2,
+    "sha256": "382bc4279def2928f4600d0a5141e2ab33b0488f3fe5761fd8ca52dd5deb0e4a"
+  },
+  {
+    "id": 117,
+    "brand": "Yamaha",
+    "model": "THR10II",
+    "title": "Yamaha THR10II Gold Desktop Guitar Amplifier",
+    "local": "/images/products/model-117.jpg",
+    "source": "https://musikalen.se/cdn/shop/files/thr10iibs_143862_2400_front_1.jpg?v=1773331124",
+    "page": "https://musikalen.se/products/yamaha-thr10ii-guitar-amp-valve-amp-tone-for-the-living-room",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 0.48,
+    "selectionScore": 1.2,
+    "sha256": "b2bb583b541ddf855559c9129360c737fbc791e339a68193af6b5fa6661cda99"
+  },
+  {
+    "id": 118,
+    "brand": "Blackstar",
+    "model": "HT-5R MK III",
+    "title": "Blackstar HT-5R MK III Guitar Amplifier",
+    "local": "/images/products/model-118.jpg",
+    "source": "https://blackstaramps.com/wp-content/uploads/2024/04/HT-5R-MK-III-FRONT-PI.jpg",
+    "page": "https://blackstaramps.com/product/ht-5r-mk-iii/",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 0.86,
+    "selectionScore": 1.2,
+    "sha256": "a79ba792348b5aaeb7de11d3736b02d88cc12e69f24d0c0d7184926d537702b9"
+  },
+  {
+    "id": 119,
+    "brand": "Line 6",
+    "model": "Catalyst CX 60",
+    "title": "Line 6 Catalyst CX 60 Digital Guitar Amplifier",
+    "local": "/images/products/model-119.jpg",
+    "source": "https://zedem.ca/cdn/shop/files/CatalystCX60_front_dealer_SML_1200x600_crop_center.jpg?v=1710864262",
+    "page": "https://zedem.ca/fr/products/line6-catalyst-cx-60-watt-1x12-guitar-digital-guitar-amplifier",
+    "originalSize": [
+      1200,
+      600
+    ],
+    "foregroundRatio": 0.9,
+    "selectionScore": 1.2,
+    "sha256": "e68d529d6c5a80d5d3b8b8a92d3de5cef9c28578b587181317d5d2153b7e9373"
+  },
+  {
+    "id": 120,
+    "brand": "Positive Grid",
+    "model": "Spark 2",
+    "title": "Positive Grid Spark 2 50W Smart Guitar Amp",
+    "local": "/images/products/model-120.jpg",
+    "source": "https://emusicmart.com/cdn/shop/files/71oCj3oD-NL.jpg?v=1758544135&width=%7Bwidth%7D",
+    "page": "https://emusicmart.com/products/positive-grid-spark-2-50w-smart-guitar-practice-amp-bluetooth-speaker-with-built-in-looper-ai-features-smart-app-for-electr",
+    "originalSize": [
+      2061,
+      2061
+    ],
+    "foregroundRatio": 0.48,
+    "selectionScore": 1.2,
+    "sha256": "14d4dfd5aa72ad588e72d692089940a12e38ce7a05342a6566433643de43c69f"
+  },
+  {
+    "id": 121,
+    "brand": "Focusrite",
+    "model": "Scarlett 2i2 4th Gen",
+    "title": "Focusrite Scarlett 2i2 4th Gen Audio Interface",
+    "local": "/images/products/model-121.jpg",
+    "source": "https://podcastoutfitters.com/cdn/shop/files/5682765f-a153-481b-96d6-44b0670258d6.png?v=1757423582",
+    "page": "https://podcastoutfitters.com/products/focusrite-scarlett-2i2-4th-gen-audio-interface",
+    "originalSize": [
+      1967,
+      1967
+    ],
+    "foregroundRatio": 0.39,
+    "selectionScore": 1.2,
+    "sha256": "2fddf3deca8d29d8ab2134f35245ba4f0975ff7918b68bc2f6cafd0b5f51f60f"
+  },
+  {
+    "id": 122,
+    "brand": "Focusrite",
+    "model": "Scarlett 18i20 4th Gen",
+    "title": "Focusrite Scarlett 18i20 4th Gen Audio Interface",
+    "local": "/images/products/model-122.jpg",
+    "source": "https://r2.gear4music.com/media/109/1093543/1200/preview.jpg",
+    "page": "https://www.gear4music.com/Recording-and-Computers/Focusrite-Scarlett-18i20-4th-Gen/6I86",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 0.22,
+    "selectionScore": 1.2,
+    "sha256": "d5985491c063281f6f4fc47c9d07493256aa7d90d321e85803601b125fc3adbe"
+  },
+  {
+    "id": 123,
+    "brand": "Universal Audio",
+    "model": "Apollo Twin X DUO Gen 2",
+    "title": "Universal Audio Apollo Twin X DUO Gen 2 Essentials+",
+    "local": "/images/products/model-123.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-1ipi5w/images/stencil/1280x1280/products/4708/11448/Universal_Audio_Apollo_Twin_X_DUO_Gen_2_Essentials_Top__83284.1729021438.jpg?c=2",
+    "page": "https://www.zenproaudio.com/universal-audio-apollo-twin-x-duo-gen-2-essentials",
+    "originalSize": [
+      1280,
+      1280
+    ],
+    "foregroundRatio": 0.61,
+    "selectionScore": 1.2,
+    "sha256": "232fb33323aa958dbb2274c781b0a13abe1499338b98007b0a9a39363f74e247"
+  },
+  {
+    "id": 124,
+    "brand": "PreSonus",
+    "model": "Studio 24c",
+    "title": "PreSonus Studio 24c USB-C Audio Interface",
+    "local": "/images/products/model-124.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-bdgtlp/images/stencil/1280x1280/products/23715/70548/presonus-studio_24c-front_big__36022.1628866952.jpg?c=2%3Fimbypass%3Don",
+    "page": "https://lunchboxaudio.com/presonus-studio-24c-usb-c-audio-interface/",
+    "originalSize": [
+      1200,
+      826
+    ],
+    "foregroundRatio": 0.27,
+    "selectionScore": 1.2,
+    "sha256": "452b0d5bd5f6b5386ea98c75d8627ad638cf960732118c969a08ebff0c49f7c1"
+  },
+  {
+    "id": 125,
+    "brand": "Audient",
+    "model": "iD14 MKII",
+    "title": "Audient iD14 MkII Front Panel Overview",
+    "local": "/images/products/model-125.jpg",
+    "source": "https://cdn.dsmcdn.com/ty1413/product/media/images/prod/QC/20240627/15/026e3b1e-bd4d-3419-b3ae-638ae595a53f/1_org_zoom.jpg",
+    "page": "https://www.trendyol.com/audient/id14-mkii-p-101226002",
+    "originalSize": [
+      1200,
+      1800
+    ],
+    "foregroundRatio": 0.69,
+    "selectionScore": 1.2,
+    "sha256": "153f8bf87e9efc9ba6e7afe206bc798738e8bc3c47765b21793f9e99468dee2b"
+  },
+  {
+    "id": 126,
+    "brand": "Solid State Logic",
+    "model": "SSL 2+",
+    "title": "Solid State Logic SSL 2+ USB Audio Interface",
+    "local": "/images/products/model-126.jpg",
+    "source": "https://mtunda.com/cdn/shop/files/SSL2P2.jpg?v=1742462983",
+    "page": "https://mtunda.com/products/solid-state-logic-ssl-2-plus-usb-audio-interface",
+    "originalSize": [
+      1076,
+      1076
+    ],
+    "foregroundRatio": 0.69,
+    "selectionScore": 1.2,
+    "sha256": "3ac5d57f10e7f51c1108b38c8aa0f3b6c4100e531ab4e92fd6ae072a26478f24"
+  },
+  {
+    "id": 127,
+    "brand": "Steinberg",
+    "model": "UR22C",
+    "title": "Steinberg UR22C USB Audio Interface",
+    "local": "/images/products/model-127.jpg",
+    "source": "https://cdn.tsukumo.co.jp/static/img/4957812675680/05.jpg",
+    "page": "https://shop.tsukumo.co.jp/goods/4957812675680/",
+    "originalSize": [
+      1000,
+      1000
+    ],
+    "foregroundRatio": 0.4,
+    "selectionScore": 1.2,
+    "sha256": "e971cbb97f90ed4b972b7b6e36ebe1053d46c540c018a33209d90570e151e61a"
+  },
+  {
+    "id": 128,
+    "brand": "Mackie",
+    "model": "CR4-X",
+    "title": "Mackie CR4-X 4\" Multimedia Monitor Speakers",
+    "local": "/images/products/model-128.jpg",
+    "source": "https://r2.gear4music.com/media/53/533540/1200/preview.jpg",
+    "page": "https://www.gear4music.com/Recording-and-Computers/Mackie-CR4-X-4-Multimedia-Monitor-Speakers/3A97",
+    "originalSize": [
+      1200,
+      1200
+    ],
+    "foregroundRatio": 0.77,
+    "selectionScore": 1.2,
+    "sha256": "a46fe8e3770d4307b681b2ddc59bb9aa78ecb77a79e1533336c2a4a458aed09d"
+  },
+  {
+    "id": 129,
+    "brand": "Yamaha",
+    "model": "HS5",
+    "title": "Yamaha HS5 White Powered Studio Monitor",
+    "local": "/images/products/model-129.jpg",
+    "source": "https://www.musicworks.co.nz/content/products/yamaha-hs5-5-inch-powered-studio-monitor-white-hs5w-0700221001710814590.jpg?canvas=1%3A1&width=2500",
+    "page": "https://www.musicworks.co.nz/yamaha-hs5-5-inch-powered-studio-monitor-white-hs5w",
+    "originalSize": [
+      2560,
+      2560
+    ],
+    "foregroundRatio": 1.55,
+    "selectionScore": 1.2,
+    "sha256": "9de77668336ba8f52059fbedbfcefe319b1c03eae1100727023689f3488aa075"
+  },
+  {
+    "id": 130,
+    "brand": "Yamaha",
+    "model": "HS8",
+    "title": "Yamaha HS8 W White Studio Monitor",
+    "local": "/images/products/model-130.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-1ipi5w/images/stencil/original/products/1911/3172/yamaha_hs8_w_white__20456.1398820226.jpg?c=2",
+    "page": "https://www.zenproaudio.com/yamaha-hs8-w?srsltid=AfmBOoqnFsCtdAJ-xjeg97tsRZnz2uFLMqlpbrByJSVYmmA_3kOKOrZA",
+    "originalSize": [
+      1280,
+      1280
+    ],
+    "foregroundRatio": 1.45,
+    "selectionScore": 1.2,
+    "sha256": "cd5d53818fbc38cf856f734adadb4d53ba1e5931d9786661e1d7c752b816e95c"
+  },
+  {
+    "id": 131,
+    "brand": "KRK",
+    "model": "ROKIT 5 Generation Five",
+    "title": "KRK Rokit 5 G5 White Studio Monitor",
+    "local": "/images/products/model-131.jpg",
+    "source": "https://f.fcdn.app/imgs/04008a/woofer.com.uy/woofuy/7b87/original/catalogo/RP5G5W-RP5G5W_3/2000-2000/caja-acustica-krk-rokit-5-5-white-5th-gen-monitor-c-u-caja-acustica-krk-rokit-5-5-white-5th-gen-monitor-c-u.jpg",
+    "page": "https://woofer.com.uy/catalogo/caja-acustica-krk-rokit-5-5-white-5th-gen-monitor-c-u_RP5G5W_RP5G5W",
+    "originalSize": [
+      2000,
+      2000
+    ],
+    "foregroundRatio": 1.52,
+    "selectionScore": 1.2,
+    "sha256": "69855fb40a2bff07d09dc7003f03705945c2465c552c75778d2ff60c8f21af01"
+  },
+  {
+    "id": 132,
+    "brand": "ADAM Audio",
+    "model": "T7V",
+    "title": "Adam Audio T7V Nearfield Studio Monitor",
+    "local": "/images/products/model-132.jpg",
+    "source": "https://rockshop.sirv.com/media/catalog/product/a/d/adamt7v_front.jpg",
+    "page": "https://www.rockshop.co.nz/adam-audio-t7v-each-u-art-ribbon-tweeter-7-inch-woofer-70w-lf-rms-nearfield-active-studio-monitor-2-year-warranty",
+    "originalSize": [
+      2500,
+      2500
+    ],
+    "foregroundRatio": 1.64,
+    "selectionScore": 1.2,
+    "sha256": "52c8eadac27513bbe5b72bc68afddc449fffde92de4507ef86d450dc19fafeee"
+  },
+  {
+    "id": 133,
+    "brand": "JBL",
+    "model": "305P MkII",
+    "title": "JBL 305P MkII Studio Monitor",
+    "local": "/images/products/model-133.jpg",
+    "source": "https://www.athensproaudio.gr/storage/infocube_image_cache/1200x630/i3commerce/images/1/_/1_gamm_pe_1.jpg?ext=jpg&v=2026011201",
+    "page": "https://www.athensproaudio.gr/en/jbl-305p-mkii.html",
+    "originalSize": [
+      1200,
+      630
+    ],
+    "foregroundRatio": 1.71,
+    "selectionScore": 1.2,
+    "sha256": "0e60464b17382a2fdc7c461e0d8eb8d7bce6c6a30ed11ae27826b5b1c9020a10"
+  },
+  {
+    "id": 134,
+    "brand": "Genelec",
+    "model": "8030C",
+    "title": "Genelec 8030C Active Studio Monitor",
+    "local": "/images/products/model-134.jpg",
+    "source": "https://www.broadcastmarketitaly.com/1704-superlarge_default/monitor-da-studio-8030c-genelec-.jpg",
+    "page": "https://www.broadcastmarketitaly.com/studio-broadcasting-equipment/studio-monitors-speakers/monitor-da-studio-8030c-genelec-",
+    "originalSize": [
+      1200,
+      1372
+    ],
+    "foregroundRatio": 1.66,
+    "selectionScore": 1.2,
+    "sha256": "abacbd01df162e8d44a7733c89292dc1f5590e15ead902b014fcee8032d032af"
+  },
+  {
+    "id": 135,
+    "brand": "Kali Audio",
+    "model": "LP-6 2nd Wave",
+    "title": "Kali Audio LP-6 2nd Wave White Studio Monitor",
+    "local": "/images/products/model-135.jpg",
+    "source": "https://prodj.ua/image/cache/catalog/img1b/2021/10/20211024224538-757x757.webp",
+    "page": "https://prodj.ua/ru/studio-monitors/kali-audio-lp-6-2nd-wave-white",
+    "originalSize": [
+      757,
+      757
+    ],
+    "foregroundRatio": 1.7,
+    "selectionScore": 1.2,
+    "sha256": "f7dde26896dbf5622a55e79ff04c83eac00c38b779043e432186da74882c58fb"
+  },
+  {
+    "id": 136,
+    "brand": "Pioneer DJ",
+    "model": "DDJ-FLX4",
+    "title": "Pioneer DDJ-FLX4 Two-Channel DJ Controller",
+    "local": "/images/products/model-136.jpg",
+    "source": "https://easymusiccenter.com/cdn/shop/products/DDJ-FLX4_prm_top_220926_c7a51e61-4daf-4395-b66c-ffca7061f028_3031x.png?v=1668076144",
+    "page": "https://easymusiccenter.com/products/pioneer-ddj-flx4",
+    "originalSize": [
+      3031,
+      3031
+    ],
+    "foregroundRatio": 0.57,
+    "selectionScore": 1.2,
+    "sha256": "b175d06c40e776913dd5a5fdfd5a5b53d50d5fd7e7a320dd5869ae519c03b739"
+  },
+  {
+    "id": 137,
+    "brand": "Pioneer DJ",
+    "model": "DDJ-GRV6",
+    "title": "Pioneer DDJ-GRV6 Four-Channel DJ Controller",
+    "local": "/images/products/model-137.jpg",
+    "source": "https://www.avbyfp.com/cdn/shop/files/DDJ-GRV6-2_5172f3dd-3969-438b-b443-763b1f8e9718.png?v=1728082776",
+    "page": "https://www.avbyfp.com/products/pioneer-dj-ddj-grv6-4-channel-dj-controller",
+    "originalSize": [
+      3000,
+      3000
+    ],
+    "foregroundRatio": 0.28,
+    "selectionScore": 1.2,
+    "sha256": "8405e0c308867e286f3fd8e6896a858a2bc835ef410e9d8de278f3d15d45db90"
+  },
+  {
+    "id": 138,
+    "brand": "Pioneer DJ",
+    "model": "XDJ-RX3",
+    "title": "Pioneer XDJ-RX3 All-in-One DJ System",
+    "local": "/images/products/model-138.jpg",
+    "source": "https://djhubshop.com.au/cdn/shop/files/XDJ-RX3_prm_frontangle_210830_pc.png?v=1752741320&width=3840",
+    "page": "https://djhubshop.com.au/products/pioneer-xdj-rx3",
+    "originalSize": [
+      1792,
+      1792
+    ],
+    "foregroundRatio": 0.43,
+    "selectionScore": 1.2,
+    "sha256": "f0db690b647f269219a2ea0a097c30ccacbc7d43de7bed38a9bfe835cababef2"
+  },
+  {
+    "id": 139,
+    "brand": "AlphaTheta",
+    "model": "OMNIS-DUO",
+    "title": "Alphatheta Omnis Duo Portable DJ Console",
+    "local": "/images/products/model-139.jpg",
+    "source": "https://cdn.shopify.com/s/files/1/0730/1451/files/Alphtheta-Omnis-Duo-1-TRC.png?v=1726831562",
+    "page": "https://www.therevolverclub.com/products/alphatheta-omnis-duo",
+    "originalSize": [
+      1000,
+      1000
+    ],
+    "foregroundRatio": 0.62,
+    "selectionScore": 1.2,
+    "sha256": "44b6cdb28dd9e7ece45586d190fe9f708a11a3c1d927087ee98c567cadc9f020"
+  },
+  {
+    "id": 140,
+    "brand": "AlphaTheta",
+    "model": "XDJ-AZ",
+    "title": "AlphaTheta XDJ-AZ All‑in‑One DJ Controller",
+    "local": "/images/products/model-140.jpg",
+    "source": "https://www.recordcase.de/media/e9/4d/27/1728543221/AlphaTheta-XDJ-AZ---Front-Angle-View.jpg?ts=1728543221",
+    "page": "https://www.recordcase.de/fr/alphatheta-xdj-az-dans-le-test",
+    "originalSize": [
+      1500,
+      1000
+    ],
+    "foregroundRatio": 0.39,
+    "selectionScore": 1.2,
+    "sha256": "3d3433132745c4926c534989460b9f046b7578b05c75f413b607f2986db4933a"
+  },
+  {
+    "id": 141,
+    "brand": "Numark",
+    "model": "Mixtrack Platinum FX",
+    "title": "Numark Mixtrack Platinum FX DJ Controller",
+    "local": "/images/products/model-141.jpg",
+    "source": "https://thedjhookup.com/cdn/shop/files/numark_mixtrackplatinumfx_ortho_hires.jpg?v=1775934686&width=3000",
+    "page": "https://thedjhookup.com/products/numark-mixtrack-platinum-fx",
+    "originalSize": [
+      3000,
+      1875
+    ],
+    "foregroundRatio": 0.46,
+    "selectionScore": 1.2,
+    "sha256": "e255dd2e79bc06f083dc1dc597a5cb5b5c503eacb2d1048d60f2fb16d53b0509"
+  },
+  {
+    "id": 142,
+    "brand": "Numark",
+    "model": "NS4FX",
+    "title": "Numark NS4FX Professional 4-Deck DJ Controller",
+    "local": "/images/products/model-142.jpg",
+    "source": "https://www.turramusic.com.au/cdn/shop/products/numark_ns4fx_1.jpg?v=1668102392",
+    "page": "https://www.turramusic.com.au/products/numark-ns4fx",
+    "originalSize": [
+      600,
+      600
+    ],
+    "foregroundRatio": 0.45,
+    "selectionScore": 1.2,
+    "sha256": "455457b3b9cfb7c2c967f19c22b780b92841b3f1d8cd910ee7a69de795d15246"
+  },
+  {
+    "id": 143,
+    "brand": "Denon DJ",
+    "model": "Prime 4+",
+    "title": "Denon DJ Prime 4+ Standalone DJ Controller",
+    "local": "/images/products/model-143.jpg",
+    "source": "https://qlxltd.2dimg.com/34/jc11s-front1pt_230524-screen1_jpg_bright_ae7de2aded.jpg",
+    "page": "https://www.getinthemix.com/denon-prime-4-.htm",
+    "originalSize": [
+      930,
+      930
+    ],
+    "foregroundRatio": 0.51,
+    "selectionScore": 1.2,
+    "sha256": "0897ce21a7b4a28daa4d900c381d6af7166866735c67f080cc7c213d891e3880"
+  },
+  {
+    "id": 144,
+    "brand": "Denon DJ",
+    "model": "SC6000 Prime",
+    "title": "Denon DJ SC6000 PRIME Digital Deck",
+    "local": "/images/products/model-144.jpg",
+    "source": "https://marktplaza.b-cdn.net/94276016_1.png",
+    "page": "https://marktplaza.nl/denon-dj-sc6000-prime-94276016",
+    "originalSize": [
+      1600,
+      1600
+    ],
+    "foregroundRatio": 1.42,
+    "selectionScore": 1.2,
+    "sha256": "eca79803cd77d4d07d673f93aa808508560f7caa8153c0b3a841876c646cc631"
+  },
+  {
+    "id": 145,
+    "brand": "Native Instruments",
+    "model": "Traktor Kontrol S4 MK3",
+    "title": "Native Instruments Traktor Kontrol S4 MK3 DJ Controller",
+    "local": "/images/products/model-145.jpg",
+    "source": "https://megamusiconline.com.au/cdn/shop/files/CMINITKS4MK3-1_0b403d51-eb5e-47c9-9ea2-d6199d58f731.jpg?v=1762327753",
+    "page": "https://megamusiconline.com.au/products/native-instruments-traktor-kontrol-s4-mk3-2-deck-dj-controller",
+    "originalSize": [
+      1002,
+      1002
+    ],
+    "foregroundRatio": 0.61,
+    "selectionScore": 1.2,
+    "sha256": "ff703996116987496759c4f1ede88fe4c77b91b1aa7fd5e014451d2b44fff3de"
+  },
+  {
+    "id": 146,
+    "brand": "Native Instruments",
+    "model": "Traktor X1 MK3",
+    "title": "Native Instruments Traktor X1 MK3 DJ Controller",
+    "local": "/images/products/model-146.jpg",
+    "source": "https://www.altomusic.com/cdn/shop/files/traktor-x1-4-clipping.jpg?v=1697448661&width=1946",
+    "page": "https://www.altomusic.com/products/native-instruments-traktor-x1-mk3-29750",
+    "originalSize": [
+      1920,
+      1920
+    ],
+    "foregroundRatio": 0.32,
+    "selectionScore": 1.2,
+    "sha256": "60e381d471558cc5f8a21c296ebe5a364d8588389e67ba0df3002470d38e1379"
+  },
+  {
+    "id": 147,
+    "brand": "Akai Professional",
+    "model": "MPK Mini MK3",
+    "title": "Akai Professional MPK Mini MK3 MIDI Controller",
+    "local": "/images/products/model-147.jpg",
+    "source": "https://soundium.com/cdn/shop/files/1596534601_img_1393113.webp?v=1752661657&width=1946",
+    "page": "https://soundium.com/products/akai-professional-mpk-mini-mk3?srsltid=AfmBOorcOkOCy6yv5HwrEmbpGHAnrDM9shKbOyPh6YtJDVDQMoA1B9Tl",
+    "originalSize": [
+      1946,
+      1946
+    ],
+    "foregroundRatio": 0.57,
+    "selectionScore": 1.2,
+    "sha256": "10972e42f6f05da5d6f93f646cb59c4840cc942b9368c5653c9591ef3ef9e8b0"
+  },
+  {
+    "id": 148,
+    "brand": "Akai Professional",
+    "model": "MPC One+",
+    "title": "Akai MPC One+ Standalone Music Production Unit",
+    "local": "/images/products/model-148.jpg",
+    "source": "https://cdn11.bigcommerce.com/s-dl6a9h3u/products/1993/images/5557/MPC_One_Overhead_Front__12094.1685122683.500.659.png?c=2",
+    "page": "https://www.mpcstuff.com/akai-mpc-one-standalone-music-production-unit/?srsltid=AfmBOopM4zs4w-pVcWNXZ3V42b7_wJ9jESmRw9SjrTBLCQZRPftUbCJB",
+    "originalSize": [
+      500,
+      500
+    ],
+    "foregroundRatio": 1.01,
+    "selectionScore": 0.95,
+    "sha256": "95d9b961fa93dbb90cc5ac87b051683607e294815ac6f3fc5139573ec697854d"
+  },
+  {
+    "id": 149,
+    "brand": "Ableton",
+    "model": "Push 3",
+    "title": "Ableton Push 3 Standalone Controller",
+    "local": "/images/products/model-149.jpg",
+    "source": "https://www.cutoff.es/27142-large_default/ableton-push-3-standalone.jpg",
+    "page": "https://www.cutoff.es/es/controladores-midi/14146-ableton-push-3-standalone.html",
+    "originalSize": [
+      1048,
+      1048
+    ],
+    "foregroundRatio": 0.83,
+    "selectionScore": 1.2,
+    "sha256": "313e4ea9e508f61a0172f88fa0800f935f717b754fe1340d5572790ca7334b0f"
+  },
+  {
+    "id": 150,
+    "brand": "Novation",
+    "model": "Circuit Tracks",
+    "title": "Novation Circuit Tracks Groovebox",
+    "local": "/images/products/model-150.jpg",
+    "source": "https://www.audiopro.hr/images/artikli/large/Circuit-Track_overhead_Synth1_HR.jpg",
+    "page": "https://www.audiopro.hr/proizvod/novation-circuit-tracks-groovebox-uredaj?idPro=55705",
+    "originalSize": [
+      1200,
+      1015
+    ],
+    "foregroundRatio": 0.84,
+    "selectionScore": 1.2,
+    "sha256": "242bb9842ab4a01c77da8d55697b79dcafc69b3587fc5007227e608087625591"
+  }
+]

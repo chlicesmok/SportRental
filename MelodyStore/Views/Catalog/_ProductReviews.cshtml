@@ -1,0 +1,103 @@
+@model MelodyStore.Models.ProductDetailsViewModel
+@{
+    var product = Model.Product;
+}
+
+<section class="reviews-section" id="product-reviews" aria-labelledby="reviews-title">
+    <div class="reviews-heading">
+        <div><span class="eyebrow">ВПЕЧАТЛЕНИЯ МУЗЫКАНТОВ</span><h2 id="reviews-title">Отзывы <span>@Model.Reviews.Count</span></h2></div>
+        <div class="reviews-overview"><strong>★ @product.Rating.ToString("0.0")</strong><span>из 5 по @product.Reviews отзывам</span></div>
+    </div>
+
+    @if (!string.IsNullOrWhiteSpace(Model.ReviewMessage))
+    {
+        <p class="review-notice" role="status">@Model.ReviewMessage</p>
+    }
+
+    @if (Model.EligiblePurchases.Count > 0)
+    {
+        <form class="review-form" id="review-form" asp-action="AddReview" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="productId" value="@product.Id" />
+            <div class="review-form__intro"><h3>Вы уже покупали этот инструмент</h3><p>Оставьте отзыв о модели — он появится в карточке товара.</p></div>
+            <label for="reviewOrder">Покупка</label>
+            <select id="reviewOrder" name="orderId" required>
+                @foreach (var purchase in Model.EligiblePurchases)
+                {
+                    <option value="@purchase.OrderId">Заказ @purchase.OrderNumber · @purchase.PurchasedAt.ToString("dd.MM.yyyy")</option>
+                }
+            </select>
+            <label for="reviewRating">Ваша оценка</label>
+            <select id="reviewRating" name="rating" required>
+                <option value="5">★★★★★ · Отлично</option>
+                <option value="4">★★★★☆ · Хорошо</option>
+                <option value="3">★★★☆☆ · Нормально</option>
+                <option value="2">★★☆☆☆ · Не понравилось</option>
+                <option value="1">★☆☆☆☆ · Плохо</option>
+            </select>
+            <label for="reviewText">Ваш отзыв</label>
+            <textarea id="reviewText" name="reviewText" minlength="10" maxlength="1200" rows="4" placeholder="Расскажите, как инструмент звучит и для чего вы его используете" required></textarea>
+            <button class="button button-primary" type="submit">Опубликовать отзыв</button>
+        </form>
+    }
+    else if (Model.HasReviewedPurchase)
+    {
+        <p class="review-hint" id="review-form">✓ Вы уже оставили отзыв об этой покупке. Спасибо, что поделились впечатлениями!</p>
+    }
+    else if (User.Identity?.IsAuthenticated == true)
+    {
+        <p class="review-hint" id="review-form">Форма доступна после подтверждённой покупки. Если вы уже покупали товар до обновления сайта, войдите в профиль с почтой, указанной в том заказе.</p>
+    }
+    else
+    {
+        <p class="review-hint" id="review-form">После покупки форма отзыва появится здесь. Если заказ оформлен в другом браузере, <a asp-controller="Account" asp-action="Login" asp-route-returnUrl="/Catalog/Details/@product.Id#review-form">войдите в профиль покупателя</a>.</p>
+    }
+
+    <div class="reviews-list">
+        @foreach (var review in Model.Reviews.OrderByDescending(review => review.CreatedAt))
+        {
+            <article class="review-card">
+                <div class="review-card__top"><div><strong>@review.Author</strong>@if (review.IsVerifiedPurchase) { <span class="verified-review">Покупка подтверждена</span> }</div><time datetime="@review.CreatedAt.ToString("yyyy-MM-dd")">@review.CreatedAt.ToString("dd.MM.yyyy")</time></div>
+                <div class="review-card__stars" aria-label="Оценка @review.Rating из 5">@string.Concat(Enumerable.Repeat("★", review.Rating))<span>@string.Concat(Enumerable.Repeat("☆", 5 - review.Rating))</span></div>
+                <p>@review.Text</p>
+                @if (review.UpdatedAt is { } updatedAt)
+                {
+                    <small class="review-edited">Изменён @updatedAt.ToString("dd.MM.yyyy HH:mm")</small>
+                }
+                @if (Model.EditableReviewIds.Contains(review.Id))
+                {
+                    <div class="review-owner-actions">
+                        <details class="review-editor">
+                            <summary>Редактировать отзыв</summary>
+                            <form class="review-form" asp-action="EditReview" method="post">
+                                <input type="hidden" name="productId" value="@product.Id" />
+                                <input type="hidden" name="reviewId" value="@review.Id" />
+                                <label for="edit-rating-@review.Id">Ваша оценка</label>
+                                <select id="edit-rating-@review.Id" name="rating" required>
+                                    @for (var stars = 5; stars >= 1; stars--)
+                                    { <option value="@stars" selected="@(stars == review.Rating)">@stars из 5</option> }
+                                </select>
+                                <label for="edit-text-@review.Id">Ваш отзыв</label>
+                                <textarea id="edit-text-@review.Id" name="reviewText" minlength="10" maxlength="1200" rows="4" required>@review.Text</textarea>
+                                <button class="button button-primary" type="submit">Сохранить изменения</button>
+                            </form>
+                        </details>
+                        <form asp-action="DeleteOwnReview" method="post" onsubmit="return confirm('Удалить ваш отзыв?');">
+                            <input type="hidden" name="productId" value="@product.Id" />
+                            <input type="hidden" name="reviewId" value="@review.Id" />
+                            <button class="button button-secondary" type="submit">Удалить отзыв</button>
+                        </form>
+                    </div>
+                }
+                else if (User.IsInRole("Admin"))
+                {
+                    <form asp-controller="Admin" asp-action="DeleteReview" method="post" onsubmit="return confirm('Удалить этот отзыв?');">
+                        <input type="hidden" name="reviewId" value="@review.Id" />
+                        <input type="hidden" name="productId" value="@product.Id" />
+                        <button class="button button-secondary" type="submit">Удалить отзыв</button>
+                    </form>
+                }
+            </article>
+        }
+    </div>
+</section>

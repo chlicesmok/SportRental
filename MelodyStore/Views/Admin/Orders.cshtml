@@ -1,0 +1,40 @@
+@model IReadOnlyList<MelodyStore.Models.Order>
+@{ Layout="_AdminLayout"; ViewData["Title"]="Заказы"; }
+<div class="admin-title"><div><h1>Заказы</h1><p>Откройте заказ, чтобы увидеть контакты, доставку и состав покупки.</p></div></div>
+<section class="order-summary"><div><span>Всего</span><strong>@Model.Count</strong></div><div><span>Сегодня</span><strong>@Model.Count(x=>x.CreatedAt.Date==DateTime.Today)</strong></div><div><span>Оплачено</span><strong>@Model.Count(x=>x.IsPaid && x.Status != "Отменён")</strong></div><div><span>Выручка</span><strong>@Model.Where(x=>x.IsPaid && x.Status != "Отменён").Sum(x=>x.Total).ToString("N0") ₽</strong></div></section>
+<section class="orders-list">
+@if(Model.Count==0){<div class="admin-panel empty-admin">Пока нет заказов.</div>}
+@foreach(var order in Model)
+{
+    var statusClass=order.Status switch{"Новый" or "Ожидает оплаты" or "Подтверждён"=>"status-new","Отменён"=>"status-cancelled","Доставлен" or "Оплачен"=>"status-done",_=>"status-work"};
+    <details class="admin-panel order-detail" id="order-@order.Id">
+        <summary><div><strong>#@order.Number</strong><small>@order.CreatedAt.ToString("dd.MM.yyyy HH:mm")</small></div><div class="order-detail__customer"><strong>@(string.IsNullOrWhiteSpace(order.CustomerName)?"Покупатель":order.CustomerName)</strong><small>@order.City</small></div><strong>@order.Total.ToString("N0") ₽</strong><span class="status @statusClass">@order.Status</span><span class="order-detail__toggle" aria-hidden="true">⌄</span></summary>
+        <div class="order-detail__body">
+            @if (MelodyStore.Services.OrderService.NextStatuses(order).Count > 0)
+            {
+                <form class="order-status-form" asp-action="ChangeOrderStatus" method="post" onsubmit="return this.elements.status.value !== 'Отменён' || confirm('Отменить заказ? Товары вернутся на склад, баллы будут пересчитаны.');">
+                    <input type="hidden" name="id" value="@order.Id">
+                    <label>Изменить статус<select name="status" required><option value="" disabled selected>Выберите новый статус</option>@foreach (var status in MelodyStore.Services.OrderService.NextStatuses(order)) { <option value="@status">@status</option> }</select></label>
+                    <button class="button button-primary" type="submit">Сохранить статус</button>
+                </form>
+                <p class="order-status-hint">Можно поставить любой следующий этап доставки. Предыдущие статусы выбрать нельзя.</p>
+            }
+            <ol class="order-timeline">@foreach (var step in order.StatusHistory) { <li><strong>@step.Status</strong><small>@step.ChangedAt.ToString("dd.MM.yyyy HH:mm")</small></li> }</ol>
+            <dl class="order-contact-grid">
+                <div><dt>Ф. И. О. получателя</dt><dd>@(string.IsNullOrWhiteSpace(order.CustomerName)?"Покупатель":order.CustomerName)</dd></div>
+                <div><dt>Телефон</dt><dd>@(string.IsNullOrWhiteSpace(order.Phone)?"Не указан в архивном заказе":order.Phone)</dd></div>
+                <div><dt>Email для чека</dt><dd>@order.Email</dd></div>
+                <div><dt>Город</dt><dd>@order.City</dd></div>
+                <div><dt>Полный адрес</dt><dd>@order.Address</dd></div>
+                <div><dt>Способ оплаты</dt><dd>@order.PaymentMethodLabel</dd></div>
+                <div><dt>Комментарий</dt><dd>@(string.IsNullOrWhiteSpace(order.Comment)?"Нет комментария":order.Comment)</dd></div>
+                <div><dt>Статус</dt><dd>@order.Status</dd></div>
+            </dl>
+            <div class="table-wrap"><table><caption>Состав заказа #@order.Number</caption><thead><tr><th>Товар</th><th>Цена</th><th>Количество</th><th>Сумма</th></tr></thead><tbody>
+            @foreach(var item in order.Items){<tr><td>@item.Name</td><td>@item.Price.ToString("N0") ₽</td><td>@item.Quantity</td><td>@((item.Price*item.Quantity).ToString("N0")) ₽</td></tr>}
+            </tbody><tfoot><tr><th colspan="3">Итого</th><td><strong>@order.Total.ToString("N0") ₽</strong></td></tr></tfoot></table></div>
+            <a class="button button-secondary" asp-controller="Checkout" asp-action="Receipt" asp-route-id="@order.Id">Открыть чек</a>
+        </div>
+    </details>
+}
+</section>

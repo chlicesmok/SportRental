@@ -1,0 +1,15 @@
+@model MelodyStore.Models.Order
+@{ ViewData["Title"] = "Электронный чек"; }
+<section class="receipt-page page-shell">
+<article class="receipt">
+    <div class="receipt__head"><strong>MELODY & CO.</strong><span>ЭЛЕКТРОННЫЙ ЧЕК</span></div>
+    <div class="receipt__meta"><p><small>Номер чека</small><strong>@Model.ReceiptNumber</strong></p><p><small>Дата</small><strong>@Model.CreatedAt.ToString("dd.MM.yyyy HH:mm")</strong></p><p><small>Заказ</small><strong>@Model.Number</strong></p></div>
+    <div class="receipt__items">@foreach (var item in Model.Items) { <div><span>@item.Name <small>× @item.Quantity</small></span><strong>@((item.Price * item.Quantity).ToString("N0")) ₽</strong></div> }</div>
+    @if (Model.BonusSpent > 0) { <div class="checkout-line"><span>Скидка баллами Melody Club</span><strong>−@Model.BonusSpent.ToString("N0") ₽</strong></div> }
+    <div class="receipt__total"><span>ИТОГО</span><strong>@Model.Total.ToString("N0") ₽</strong></div>
+    @if (Model.BonusEarned > 0) { <p>Баллы Melody Club: @(Model.Status == "Отменён" ? "начисление отменено" : Model.LoyaltyProcessed ? $"+{Model.BonusEarned} начислено" : $"+{Model.BonusEarned} после оплаты или доставки")</p> }
+    <div class="receipt__customer"><p>Покупатель: @Model.Email</p><p>@Model.City, @Model.Address</p></div>
+    <div class="receipt__foot"><span>Статус: @Model.Status</span><span>Спасибо за покупку!</span></div>
+</article>
+<div class="receipt-actions"><button class="button button-primary" type="button" onclick="window.print()">Распечатать чек</button><a class="button button-secondary" asp-controller="Home" asp-action="Index">На главную</a></div>
+</section>

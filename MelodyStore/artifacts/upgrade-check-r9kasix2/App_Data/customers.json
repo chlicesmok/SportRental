@@ -1,0 +1,84 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "sfddsfds@sdfds.com",
+    "Salt": "pcvhJECpmV5\u002B8BF16Zhl6w==",
+    "PasswordHash": "kablhdcQWnnXC8fAIkDZ5e5qNsEN8vzOSVu9b3pFroQ=",
+    "RegisteredAt": "2026-10-17T08:24:38.3496939+03:00",
+    "LoyaltyPoints": 6704,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-17T08:24:38.3502402+03:00"
+      },
+      {
+        "Key": "spend:104",
+        "Points": -500,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1104",
+        "CreatedAt": "2026-10-17T08:27:00.2682481+03:00"
+      },
+      {
+        "Key": "earn:104",
+        "Points": 6704,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1104",
+        "CreatedAt": "2026-10-17T08:27:02.3729605+03:00"
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+    "Email": "upgrade-1792511699@example.test",
+    "Salt": "FMf\u002BkJjMrZ5tHRuhj5m\u002Bjg==",
+    "PasswordHash": "H5LXD1im4o74x4UUApjmuv1Ig0DdyORmf2MpeBtuoj0=",
+    "RegisteredAt": "2026-10-20T18:54:59.7913249+03:00",
+    "LoyaltyPoints": 3759,
+    "LoyaltyHistory": [
+      {
+        "Key": "welcome",
+        "Points": 500,
+        "Description": "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0435 \u0431\u0430\u043B\u043B\u044B",
+        "CreatedAt": "2026-10-20T18:54:59.7913667+03:00"
+      },
+      {
+        "Key": "spend:105",
+        "Points": -400,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1105",
+        "CreatedAt": "2026-10-20T18:55:00.1455898+03:00"
+      },
+      {
+        "Key": "earn:105",
+        "Points": 3344,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1105",
+        "CreatedAt": "2026-10-20T18:55:00.1789607+03:00"
+      },
+      {
+        "Key": "refund:105",
+        "Points": 400,
+        "Description": "\u0412\u043E\u0437\u0432\u0440\u0430\u0442 \u0431\u0430\u043B\u043B\u043E\u0432 \u0437\u0430 ML-1105",
+        "CreatedAt": "2026-10-20T18:55:00.7021292+03:00"
+      },
+      {
+        "Key": "reverse:105",
+        "Points": -3344,
+        "Description": "\u041E\u0442\u043C\u0435\u043D\u0430 \u043D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u044F \u0437\u0430 ML-1105",
+        "CreatedAt": "2026-10-20T18:55:00.7024289+03:00"
+      },
+      {
+        "Key": "spend:106",
+        "Points": -100,
+        "Description": "\u0421\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0437\u0430 \u0437\u0430\u043A\u0430\u0437 ML-1106",
+        "CreatedAt": "2026-10-20T18:55:00.8597882+03:00"
+      },
+      {
+        "Key": "earn:106",
+        "Points": 3359,
+        "Description": "\u041D\u0430\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0435 \u0437\u0430 ML-1106",
+        "CreatedAt": "2026-10-20T18:55:01.1717646+03:00"
+      }
+    ]
+  }
+]

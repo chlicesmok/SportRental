@@ -1,0 +1,132 @@
+@model MelodyStore.Models.AdminDashboardViewModel
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Обзор магазина";
+    var shortMoney = new Func<decimal, string>(value =>
+        value >= 1_000_000 ? $"{value / 1_000_000:0.#} млн" :
+        value >= 1000 ? $"{value / 1000:0} тыс" : $"{value:0}");
+    var maxRevenue = Model.Chart.Any() ? Model.Chart.Max(x => x.Revenue) : 0m;
+    var ticks = new[] { maxRevenue, maxRevenue * 2 / 3, maxRevenue / 3, 0m };
+    var shares = Model.CategorySales.Take(4).ToList();
+    var otherRevenue = Model.CategorySales.Skip(4).Sum(x => x.Revenue);
+    var totalRevenue = shares.Sum(x => x.Revenue) + otherRevenue;
+    var segments = shares.Select(x => (Label: x.Label, Value: x.Revenue)).ToList();
+    if (otherRevenue > 0) segments.Add(("Другое", otherRevenue));
+    var palette = new[] { "#ed2fff", "#147cff", "#8751f1", "#3ceaa0", "#ffb850" };
+    var gradient = segments.Count > 0 ? "" : "var(--surface-3) 0% 100%";
+    var offset = 0;
+    for (var i = 0; i < segments.Count; i++)
+    {
+        var share = totalRevenue > 0 ? (int)Math.Round(segments[i].Value / totalRevenue * 100) : 0;
+        gradient += $"{palette[i % palette.Length]} {offset}% {offset + share}%,";
+        offset += share;
+    }
+    var labelStep = Model.Chart.Count > 14 ? 3 : 1;
+}
+
+<div class="admin-title">
+    <div>
+        <h1>Обзор магазина</h1>
+        <p>Сводка по магазину · период: <strong>@Model.PeriodLabel</strong></p>
+    </div>
+    <div class="date-chip">● @DateTime.Now.ToString("dd MMMM yyyy")</div>
+</div>
+
+<div class="period-bar">
+    <span class="period-bar__label">Период:</span>
+    <a class="period-chip @(Model.Period == "today" ? "active" : "")" asp-action="Index" asp-route-period="today">Сегодня</a>
+    <a class="period-chip @(Model.Period == "week" ? "active" : "")" asp-action="Index" asp-route-period="week">Неделя</a>
+    <a class="period-chip @(Model.Period == "month" ? "active" : "")" asp-action="Index" asp-route-period="month">Месяц</a>
+    <a class="period-chip @(Model.Period == "all" ? "active" : "")" asp-action="Index" asp-route-period="all">Всё время</a>
+    <form class="period-date" method="get" asp-action="Index">
+        <input type="date" name="date" value="@(Model.Date ?? "")" aria-label="Выбрать день">
+        <button type="submit" class="period-chip period-chip--button">Выбрать день</button>
+    </form>
+</div>
+
+<section class="metric-grid">
+    <article>
+        <div><span class="eyebrow">ВЫРУЧКА · @Model.PeriodLabel.ToUpper()</span><i class="metric-icon magenta">₽</i></div>
+        <strong>@Model.Revenue.ToString("N0") ₽</strong>
+        <p>@if (Model.Growth.HasValue) {
+            <b class="@(Model.Growth.Value > 0 ? "" : Model.Growth.Value < 0 ? "down" : "")">@(Model.Growth.Value > 0 ? "↑" : Model.Growth.Value < 0 ? "↓" : "→") @Math.Abs(Model.Growth.Value)%</b> <span>к прошлому периоду</span>
+        } else
+        {
+
+            <span>по оплаченным заказам</span>
+        }
+    </p>
+</article>
+<article>
+    <div><span class="eyebrow">РАСХОДЫ</span><i class="metric-icon danger" style="color: #ff5a5f;">↓</i></div>
+    <strong>@Model.Expenses.ToString("N0") ₽</strong>
+    <p><span>закупка и обслуживание</span></p>
+</article>
+<article>
+    <div><span class="eyebrow">ЧИСТАЯ ПРИБЫЛЬ</span><i class="metric-icon success" style="color: #40c88c;">↗</i></div>
+    <strong>@Model.Profit.ToString("N0") ₽</strong>
+    <p><span>выручка минус расходы</span></p>
+</article>
+<article>
+    <div><span class="eyebrow">ЗАКАЗЫ</span><i class="metric-icon blue">▤</i></div>
+    <strong>@Model.Orders</strong>
+    <p><span>за период</span></p>
+</article>
+<article>
+    <div><span class="eyebrow">КЛИЕНТЫ</span><i class="metric-icon violet">◎</i></div>
+    <strong>@Model.Customers</strong>
+    <p><span>уникальных покупателей</span></p>
+</article>
+</section>
+
+<section class="admin-grid">
+    <article class="admin-panel sales-panel">
+        <div class="panel-heading"><div><span class="eyebrow">ДИНАМИКА</span><h2>@(Model.ChartGranularity == "hourly" ? "Продажи по часам" : Model.ChartGranularity == "daily" ? "Продажи по дням" : "Продажи за 3 месяца")</h2></div><span class="status status-done">Обновлено сегодня</span></div>
+        <div class="chart-wrap">
+            <div class="chart-y">@foreach (var tick in ticks) {
+                <span>@shortMoney(tick)</span>
+            }
+        </div>
+        <div class="bar-chart" role="img" aria-label="Динамика продаж за @Model.PeriodLabel">@{
+            var max = maxRevenue;
+        }
+        @for (var i = 0; i < Model.Chart.Count; i++)
+        {
+            var point = Model.Chart[i]; var height = max == 0 ? 1 : Math.Max(1, (int)(point.Revenue / max * 92));
+            <i style="--h:@height%" title="@point.Label: @point.Revenue.ToString("N0") ₽, заказов: @point.Orders">@if (i % labelStep == 0 && (i < Model.Chart.Count - 2 || i == Model.Chart.Count - 1) || i == Model.Chart.Count - 1) {
+                <b>@point.Label</b>
+            }
+        </i>
+    }
+</div>
+</div>
+</article>
+<article class="admin-panel category-panel">
+    <div class="panel-heading"><div><span class="eyebrow">СТРУКТУРА</span><h2>По категориям</h2></div></div>
+    <div class="donut" style="background:conic-gradient(@gradient.TrimEnd(','))"><div><strong>@shortMoney(totalRevenue)</strong><span>выручка</span></div></div>
+    <ul>@for (var i = 0; i < segments.Count; i++) {
+        <li><i class="dot" style="background:@palette[i % palette.Length]"></i><span>@segments[i].Label</span><b>@(totalRevenue > 0 ? (int)Math.Round(segments[i].Value / totalRevenue * 100) : 0)%</b></li>
+    }
+</ul>
+</article>
+</section>
+
+<section class="admin-panel admin-table-panel">
+    <div class="panel-heading"><div><span class="eyebrow">ПОСЛЕДНИЕ</span><h2>Последние заказы</h2></div><a asp-action="Orders">Все заказы →</a></div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Заказ</th><th>Клиент</th><th>Товар</th><th>Сумма</th><th>Статус</th></tr></thead>
+            <tbody>
+                @if (Model.Orders == 0)
+                {
+                    <tr><td colspan="5"><div class="empty-admin">За выбранный период заказов нет.</div></td></tr>
+                }
+                @foreach (var order in Model.RecentOrders)
+                {
+                    var statusClass = order.Status switch { "Новый" => "status-new", "В пути" => "status-work", _ => "status-done" };
+                    <tr><td><strong>#@order.Number</strong></td><td>@order.CustomerName</td><td>@string.Join(", ", order.Items.Select(x => x.Name))</td><td>@order.Total.ToString("N0") ₽</td><td><span class="status @statusClass">@order.Status</span></td></tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>
